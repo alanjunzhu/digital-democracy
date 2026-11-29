@@ -42,6 +42,24 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "hres1675",
+      "congress": 119,
+      "type": "H.Res.",
+      "number": 1675,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-11-27",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1675"
+    },
+    {
+      "billId": "hr11154",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 11154,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-11-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11154"
+    },
+    {
       "billId": "hr11101",
       "congress": 119,
       "type": "H.R.",
@@ -2272,24 +2290,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-06-03",
       "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/192"
-    },
-    {
-      "billId": "hjres193",
-      "congress": 119,
-      "type": "H.J.Res.",
-      "number": 193,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-06-03",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/193"
-    },
-    {
-      "billId": "hr9120",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9120,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-06-03",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9120"
     }
   ]
 }
