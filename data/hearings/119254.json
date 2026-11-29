@@ -1,0 +1,73 @@
+{
+  "eventId": "119254",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "“State and Local Cybersecurity: Escalating Threats, Federal Partnership, and the Resilience of America’s Communities”",
+  "meetingStatus": "Rescheduled",
+  "date": "2026-05-21T18:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hshm08",
+      "name": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection"
+    }
+  ],
+  "location": {
+    "room": "310",
+    "building": "Cannon House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119254?format=json",
+  "witnesses": [
+    {
+      "name": "Ms. Kristin Darby",
+      "position": "Chief Information Officer",
+      "organization": "State of Tennessee"
+    },
+    {
+      "name": "Mr. Colin Ahern",
+      "position": "Director of Security and Intelligence",
+      "organization": "State of New York"
+    },
+    {
+      "name": "Mr. Warren Sponholtz",
+      "position": "Chief Information Officer",
+      "organization": "State of Florida"
+    },
+    {
+      "name": "Mr. Samir Jain",
+      "position": "Vice President of Policy",
+      "organization": "Center for Democracy & Technology"
+    }
+  ],
+  "videos": [
+    {
+      "name": "State & Local Cybersecurity: Threats, Federal Partnership, & the Resilience of America’s Communities",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119254",
+      "format": ""
+    },
+    {
+      "name": "State & Local Cybersecurity: Threats, Federal Partnership, & the Resilience of America’s Communities",
+      "url": "https://www.youtube.com/watch?v=NttrrMP8RvE",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119254/documents/HHRG-119-HM08-20260521-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Revised Hearing Notice - Date Change",
+      "url": "https://www.congress.gov/119/meeting/house/119254/documents/HHRG-119-HM08-20260521-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119254/documents/HHRG-119-HM08-WList-20260521.pdf",
+      "format": "PDF"
+    }
+  ]
+}

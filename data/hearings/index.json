@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-28T17:52:36.862Z",
+  "lastUpdated": "2026-11-29T18:23:43.734Z",
   "congress": 119,
   "total": 431,
   "hearings": [
@@ -1935,24 +1935,6 @@
       "location": null,
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119583?format=json"
-    },
-    {
-      "eventId": "119575",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "The One, Big, Beautiful Bill Delivering for Small Business, Manufacturing, and Working Families",
-      "meetingStatus": "Scheduled",
-      "date": "2026-10-06T13:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hswm00",
-          "name": "House Ways and Means"
-        }
-      ],
-      "location": null,
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119575?format=json"
     },
     {
       "eventId": "338793",
@@ -6547,6 +6529,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119340?format=json"
     },
     {
+      "eventId": "119254",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“State and Local Cybersecurity: Escalating Threats, Federal Partnership, and the Resilience of America’s Communities”",
+      "meetingStatus": "Rescheduled",
+      "date": "2026-05-21T18:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hshm08",
+          "name": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection"
+        }
+      ],
+      "location": {
+        "room": "310",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119254?format=json"
+    },
+    {
       "eventId": "119309",
       "congress": 119,
       "chamber": "House",
@@ -6830,28 +6834,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338180?format=json"
-    },
-    {
-      "eventId": "119204",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "SAT Streamlining Act: Modernizing Satellite Licensing for the Final Frontier",
-      "meetingStatus": "Scheduled",
-      "date": "2026-04-21T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsif16",
-          "name": "House Energy and Commerce Subcommittee on Communications and Technology"
-        }
-      ],
-      "location": {
-        "room": "2123",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119204?format=json"
     },
     {
       "eventId": "119126",
@@ -7646,28 +7628,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118908?format=json"
     },
     {
-      "eventId": "118930",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Oversight of FERC: Advancing Affordable and Reliable Energy for All Americans.”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-02-03T15:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsif03",
-          "name": "House Energy and Commerce Subcommittee on Energy"
-        }
-      ],
-      "location": {
-        "room": "2123",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118930?format=json"
-    },
-    {
       "eventId": "118880",
       "congress": 119,
       "chamber": "House",
@@ -7886,6 +7846,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118764?format=json"
+    },
+    {
+      "eventId": "118755",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Hybrid Warfare in Europe Against U.S. Interests: Moscow and Beijing’s Playbook",
+      "meetingStatus": "Scheduled",
+      "date": "2025-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa14",
+          "name": "House Foreign Affairs Subcommittee on Europe"
+        }
+      ],
+      "location": {
+        "room": "2172",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118755?format=json"
     },
     {
       "eventId": "118756",
@@ -8507,6 +8489,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118603?format=json"
+    },
+    {
+      "eventId": "118605",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Pathway to Capital: The Role of SBA Lending in Supporting Main Street America”",
+      "meetingStatus": "Scheduled",
+      "date": "2025-09-16T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm00",
+          "name": "House Small Business"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118605?format=json"
     },
     {
       "eventId": "337384",
