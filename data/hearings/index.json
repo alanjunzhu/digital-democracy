@@ -1,30 +1,8 @@
 {
-  "lastUpdated": "2026-11-29T18:23:43.734Z",
+  "lastUpdated": "2026-11-30T23:00:49.759Z",
   "congress": 119,
   "total": 431,
   "hearings": [
-    {
-      "eventId": "118863",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Meeting",
-      "title": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
-      "meetingStatus": "Scheduled",
-      "date": "2026-11-30T21:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsru00",
-          "name": "House Rules"
-        }
-      ],
-      "location": {
-        "room": "H-313",
-        "building": "Capitol",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118863?format=json"
-    },
     {
       "eventId": "338904",
       "congress": 119,
@@ -329,28 +307,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338882?format=json"
     },
     {
-      "eventId": "119621",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Surveillance Without Safeguards: Government Monitoring and the Constitution”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-02T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju10",
-          "name": "House Judiciary Subcommittee on Constitution and Limited Government"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119621?format=json"
-    },
-    {
       "eventId": "119616",
       "congress": 119,
       "chamber": "House",
@@ -371,6 +327,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119616?format=json"
+    },
+    {
+      "eventId": "119621",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Surveillance Without Safeguards: Government Monitoring and the Constitution”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsju10",
+          "name": "House Judiciary Subcommittee on Constitution and Limited Government"
+        }
+      ],
+      "location": {
+        "room": "2141",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119621?format=json"
     },
     {
       "eventId": "338908",
@@ -657,6 +635,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338906?format=json"
+    },
+    {
+      "eventId": "118863",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Meeting",
+      "title": "Senate amendment to H.R. 2347 – Bipartisan American Affordability and Jobs Act of 2026; H.R. 11142 – Stop Insider Trading Act; H.R. 3495 – Direct Seller and Real Estate Agent Harmonization Act; H.R. 5267 – American Franchise Act",
+      "meetingStatus": "Scheduled",
+      "date": "2026-11-30T21:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsru00",
+          "name": "House Rules"
+        }
+      ],
+      "location": {
+        "room": "H-313",
+        "building": "Capitol",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118863?format=json"
     },
     {
       "eventId": "119593",
@@ -3061,28 +3061,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338754?format=json"
     },
     {
-      "eventId": "119567",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Markup",
-      "title": "Full Committee business meeting to consider the following:\r\n\r\n1) H.Res. _____, Recommending that the House of Representatives find Leon David Black in Contempt of Congress for refusal to comply with subpoenas duly issued by the Committee on Oversight and Government Reform.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-09-15T20:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsgo00",
-          "name": "House Oversight and Government Reform"
-        }
-      ],
-      "location": {
-        "room": "2154",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119567?format=json"
-    },
-    {
       "eventId": "338743",
       "congress": 119,
       "chamber": "Senate",
@@ -3125,28 +3103,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119571?format=json"
-    },
-    {
-      "eventId": "119553",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Fixing Fraud and Failure in Federally Funded Homelessness Services”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-09-15T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsgo16",
-          "name": "House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency"
-        }
-      ],
-      "location": {
-        "room": "2154",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119553?format=json"
     },
     {
       "eventId": "119549",
@@ -9801,6 +9757,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117886?format=json"
     },
     {
+      "eventId": "117934",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "An Examination of How Reining in PBMs Will Drive Competition and Lower Costs for Patients",
+      "meetingStatus": "Scheduled",
+      "date": "2025-02-26T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif14",
+          "name": "House Energy and Commerce Subcommittee on Health"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117934?format=json"
+    },
+    {
       "eventId": "117953",
       "congress": 119,
       "chamber": "House",
@@ -9975,6 +9953,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117869?format=json"
+    },
+    {
+      "eventId": "117857",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Combatting Existing and Emerging Illicit Drug Threats",
+      "meetingStatus": "Scheduled",
+      "date": "2025-02-06T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif14",
+          "name": "House Energy and Commerce Subcommittee on Health"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117857?format=json"
     },
     {
       "eventId": "117864",
