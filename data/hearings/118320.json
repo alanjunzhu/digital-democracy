@@ -1,0 +1,110 @@
+{
+  "eventId": "118320",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "American Innovation and the Future of Digital Assets: From Blueprint to a Functional Framework",
+  "meetingStatus": "Scheduled",
+  "date": "2025-06-04T14:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsba00",
+      "name": "House Financial Services"
+    }
+  ],
+  "location": {
+    "room": "2128",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [
+    "hr3633"
+  ],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/118320?format=json",
+  "witnesses": [
+    {
+      "name": "Ms. Katherine Minarik",
+      "position": "Chief Legal Officer",
+      "organization": "Uniswap Labs"
+    },
+    {
+      "name": "The Honorable Timothy Massad",
+      "position": "Research Fellow and Director of Digital Assets Policy Project of the Mossavar-Rahmani Center for Business and Government",
+      "organization": "at the Kennedy School of Government at Harvard University, Former Chairman, U.S. CFTC"
+    },
+    {
+      "name": "Mr. Vivek Raman",
+      "position": "Founder",
+      "organization": "Etherealize"
+    },
+    {
+      "name": "The Honorable Elad Roisman",
+      "position": "Partner",
+      "organization": "Cravath, Former SEC Commissioner"
+    },
+    {
+      "name": "The Honorable Rostin \"Russ\" Behnam",
+      "position": "Distinguished Fellow",
+      "organization": "Psaros Center for Financial Markets & Policy, Georgetown University and Former Chairman, U.S. CFTC"
+    },
+    {
+      "name": "Ms. Carole House",
+      "position": "Senior Fellow",
+      "organization": "GeoEconomics Center, Atlantic Council"
+    },
+    {
+      "name": "Mr. Bartlett Collins Naylor",
+      "position": "Financial Policy Advocate and Economist",
+      "organization": "Public Citizen"
+    },
+    {
+      "name": "Ms. Amanda Fischer",
+      "position": "Policy Director and Chief Operating Officer",
+      "organization": "Better Markets"
+    },
+    {
+      "name": "Professor Hilary Allen",
+      "position": "Professor of Law",
+      "organization": "Washington College of Law, American University"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Hearing Entitled: American Innovation and the Future of Digital Assets",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/118320",
+      "format": ""
+    },
+    {
+      "name": "Hearing Entitled: American Innovation and the Future of Digital Assets",
+      "url": "https://www.youtube.com/watch?v=9UQ0zKtxPV4",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/118320/documents/HHRG-119-BA00-20250604-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Informal Updated Notice",
+      "url": "https://www.congress.gov/119/meeting/house/118320/documents/HHRG-119-BA00-20250604-SD003.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Informal Updated Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/118320/documents/HHRG-119-BA00-20250604-SD004.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. 3633 - CLARITY Act of 2025",
+      "url": "https://www.congress.gov/119/meeting/house/118320/documents/BILLS-119HR3633ih.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/118320/documents/HHRG-119-BA00-20250604-SD002.pdf",
+      "format": "PDF"
+    }
+  ]
+}

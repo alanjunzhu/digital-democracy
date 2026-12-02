@@ -3,7 +3,7 @@
   "congress": 119,
   "chamber": "Senate",
   "type": "Open Business Meeting",
-  "title": "Business meeting to consider pending nominations.",
+  "title": "Business meeting to consider the nominations of Sarah B. Rogers, of New York, to be Chief Executive Officer of the United States Agency for Global Media, Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years, and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation, and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom, Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador, Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti, and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia, all of the Department of State, and a promotion list in the Foreign Service.",
   "meetingStatus": "Scheduled",
   "date": "2026-12-01T14:00:00Z",
   "committees": [
@@ -20,6 +20,17 @@
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338904?format=json",
   "witnesses": [],
-  "videos": [],
+  "videos": [
+    {
+      "name": "Business meeting to consider the nominations of Sarah B. Rogers, of New York, to be Chief Executive Officer of the United States Agency for Global Media, Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years, and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation, and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom, Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador, Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti, and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia, all of the Department of State, and a promotion list in the Foreign Service.",
+      "url": "https://www.congress.gov/event/119th-Congress/senate-event/338904",
+      "format": ""
+    },
+    {
+      "name": "Business meeting to consider the nominations of Sarah B. Rogers, of New York, to be Chief Executive Officer of the United States Agency for Global Media, Scott Bessent, of South Carolina, to be United States Governor of the European Bank for Reconstruction and Development; United States Governor of the Inter-American Development Bank for a term of five years; United States Governor of the International Bank for Reconstruction and Development for a term of five years; and United States Governor of the International Monetary Fund for a term of five years, and Elliott Hulse, of California, to be Chief Executive Officer, Millennium Challenge Corporation, and Jane Lynch, of North Carolina, to be Ambassador at Large for International Religious Freedom, Asa Pitt, of the District of Columbia, to be United States Representative to the Organization for the Prohibition of Chemical Weapons, with rank of Ambassador, Austin Holmes, of Florida, to be Ambassador to the Republic of Haiti, and Devin Kennington, of California, to be Ambassador to the Federal Republic of Somalia, all of the Department of State, and a promotion list in the Foreign Service.",
+      "url": "https://www.senate.gov/isvp/?comm=foreign&filename=foreign120126",
+      "format": ""
+    }
+  ],
   "meetingDocuments": []
 }

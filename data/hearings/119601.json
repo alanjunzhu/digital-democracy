@@ -19,7 +19,54 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119601?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mr. Michael Toth",
+      "position": "Research Director",
+      "organization": "Civitas Institute, University of Texas at Austin"
+    },
+    {
+      "name": "Ms. Amanda Hollis-Brusky",
+      "position": "Professor of Politics",
+      "organization": "Pomona College"
+    },
+    {
+      "name": "The Honorable Michael Williams",
+      "position": "Solicitor General",
+      "organization": "West Virginia Attorney General’s Office, Solicitor General Division"
+    }
+  ],
   "videos": [],
-  "meetingDocuments": []
+  "meetingDocuments": [
+    {
+      "name": "An article from The Guardian titled, “The rightwing campaign to control how US judges view the climate crisis”, submitted for the Record by Mr. Raskin of MD",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Screenshots of emails from the House Judiciary Interim Staff Report titled, “How Radical Environmental Special Interests Manipulate the Federal Judiciary”, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "A letter dated January 29, 2026, from the Office of the West Virginia Attorney General to Judge Robin Rosenburg signed by multiple states Attorney’s General, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD003.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "A letter dated February 12, 2026, from the Montana Attorney General to Former Attorney General Pam Bondi and Assistant Attorney General for National Security John Eisenberg signed by multiple states Attorney’s General, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD004.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "An interim staff report from the House Judiciary Committee titled, “How Radical Environmental Special Interests Manipulate the Federal Judiciary”, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD005.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "A letter dated September 16, 2026, from the American Petroleum Institute (API) to Chairman Jordan and Ranking Member Raskin, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119601/documents/HHRG-119-JU03-20261201-SD006.pdf",
+      "format": "PDF"
+    }
+  ]
 }

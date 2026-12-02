@@ -1,0 +1,67 @@
+{
+  "eventId": "118592",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Markup",
+  "title": "Various Measures",
+  "meetingStatus": "Scheduled",
+  "date": "2025-09-09T14:30:00Z",
+  "committees": [
+    {
+      "systemCode": "hssm00",
+      "name": "House Small Business"
+    }
+  ],
+  "location": {
+    "room": "2360",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/118592?format=json",
+  "witnesses": [],
+  "videos": [
+    {
+      "name": "Full Committee Markup",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/118592",
+      "format": ""
+    },
+    {
+      "name": "Full Committee Markup",
+      "url": "https://www.youtube.com/watch?v=tknc4_piX64",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "H.R. 5100 - To extend the SBIR and STTR Programs, and for other purposes",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/BILLS-1195100ih.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Markup Notice",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/HMKP-119-SM00-20250909-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Markup Memo",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/HMKP-119-SM00-20250909-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Markup Attendance",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/HMKP-119-SM00-20250909-MbrRoster.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Final Passage to H.R. 5100, \"To extend the SBIR and STTR Program, and for other purposes",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/CRPT-119-SM00-Vote001-20250909.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "E-Vote Results",
+      "url": "https://www.congress.gov/119/meeting/house/118592/documents/HMKP-119-SM00-20250909-SD003.pdf",
+      "format": "PDF"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "eventId": "119602",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "\"Examining the Delivery of the Brand-New Air Traffic Control System (BNATCS) Initiative\"",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-01T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hspw05",
+      "name": ""
+    }
+  ],
+  "location": {
+    "room": "2167",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119602?format=json",
+  "witnesses": [
+    {
+      "name": "The Honorable Bryan Bedford",
+      "position": "Administrator",
+      "organization": "Federal Aviation Administration"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119602/documents/HHRG-119-PW05-20261201-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Agenda",
+      "url": "https://www.congress.gov/119/meeting/house/119602/documents/HHRG-119-PW05-20261201-SD002.pdf",
+      "format": "PDF"
+    }
+  ]
+}

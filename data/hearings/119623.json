@@ -1,0 +1,46 @@
+{
+  "eventId": "119623",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Innovation at Work: How Artificial Intelligence Is Improving American Lives and Advancing Discovery",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-01T19:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hssy15",
+      "name": "House Science, Space, and Technology Subcommittee on Research and Technology"
+    }
+  ],
+  "location": {
+    "room": "2318",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119623?format=json",
+  "witnesses": [
+    {
+      "name": "Ms. Olivia Gámez Holzhaus",
+      "position": "Founder and CEO",
+      "organization": "Rhodium Scientific"
+    },
+    {
+      "name": "Mr. Don Overton Jr.",
+      "position": "President and CEO",
+      "organization": "AllyVets"
+    },
+    {
+      "name": "Dr. Terence Tao",
+      "position": "Professor, Department of Mathematics",
+      "organization": "niversity of California at Los Angeles"
+    },
+    {
+      "name": "Dr. Gevorg Grigoryan",
+      "position": "Co-Founder and Chief Technology Officer",
+      "organization": "Generate: Biomedicines"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": []
+}

@@ -19,7 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119622?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mr. Roger King",
+      "position": "Senior Labor and Employment Counsel",
+      "organization": "CHRO Association"
+    },
+    {
+      "name": "Mr. David Schwarz",
+      "position": "Partner",
+      "organization": "Sheppard Mullin Richter & Hampton LLP"
+    },
+    {
+      "name": "Mr. Jody Calemine",
+      "position": "Director of Advocacy",
+      "organization": "AFL-CIO"
+    },
+    {
+      "name": "Mr. Mark Mix",
+      "position": "President",
+      "organization": "National Right to Work Committee and National Right to Work Foundation"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {

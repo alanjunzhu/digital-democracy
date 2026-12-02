@@ -19,12 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119614?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "The Honorable Don Barnes",
+      "position": "Sheriff-Coroner",
+      "organization": "Orange County Sheriff's Department"
+    },
+    {
+      "name": "Mr. Shawn Springsteen",
+      "position": "Commanding Officer, Intelligence Unit",
+      "organization": "Suffolk County Sheriff's Office"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {
       "name": "Joint Hearing Notice",
       "url": "https://www.congress.gov/119/meeting/house/119614/documents/HMTG-119-HM05-20261202-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119614/documents/HMTG-119-HM05-WList-20261202.pdf",
       "format": "PDF"
     }
   ]
