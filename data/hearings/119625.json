@@ -1,0 +1,37 @@
+{
+  "eventId": "119625",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-09T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsfa05",
+      "name": "House Foreign Affairs East Asia and Pacific Subcommittee"
+    }
+  ],
+  "location": {
+    "room": "2172",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119625?format=json",
+  "witnesses": [
+    {
+      "name": "The Honorable Wesley Brooks",
+      "position": "Assistant Secretary of State, Bureau of Oceans and International Environmental and Scientific Affairs",
+      "organization": "U.S. Department of State"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119625/documents/HHRG-119-FA05-20261209-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}

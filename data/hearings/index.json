@@ -1,86 +1,130 @@
 {
-  "lastUpdated": "2026-12-02T07:23:19.872Z",
+  "lastUpdated": "2026-12-03T12:08:52.301Z",
   "congress": 119,
-  "total": 431,
+  "total": 432,
   "hearings": [
     {
-      "eventId": "119616",
+      "eventId": "119622",
       "congress": 119,
       "chamber": "House",
       "type": "Hearing",
-      "title": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+      "title": "“The PRO Act: Less Freedom, Fewer Choices”",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-02T15:00:00Z",
+      "date": "2026-12-03T14:00:00Z",
       "committees": [
         {
-          "systemCode": "hsba00",
-          "name": "House Financial Services"
+          "systemCode": "hsed02",
+          "name": "House Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions"
         }
       ],
       "location": {
-        "room": "2128",
+        "room": "2175",
         "building": "Rayburn House Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119616?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119622?format=json"
     },
     {
-      "eventId": "119621",
+      "eventId": "338900",
       "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Surveillance Without Safeguards: Government Monitoring and the Constitution”",
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Oversight hearings to examine United States export controls.",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-02T15:00:00Z",
+      "date": "2026-12-03T15:00:00Z",
       "committees": [
         {
-          "systemCode": "hsju10",
-          "name": "House Judiciary Subcommittee on Constitution and Limited Government"
+          "systemCode": "ssbk00",
+          "name": "Senate Banking, Housing, and Urban Affairs"
         }
       ],
       "location": {
-        "room": "2141",
+        "room": "216",
+        "building": "Hart Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338900?format=json"
+    },
+    {
+      "eventId": "338906",
+      "congress": 119,
+      "chamber": "NoChamber",
+      "type": "Open Hearing",
+      "title": "To receive a briefing on saving lives on the frontlines, focusing on Ukraine's military medical needs and innovations.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-03T16:00:00Z",
+      "committees": [
+        {
+          "systemCode": "jcse00",
+          "name": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)"
+        }
+      ],
+      "location": {
+        "room": "210",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338906?format=json"
+    },
+    {
+      "eventId": "338917",
+      "congress": 119,
+      "chamber": "NoChamber",
+      "type": "Open Hearing",
+      "title": "To receive a briefing on the war spillover into the Baltic States, focusing on drones, electronic warfare, and sabotage.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-07T17:00:00Z",
+      "committees": [
+        {
+          "systemCode": "jcse00",
+          "name": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)"
+        }
+      ],
+      "location": {
+        "room": "2247",
         "building": "Rayburn House Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119621?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338917?format=json"
     },
     {
-      "eventId": "338908",
+      "eventId": "338913",
       "congress": 119,
       "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine the nomination of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission.",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, and James P. Sullivan, to be United States District Judge for the Western District of Texas, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-02T15:00:00Z",
+      "date": "2026-12-08T14:00:00Z",
       "committees": [
         {
-          "systemCode": "sshr00",
-          "name": "Senate Health, Education, Labor, and Pensions"
+          "systemCode": "ssju00",
+          "name": "Senate Judiciary"
         }
       ],
       "location": {
-        "room": "430",
-        "building": "Dirksen Senate Office Building",
+        "room": "216",
+        "building": "Hart Senate Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338908?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338913?format=json"
     },
     {
-      "eventId": "338903",
+      "eventId": "338914",
       "congress": 119,
       "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine preventing the next ground stop, focusing on modernizing America's air traffic control system.",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-02T15:00:00Z",
+      "date": "2026-12-08T15:00:00Z",
       "committees": [
         {
-          "systemCode": "sscm33",
-          "name": "Senate Commerce, Science, and Transportation Subcommittee on Aviation, Space, and Innovation"
+          "systemCode": "sscm00",
+          "name": "Senate Commerce, Science, and Transportation"
         }
       ],
       "location": {
@@ -89,7 +133,370 @@
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338903?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338914?format=json"
+    },
+    {
+      "eventId": "119632",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hlig00",
+          "name": "House Intelligence (Permanent Select)"
+        }
+      ],
+      "location": {
+        "room": "-----",
+        "building": "Capitol",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119632?format=json"
+    },
+    {
+      "eventId": "119630",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"For the Purpose of Receiving Testimony from Dr. Scott Hutchins, Under Secretary of Research, Education, and Economics\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsag00",
+          "name": "House Agriculture"
+        }
+      ],
+      "location": {
+        "room": "1300",
+        "building": "Longworth House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119630?format=json"
+    },
+    {
+      "eventId": "119625",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Turning the Tide: An America First Agenda for Oceans Security and Prosperity",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa05",
+          "name": "House Foreign Affairs East Asia and Pacific Subcommittee"
+        }
+      ],
+      "location": {
+        "room": "2172",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119625?format=json"
+    },
+    {
+      "eventId": "119628",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Protecting What You Make: Safeguarding America’s Intellectual Property.”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm00",
+          "name": "House Small Business"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119628?format=json"
+    },
+    {
+      "eventId": "119629",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"The Perfect Child: Big Bills, Bigger Questions\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsed02",
+          "name": "House Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions"
+        }
+      ],
+      "location": {
+        "room": "2175",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119629?format=json"
+    },
+    {
+      "eventId": "119591",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Legislative Hearing on: \r\nH.R. 1472 (Rep. Hageman), “Wyoming Public Lands Initiative Act of 2025” ;\r\nH.R. 4328 (Rep. Hageman), “Wyoming Education Trust Modernization Act” ;\r\nH.R. 4924 (Rep. Graves), “Rails to Trails Landowner Rights Act” ;\r\nH.R. 8900 (Rep. Miller of WV), To redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the “Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer” ;\r\nH.R. 9849 (Rep. Figures), “Tuskegee Airmen Memorial Act of 2026” ;\r\nH.R. 10190 (Rep. Johnson of SD), “Pennington County Land Conveyance Act” ;\r\nH.R. 10292 (Rep. Titus), “Southern Nevada Wastewater Infrastructure Lands Act” ;\r\nH.R. 10456 (Rep. Raskin), “Renewing the Dream Act” ;\r\nH.R. 11004 (Rep. Maloy), To authorize the use of off-highway vehicles in certain areas of the Capitol Reef National Park, Utah ;\r\nH.R. 11059 (Rep. Hoyer),  To amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area ;\r\nDiscussion draft of H.R. ____ (Rep. Stauber), “21st Century Wheelchairs in Wilderness Act” ;\r\nDiscussion draft of H.R. ____ (Rep. Hurd), \"Bureau of Land Management Concessions Act\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsii10",
+          "name": "House Natural Resources Subcommittee on Federal Lands"
+        }
+      ],
+      "location": {
+        "room": "1324",
+        "building": "Longworth House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "hr4924",
+        "hr10456",
+        "hr10190",
+        "hr1472",
+        "hr10292",
+        "hr11059",
+        "hr8900",
+        "hr9849",
+        "hr11004",
+        "hr4328"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119591?format=json"
+    },
+    {
+      "eventId": "119627",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa19",
+          "name": "House Foreign Affairs South and Central Asia Subcommittee"
+        }
+      ],
+      "location": {
+        "room": "2200",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119627?format=json"
+    },
+    {
+      "eventId": "119626",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Escalation and Looming Threats:\r\nImmediate Security Challenges in the Baltic States",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa14",
+          "name": "House Foreign Affairs Subcommittee on Europe"
+        }
+      ],
+      "location": {
+        "room": "2172",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119626?format=json"
+    },
+    {
+      "eventId": "338918",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine how China-linked transnational criminal organizations affect the American people.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T20:00:00Z",
+      "committees": [
+        {
+          "systemCode": "slin00",
+          "name": "Senate Intelligence (Select)"
+        }
+      ],
+      "location": {
+        "room": "216",
+        "building": "Hart Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338918?format=json"
+    },
+    {
+      "eventId": "338916",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine fraud and American seniors, focusing on information you need to know.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T20:30:00Z",
+      "committees": [
+        {
+          "systemCode": "spag00",
+          "name": "Senate Aging (Special)"
+        }
+      ],
+      "location": {
+        "room": "G50",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338916?format=json"
+    },
+    {
+      "eventId": "338915",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine from blueprint to execution, focusing on examining the management and implementation of VA's RISE initiative.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T21:00:00Z",
+      "committees": [
+        {
+          "systemCode": "spag00",
+          "name": "Senate Aging (Special)"
+        }
+      ],
+      "location": {
+        "room": "418",
+        "building": "Russell Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338915?format=json"
+    },
+    {
+      "eventId": "338911",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command, and Lieutenant General David N. Miller, Jr., USSF, to be general and Commander, United States Space Command, both of the Department of Defense.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-10T14:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssas00",
+          "name": "Senate Armed Services"
+        }
+      ],
+      "location": {
+        "room": "G50",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338911?format=json"
+    },
+    {
+      "eventId": "338880",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T21:00:00Z",
+      "committees": [
+        {
+          "systemCode": "spag00",
+          "name": "Senate Aging (Special)"
+        }
+      ],
+      "location": {
+        "room": "G50",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338880?format=json"
+    },
+    {
+      "eventId": "338883",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Closed Hearing",
+      "title": "To receive a closed briefing on certain intelligence matters.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T20:00:00Z",
+      "committees": [
+        {
+          "systemCode": "slin00",
+          "name": "Senate Intelligence (Select)"
+        }
+      ],
+      "location": {
+        "room": "219",
+        "building": "Hart Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338883?format=json"
+    },
+    {
+      "eventId": "119618",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "The War in Ukraine: Lessons Learned and Future Threats",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa14",
+          "name": "House Foreign Affairs Subcommittee on Europe"
+        }
+      ],
+      "location": {
+        "room": "2200",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119618?format=json"
+    },
+    {
+      "eventId": "119614",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Meeting",
+      "title": "“Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hshm05",
+          "name": "Homeland Security Subcommittee on Counterterrorism and Intelligence"
+        }
+      ],
+      "location": {
+        "room": "310",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119614?format=json"
     },
     {
       "eventId": "119619",
@@ -158,215 +565,83 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119610?format=json"
     },
     {
-      "eventId": "119618",
+      "eventId": "119603",
       "congress": 119,
       "chamber": "House",
       "type": "Hearing",
-      "title": "The War in Ukraine: Lessons Learned and Future Threats",
+      "title": "\"Adoption of New Technologies for Maritime Domain Awareness\"",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-02T19:00:00Z",
+      "date": "2026-12-02T15:00:00Z",
       "committees": [
         {
-          "systemCode": "hsfa14",
-          "name": "House Foreign Affairs Subcommittee on Europe"
+          "systemCode": "hspw07",
+          "name": ""
         }
       ],
       "location": {
-        "room": "2200",
+        "room": "2167",
         "building": "Rayburn House Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119618?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119603?format=json"
     },
     {
-      "eventId": "119614",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Meeting",
-      "title": "“Behind the Walls: Understanding the Homeland Security Value of Correctional Intelligence”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-02T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hshm05",
-          "name": "Homeland Security Subcommittee on Counterterrorism and Intelligence"
-        }
-      ],
-      "location": {
-        "room": "310",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119614?format=json"
-    },
-    {
-      "eventId": "338883",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Closed Hearing",
-      "title": "To receive a closed briefing on certain intelligence matters.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-02T20:00:00Z",
-      "committees": [
-        {
-          "systemCode": "slin00",
-          "name": "Senate Intelligence (Select)"
-        }
-      ],
-      "location": {
-        "room": "219",
-        "building": "Hart Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338883?format=json"
-    },
-    {
-      "eventId": "338880",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine caregivers and AI, focusing on opportunities, challenges, and threats.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-02T21:00:00Z",
-      "committees": [
-        {
-          "systemCode": "spag00",
-          "name": "Senate Aging (Special)"
-        }
-      ],
-      "location": {
-        "room": "G50",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338880?format=json"
-    },
-    {
-      "eventId": "119622",
+      "eventId": "119621",
       "congress": 119,
       "chamber": "House",
       "type": "Hearing",
-      "title": "“The PRO Act: Less Freedom, Fewer Choices”",
+      "title": "“Surveillance Without Safeguards: Government Monitoring and the Constitution”",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-03T14:00:00Z",
+      "date": "2026-12-02T15:00:00Z",
       "committees": [
         {
-          "systemCode": "hsed02",
-          "name": "House Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions"
+          "systemCode": "hsju10",
+          "name": "House Judiciary Subcommittee on Constitution and Limited Government"
         }
       ],
       "location": {
-        "room": "2175",
+        "room": "2141",
         "building": "Rayburn House Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119622?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119621?format=json"
     },
     {
-      "eventId": "338911",
+      "eventId": "119616",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "The Future of Financial Services: Opportunities, Challenges, and the Path Forward",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba00",
+          "name": "House Financial Services"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119616?format=json"
+    },
+    {
+      "eventId": "338903",
       "congress": 119,
       "chamber": "Senate",
       "type": "Open Hearing",
-      "title": "Hearings to examine the nominations of Lieutenant General Patrick D. Frank, USA, to be general and Commander, United States Northern Command/Commander, North American Aerospace Defense Command, and Lieutenant General David N. Miller, Jr., USSF, to be general and Commander, United States Space Command, both of the Department of Defense.",
+      "title": "Hearings to examine preventing the next ground stop, focusing on modernizing America's air traffic control system.",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-03T14:30:00Z",
+      "date": "2026-12-02T15:00:00Z",
       "committees": [
         {
-          "systemCode": "ssas00",
-          "name": "Senate Armed Services"
-        }
-      ],
-      "location": {
-        "room": "G50",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338911?format=json"
-    },
-    {
-      "eventId": "338900",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Oversight hearings to examine United States export controls.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-03T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssbk00",
-          "name": "Senate Banking, Housing, and Urban Affairs"
-        }
-      ],
-      "location": {
-        "room": "106",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338900?format=json"
-    },
-    {
-      "eventId": "338906",
-      "congress": 119,
-      "chamber": "NoChamber",
-      "type": "Open Hearing",
-      "title": "To receive a briefing on saving lines on the frontlines, focusing on Ukraine's military medical needs and innovations.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-03T16:00:00Z",
-      "committees": [
-        {
-          "systemCode": "jcse00",
-          "name": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)"
-        }
-      ],
-      "location": {
-        "room": "210",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338906?format=json"
-    },
-    {
-      "eventId": "338913",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, and James P. Sullivan, to be United States District Judge for the Western District of Texas, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-08T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssju00",
-          "name": "Senate Judiciary"
-        }
-      ],
-      "location": {
-        "room": "216",
-        "building": "Hart Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338913?format=json"
-    },
-    {
-      "eventId": "338914",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-08T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "sscm00",
-          "name": "Senate Commerce, Science, and Transportation"
+          "systemCode": "sscm33",
+          "name": "Senate Commerce, Science, and Transportation Subcommittee on Aviation, Space, and Innovation"
         }
       ],
       "location": {
@@ -375,7 +650,29 @@
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338914?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338903?format=json"
+    },
+    {
+      "eventId": "338908",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine the nomination of Matthew Zandi, of California, to be a Member of the Equal Employment Opportunity Commission.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "sshr00",
+          "name": "Senate Health, Education, Labor, and Pensions"
+        }
+      ],
+      "location": {
+        "room": "430",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338908?format=json"
     },
     {
       "eventId": "338882",
@@ -444,28 +741,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338907?format=json"
     },
     {
-      "eventId": "119617",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-01T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hssm27",
-          "name": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access"
-        }
-      ],
-      "location": {
-        "room": "2360",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119617?format=json"
-    },
-    {
       "eventId": "119623",
       "congress": 119,
       "chamber": "House",
@@ -486,6 +761,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119623?format=json"
+    },
+    {
+      "eventId": "119617",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"Beyond the Content: Small Businesses in America's Creator Economy.\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-01T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm27",
+          "name": "House Small Business Subcommittee on Economic Growth, Tax, and Capital Access"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119617?format=json"
     },
     {
       "eventId": "338881",
@@ -2556,28 +2853,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338762?format=json"
     },
     {
-      "eventId": "338767",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine flock's nationwide AI surveillance network.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-09-23T18:30:00Z",
-      "committees": [
-        {
-          "systemCode": "ssju22",
-          "name": "Senate Judiciary Subcommittee on Crime and Counterterrorism"
-        }
-      ],
-      "location": {
-        "room": "562",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338767?format=json"
-    },
-    {
       "eventId": "338765",
       "congress": 119,
       "chamber": "Senate",
@@ -2604,6 +2879,28 @@
         "s5354"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338765?format=json"
+    },
+    {
+      "eventId": "338767",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine flock's nationwide AI surveillance network.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-09-23T18:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssju22",
+          "name": "Senate Judiciary Subcommittee on Crime and Counterterrorism"
+        }
+      ],
+      "location": {
+        "room": "562",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338767?format=json"
     },
     {
       "eventId": "338757",
@@ -2806,28 +3103,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338724?format=json"
     },
     {
-      "eventId": "338756",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider an original bill entitled, \"Agricultural Act of 2026\".",
-      "meetingStatus": "Scheduled",
-      "date": "2026-09-16T19:30:00Z",
-      "committees": [
-        {
-          "systemCode": "ssaf00",
-          "name": "Senate Agriculture, Nutrition, and Forestry"
-        }
-      ],
-      "location": {
-        "room": "318",
-        "building": "Russell Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338756?format=json"
-    },
-    {
       "eventId": "338748",
       "congress": 119,
       "chamber": "Senate",
@@ -2848,6 +3123,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338748?format=json"
+    },
+    {
+      "eventId": "338756",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider an original bill entitled, \"Agricultural Act of 2026\".",
+      "meetingStatus": "Scheduled",
+      "date": "2026-09-16T19:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssaf00",
+          "name": "Senate Agriculture, Nutrition, and Forestry"
+        }
+      ],
+      "location": {
+        "room": "318",
+        "building": "Russell Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338756?format=json"
     },
     {
       "eventId": "338744",
@@ -3686,6 +3983,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338700?format=json"
     },
     {
+      "eventId": "338704",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to markup S.737, to require certain interactive computer services to adopt and operate technology verification measures to ensure that users of the platform are not minors, S.1748, to protect the safety of children on the internet, S.4199, to require entities that make artificial intelligence chatbots available to minors to implement certain safe design features, S.4407, to require the creation of family accounts for children to be able to use artificial intelligence chatbots, to require verifiable parental consent for teens using artificial intelligence chatbots, S.5171, to require a study of AI-enabled toys and development of a joint action plan regarding the marketing and sale of AI-enabled toys, and a promotion list in the Coast Guard.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-08-05T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "sscm00",
+          "name": "Senate Commerce, Science, and Transportation"
+        }
+      ],
+      "location": {
+        "room": "253",
+        "building": "Russell Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338704?format=json"
+    },
+    {
       "eventId": "338702",
       "congress": 119,
       "chamber": "Senate",
@@ -3728,28 +4047,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338701?format=json"
-    },
-    {
-      "eventId": "338704",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to markup S.737, to require certain interactive computer services to adopt and operate technology verification measures to ensure that users of the platform are not minors, S.1748, to protect the safety of children on the internet, S.4199, to require entities that make artificial intelligence chatbots available to minors to implement certain safe design features, S.4407, to require the creation of family accounts for children to be able to use artificial intelligence chatbots, to require verifiable parental consent for teens using artificial intelligence chatbots, S.5171, to require a study of AI-enabled toys and development of a joint action plan regarding the marketing and sale of AI-enabled toys, and a promotion list in the Coast Guard.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-08-05T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "sscm00",
-          "name": "Senate Commerce, Science, and Transportation"
-        }
-      ],
-      "location": {
-        "room": "253",
-        "building": "Russell Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338704?format=json"
     },
     {
       "eventId": "338697",
@@ -4411,28 +4708,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338682?format=json"
     },
     {
-      "eventId": "338681",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine the President's 2026 trade policy agenda.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-07-22T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssfi00",
-          "name": "Senate Finance"
-        }
-      ],
-      "location": {
-        "room": "215",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338681?format=json"
-    },
-    {
       "eventId": "338667",
       "congress": 119,
       "chamber": "Senate",
@@ -4469,26 +4744,26 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338667?format=json"
     },
     {
-      "eventId": "338666",
+      "eventId": "338681",
       "congress": 119,
       "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider the nominations of Hal Duncan, of Texas, to be Deputy Director of the Office of Management and Budget, Brian Cavanaugh, of Maryland, to be Under Secretary for Management, and Cameron Hamilton, of Virginia, to be Administrator of the Federal Emergency Management Agency, both of the Department of Homeland Security, Charles Baldis, of Virginia, to be Special Counsel, Office of Special Counsel, Bradford Pentony Wilson, of New Jersey, to be Archivist of the United States, Jeffrey Brodsky, and William Gallo, of Florida, both to be a Governor of the United States Postal Service, James Woodruff, of Florida, to be Chairman of the Merit Systems Protection Board, Charlton Allen, of North Carolina, to be General Counsel of the Federal Labor Relations Authority, James Andrew Crowell IV, and Stuart Gordon Nash, both to be an Associate Judge of the District of Columbia Court of Appeals, and Christopher Michael De Bono, Michael Christopher DiLorenzo, Sharon E. Goodie, Craig Edward Leen, Christine Michelle Macey, and John Barlow Timmer, each to be an Associate Judge of the Superior Court of the District of Columbia.",
+      "type": "Open Hearing",
+      "title": "Hearings to examine the President's 2026 trade policy agenda.",
       "meetingStatus": "Scheduled",
-      "date": "2026-07-22T13:30:00Z",
+      "date": "2026-07-22T14:00:00Z",
       "committees": [
         {
-          "systemCode": "ssga00",
-          "name": "Senate Homeland Security and Governmental Affairs"
+          "systemCode": "ssfi00",
+          "name": "Senate Finance"
         }
       ],
       "location": {
-        "room": "342",
+        "room": "215",
         "building": "Dirksen Senate Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338666?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338681?format=json"
     },
     {
       "eventId": "338664",
@@ -4511,6 +4786,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338664?format=json"
+    },
+    {
+      "eventId": "338666",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider the nominations of Hal Duncan, of Texas, to be Deputy Director of the Office of Management and Budget, Brian Cavanaugh, of Maryland, to be Under Secretary for Management, and Cameron Hamilton, of Virginia, to be Administrator of the Federal Emergency Management Agency, both of the Department of Homeland Security, Charles Baldis, of Virginia, to be Special Counsel, Office of Special Counsel, Bradford Pentony Wilson, of New Jersey, to be Archivist of the United States, Jeffrey Brodsky, and William Gallo, of Florida, both to be a Governor of the United States Postal Service, James Woodruff, of Florida, to be Chairman of the Merit Systems Protection Board, Charlton Allen, of North Carolina, to be General Counsel of the Federal Labor Relations Authority, James Andrew Crowell IV, and Stuart Gordon Nash, both to be an Associate Judge of the District of Columbia Court of Appeals, and Christopher Michael De Bono, Michael Christopher DiLorenzo, Sharon E. Goodie, Craig Edward Leen, Christine Michelle Macey, and John Barlow Timmer, each to be an Associate Judge of the Superior Court of the District of Columbia.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-07-22T13:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssga00",
+          "name": "Senate Homeland Security and Governmental Affairs"
+        }
+      ],
+      "location": {
+        "room": "342",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338666?format=json"
     },
     {
       "eventId": "338670",
@@ -5093,30 +5390,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119439?format=json"
     },
     {
-      "eventId": "338661",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider S.4949, to provide for improvements to the rivers and harbors of the United States, to provide for the conservation and development of water and related resources, and the nomination of Kevin Lilly, of Texas, to be Assistant Secretary for Fish and Wildlife.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-07-15T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssev00",
-          "name": "Senate Environment and Public Works"
-        }
-      ],
-      "location": {
-        "room": "406",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [
-        "s4949"
-      ],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338661?format=json"
-    },
-    {
       "eventId": "338650",
       "congress": 119,
       "chamber": "Senate",
@@ -5159,6 +5432,30 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338646?format=json"
+    },
+    {
+      "eventId": "338661",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider S.4949, to provide for improvements to the rivers and harbors of the United States, to provide for the conservation and development of water and related resources, and the nomination of Kevin Lilly, of Texas, to be Assistant Secretary for Fish and Wildlife.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-07-15T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "ssev00",
+          "name": "Senate Environment and Public Works"
+        }
+      ],
+      "location": {
+        "room": "406",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "s4949"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338661?format=json"
     },
     {
       "eventId": "338647",
@@ -5401,6 +5698,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119443?format=json"
+    },
+    {
+      "eventId": "119422",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Memorializing our Veterans: Outreach, Upkeep, and Community Partnerships \r\nat Veterans Cemeteries",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-30T18:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsvr09",
+          "name": "House Veterans' Affairs Subcommittee on Disability Assistance and Memorial Affairs"
+        }
+      ],
+      "location": {
+        "room": "360",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119422?format=json"
     },
     {
       "eventId": "119403",
@@ -5667,26 +5986,26 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338601?format=json"
     },
     {
-      "eventId": "338585",
+      "eventId": "338587",
       "congress": 119,
       "chamber": "Senate",
       "type": "Open Hearing",
-      "title": "Hearings to examine the nominations of Thomas B. Chapman, of Maryland, to be a Member of the National Transportation Safety Board, Edward Eppler, of Connecticut, to be Chief Financial Officer, Department of Transportation, Karen Jean Hedlund, of New York, to be a Member of the Surface Transportation Board, and Brien Lorenze, of Virginia, and Karen Sessions, of Texas, each to be a Commissioner of the Consumer Product Safety Commission.",
+      "title": "Hearings to examine the nomination of Kevin Lilly, of Texas, to be Assistant Secretary for Fish and Wildlife.",
       "meetingStatus": "Scheduled",
       "date": "2026-06-24T14:00:00Z",
       "committees": [
         {
-          "systemCode": "sscm00",
-          "name": "Senate Commerce, Science, and Transportation"
+          "systemCode": "ssev00",
+          "name": "Senate Environment and Public Works"
         }
       ],
       "location": {
-        "room": "253",
-        "building": "Russell Senate Office Building",
+        "room": "406",
+        "building": "Dirksen Senate Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338585?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338587?format=json"
     },
     {
       "eventId": "338584",
@@ -5711,26 +6030,26 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338584?format=json"
     },
     {
-      "eventId": "338587",
+      "eventId": "338585",
       "congress": 119,
       "chamber": "Senate",
       "type": "Open Hearing",
-      "title": "Hearings to examine the nomination of Kevin Lilly, of Texas, to be Assistant Secretary for Fish and Wildlife.",
+      "title": "Hearings to examine the nominations of Thomas B. Chapman, of Maryland, to be a Member of the National Transportation Safety Board, Edward Eppler, of Connecticut, to be Chief Financial Officer, Department of Transportation, Karen Jean Hedlund, of New York, to be a Member of the Surface Transportation Board, and Brien Lorenze, of Virginia, and Karen Sessions, of Texas, each to be a Commissioner of the Consumer Product Safety Commission.",
       "meetingStatus": "Scheduled",
       "date": "2026-06-24T14:00:00Z",
       "committees": [
         {
-          "systemCode": "ssev00",
-          "name": "Senate Environment and Public Works"
+          "systemCode": "sscm00",
+          "name": "Senate Commerce, Science, and Transportation"
         }
       ],
       "location": {
-        "room": "406",
-        "building": "Dirksen Senate Office Building",
+        "room": "253",
+        "building": "Russell Senate Office Building",
         "address": ""
       },
       "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338587?format=json"
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338585?format=json"
     },
     {
       "eventId": "338582",
@@ -5821,28 +6140,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338577?format=json"
     },
     {
-      "eventId": "338578",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine improving safety across the National Airspace System.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-06-23T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "sscm33",
-          "name": "Senate Commerce, Science, and Transportation Subcommittee on Aviation, Space, and Innovation"
-        }
-      ],
-      "location": {
-        "room": "253",
-        "building": "Russell Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338578?format=json"
-    },
-    {
       "eventId": "338580",
       "congress": 119,
       "chamber": "Senate",
@@ -5863,6 +6160,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338580?format=json"
+    },
+    {
+      "eventId": "338578",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine improving safety across the National Airspace System.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-23T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "sscm33",
+          "name": "Senate Commerce, Science, and Transportation Subcommittee on Aviation, Space, and Innovation"
+        }
+      ],
+      "location": {
+        "room": "253",
+        "building": "Russell Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338578?format=json"
     },
     {
       "eventId": "338581",
@@ -6056,54 +6375,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338570?format=json"
     },
     {
-      "eventId": "338563",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider S.4726, to promote efforts to bring about stability and security in Sudan, S.3984, to authorize a 2-year extension of the United States Commission on International Religious Freedom, S.4570, to incentivize, streamline, and sustain United States foreign government partner procurement of United States-origin cyber and digital technologies, S.4259, to promote the development, production, and deployment of secure and resilient Unmanned Aerial Systems (UAS) to enhance United States national security and support the defense and resilience of Taiwan in the Indo-Pacific Region, S.3018, to permit visiting dignitaries and service members from Taiwan to display the flag of the Republic of China, S.2578, to support United States investment opportunities, to strengthen bilateral collaboration in addressing criminal elements operating in the Brazilian Amazon, S.2252, to require United States foreign assistance commodities to be made available for their intended purposes before they expire, S.3050, to amend the Foreign Agents Registration Act of 1938, as amended, to modify requirements under that Act relating to exemptions, S.4610, to promote the development and use of geothermal resources in the Pacific, S.3172, to repeal certain Acts that impose sanctions upon Syria, S.3676, to require a sports diplomacy strategy to strategically leverage the major sporting events being hosted in the United States during the next decade to enhance United States soft power, diplomatic relationships, and global leadership, S.4708, to improve the security of the Arctic, S.4009, to provide for the imposition of sanctions with respect to forced organ harvesting within the People's Republic of China, S.1542, to support the human rights of Uyghurs and members of other minority groups residing primarily in the Xinjiang Uyghur Autonomous Region, to safeguard their distinct identity, S.3900, to promote human rights, internet freedom and accountability in Iran, S.4709, to amend the Arms Export Control Act to modify a limitation relating to exports and transfers of defense articles and services under the AUKUS partnership, S.4392, to promote United States and allied energy and mineral security, S.4600, to require a South China Sea diplomatic engagement strategy, S.4577, to reassess the United States-Tanzania bilateral relationship, S.4443, to increase cooperation with countries in the Eastern Mediterranean region in order to strengthen energy security and defense capabilities, S.4723, to establish a program to provide assistance to strengthen the capacity of law enforcement agencies in Latin America and the Caribbean to prosecute Chinese organized criminal groups and Chinese government-linked organizations engaged in criminal activity, S.4680, to authorize the Secretary of State to extend limited consular appointments to eight years, with an additional two-year extension for needs of the Foreign Service, S.4665, to require the Secretary of State to submit a strategy to Congress for countering Iranian and Hezbollah influence operations in Latin America, S.3733, to amend the Passport Act of June 4, 1920, to authorize certain public libraries to collect and retain a fee for the execution of a passport application.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-06-17T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssfr00",
-          "name": "Senate Foreign Relations"
-        }
-      ],
-      "location": {
-        "room": "116",
-        "building": "Capitol (Senate side)",
-        "address": ""
-      },
-      "relatedBillIds": [
-        "s1542",
-        "s2252",
-        "s2578",
-        "s3018",
-        "s3050",
-        "s3172",
-        "s3676",
-        "s3733",
-        "s3900",
-        "s3984",
-        "s4009",
-        "s4259",
-        "s4392",
-        "s4443",
-        "s4570",
-        "s4577",
-        "s4600",
-        "s4610",
-        "s4680",
-        "s4708",
-        "s4709",
-        "s4665",
-        "s4723",
-        "s4726",
-        "s4734"
-      ],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338563?format=json"
-    },
-    {
       "eventId": "338573",
       "congress": 119,
       "chamber": "Senate",
@@ -6150,28 +6421,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338565?format=json"
     },
     {
-      "eventId": "338560",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine Army force modernization in review of the Defense Authorization Request for Fiscal Year 2027 and the Future Years Defense Program.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-06-16T20:15:00Z",
-      "committees": [
-        {
-          "systemCode": "ssas14",
-          "name": "Senate Armed Services Subcommittee on Airland"
-        }
-      ],
-      "location": {
-        "room": "222",
-        "building": "Russell Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338560?format=json"
-    },
-    {
       "eventId": "338562",
       "congress": 119,
       "chamber": "Senate",
@@ -6192,28 +6441,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338562?format=json"
-    },
-    {
-      "eventId": "338561",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine the nomination of Hal Duncan, of Texas, to be Deputy Director of the Office of Management and Budget.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-06-16T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssbu00",
-          "name": "Senate Budget"
-        }
-      ],
-      "location": {
-        "room": "608",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338561?format=json"
     },
     {
       "eventId": "119382",
@@ -6250,6 +6477,31 @@
       "location": null,
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119376?format=json"
+    },
+    {
+      "eventId": "119378",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"Lowering Health Care Costs for All Americans: Examining Policies to Increase Health Care Transparency.\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-10T14:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif14",
+          "name": "House Energy and Commerce Subcommittee on Health"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "hr5582",
+        "hr9117"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119378?format=json"
     },
     {
       "eventId": "119375",
@@ -6413,6 +6665,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119254?format=json"
+    },
+    {
+      "eventId": "119304",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Examining the Medicare Physician Fee Schedule, MACRA, and Opportunities for Payment Reforms",
+      "meetingStatus": "Rescheduled",
+      "date": "2026-05-20T18:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif14",
+          "name": "House Energy and Commerce Subcommittee on Health"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119304?format=json"
     },
     {
       "eventId": "119293",
@@ -6661,6 +6935,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338180?format=json"
+    },
+    {
+      "eventId": "119204",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "SAT Streamlining Act: Modernizing Satellite Licensing for the Final Frontier",
+      "meetingStatus": "Scheduled",
+      "date": "2026-04-21T18:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif16",
+          "name": "House Energy and Commerce Subcommittee on Communications and Technology"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119204?format=json"
     },
     {
       "eventId": "119126",
@@ -7492,6 +7788,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/337942?format=json"
     },
     {
+      "eventId": "118917",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Common Schemes, Real Harm: Examining Fraud in Medicare and Medicaid",
+      "meetingStatus": "Scheduled",
+      "date": "2026-02-03T15:30:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif02",
+          "name": "House Energy and Commerce Subcommittee on Oversight and Investigations"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118917?format=json"
+    },
+    {
       "eventId": "118908",
       "congress": 119,
       "chamber": "House",
@@ -7767,6 +8085,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118771?format=json"
     },
     {
+      "eventId": "118773",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Examining Biosecurity at the Intersection of AI and Biology",
+      "meetingStatus": "Scheduled",
+      "date": "2025-12-17T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif02",
+          "name": "House Energy and Commerce Subcommittee on Oversight and Investigations"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118773?format=json"
+    },
+    {
       "eventId": "118764",
       "congress": 119,
       "chamber": "House",
@@ -7875,28 +8215,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118742?format=json"
-    },
-    {
-      "eventId": "118727",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"CFTC Reauthorization: Stakeholder Perspectives\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-12-11T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag00",
-          "name": "House Agriculture"
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118727?format=json"
     },
     {
       "eventId": "337762",
@@ -9134,50 +9452,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118366?format=json"
     },
     {
-      "eventId": "118368",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"For the Purpose of Receiving Testimony from The Honorable Brooke L. Rollins, Secretary, U.S. Department of Agriculture\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-06-11T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag00",
-          "name": "House Agriculture"
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118368?format=json"
-    },
-    {
-      "eventId": "118312",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Supporting Farmers, Strengthening Conservation, Sustaining Working Lands\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-06-05T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag14",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118312?format=json"
-    },
-    {
       "eventId": "337039",
       "congress": 119,
       "chamber": "NoChamber",
@@ -9449,72 +9723,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/336816?format=json"
     },
     {
-      "eventId": "118098",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"American Innovation and the Future of Digital Assets: On-Chain Tools for an Off-Chain World\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-04-09T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag22",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118098?format=json"
-    },
-    {
-      "eventId": "118137",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "U.S. Military Posture and National Security Challenges in the Indo-Pacific Region",
-      "meetingStatus": "Scheduled",
-      "date": "2025-04-09T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsas00",
-          "name": "House Armed Services"
-        }
-      ],
-      "location": {
-        "room": "2118",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118137?format=json"
-    },
-    {
-      "eventId": "118019",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "U.S. Special Operations Forces and Command – Challenges and Resource Priorities for Fiscal Year 2026",
-      "meetingStatus": "Rescheduled",
-      "date": "2025-04-09T12:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsas26",
-          "name": "House Armed Services Subcommittee on Intelligence and Special Operations"
-        }
-      ],
-      "location": {
-        "room": "2118",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118019?format=json"
-    },
-    {
       "eventId": "118023",
       "congress": 119,
       "chamber": "House",
@@ -9557,28 +9765,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118139?format=json"
-    },
-    {
-      "eventId": "118055",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Inside the Biden FBI: Waste, Fraud, Abuse, and a Bureau Leadership in Decline”",
-      "meetingStatus": "Rescheduled",
-      "date": "2025-04-02T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju13",
-          "name": "House Judiciary Subcommittee on Oversight"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118055?format=json"
     },
     {
       "eventId": "118022",
@@ -9647,50 +9833,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118021?format=json"
     },
     {
-      "eventId": "118087",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "U.S. Military Posture and National Security Challenges in North and South America",
-      "meetingStatus": "Scheduled",
-      "date": "2025-04-01T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsas00",
-          "name": "House Armed Services"
-        }
-      ],
-      "location": {
-        "room": "2118",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118087?format=json"
-    },
-    {
-      "eventId": "118073",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Judicial Overreach and Constitutional Limits on the Federal Courts”",
-      "meetingStatus": "Scheduled",
-      "date": "2025-04-01T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju03",
-          "name": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118073?format=json"
-    },
-    {
       "eventId": "118020",
       "congress": 119,
       "chamber": "House",
@@ -9711,28 +9853,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118020?format=json"
-    },
-    {
-      "eventId": "118038",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"The CFTC at 50: Examining the Past and Future of Commodity Markets\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-03-25T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag00",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118038?format=json"
     },
     {
       "eventId": "336706",
@@ -9801,28 +9921,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117961?format=json"
     },
     {
-      "eventId": "117995",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Antitrust Law and the NCAA: Examining the Current Climate”",
-      "meetingStatus": "Scheduled",
-      "date": "2025-03-11T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju05",
-          "name": "House Judiciary Subcommittee on Administrative State, Regulatory Reform, and Antitrust"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117995?format=json"
-    },
-    {
       "eventId": "117960",
       "congress": 119,
       "chamber": "House",
@@ -9843,50 +9941,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117960?format=json"
-    },
-    {
-      "eventId": "117974",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Legislative Reforms to End Lawfare by State and Local Prosecutors”",
-      "meetingStatus": "Scheduled",
-      "date": "2025-03-04T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju10",
-          "name": "House Judiciary Subcommittee on Constitution and Limited Government"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117974?format=json"
-    },
-    {
-      "eventId": "117959",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "The Role of Special Operations in Great Power Competition",
-      "meetingStatus": "Scheduled",
-      "date": "2025-02-26T18:30:00Z",
-      "committees": [
-        {
-          "systemCode": "hsas26",
-          "name": "House Armed Services Subcommittee on Intelligence and Special Operations"
-        }
-      ],
-      "location": {
-        "room": "2118",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117959?format=json"
     },
     {
       "eventId": "117886",
@@ -9933,28 +9987,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117934?format=json"
     },
     {
-      "eventId": "117953",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Strengthening America's Defense Industrial Base, Workforce and Production Lines to Deter War",
-      "meetingStatus": "Scheduled",
-      "date": "2025-02-26T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsas00",
-          "name": "House Armed Services"
-        }
-      ],
-      "location": {
-        "room": "2118",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117953?format=json"
-    },
-    {
       "eventId": "117888",
       "congress": 119,
       "chamber": "House",
@@ -9975,28 +10007,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117888?format=json"
-    },
-    {
-      "eventId": "117871",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Examining the Economic Crisis in Farm Country\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-02-11T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag00",
-          "name": "House Agriculture"
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117871?format=json"
     },
     {
       "eventId": "117857",

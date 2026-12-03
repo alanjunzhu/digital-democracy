@@ -1,0 +1,47 @@
+{
+  "eventId": "119603",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "\"Adoption of New Technologies for Maritime Domain Awareness\"",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-02T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hspw07",
+      "name": ""
+    }
+  ],
+  "location": {
+    "room": "2167",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119603?format=json",
+  "witnesses": [
+    {
+      "name": "Rear Admiral Jon Hickey",
+      "position": "Deputy Commandant for Systems and Chief Acquisition Executive",
+      "organization": "United States Coast Guard"
+    },
+    {
+      "name": "Mr. Thomas Dans",
+      "position": "Chairman",
+      "organization": "United States Arctic Research Commission"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119603/documents/HHRG-119-PW07-20261202-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Agenda",
+      "url": "https://www.congress.gov/119/meeting/house/119603/documents/HHRG-119-PW07-20261202-SD002.pdf",
+      "format": "PDF"
+    }
+  ]
+}

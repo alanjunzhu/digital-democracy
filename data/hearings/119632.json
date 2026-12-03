@@ -1,0 +1,31 @@
+{
+  "eventId": "119632",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Foreign CI Threats to Advanced U.S. Technology Companies (CLOSED)",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-09T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hlig00",
+      "name": "House Intelligence (Permanent Select)"
+    }
+  ],
+  "location": {
+    "room": "-----",
+    "building": "Capitol",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119632?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Jensen Huang",
+      "position": "Corporation President, Chief Executive Officer and Board Director",
+      "organization": "NVIDIA"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": []
+}

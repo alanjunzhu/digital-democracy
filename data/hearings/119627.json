@@ -1,0 +1,42 @@
+{
+  "eventId": "119627",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "The Rise of Robotics: The Next Front in the AI Arms Race",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-09T19:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsfa19",
+      "name": "House Foreign Affairs South and Central Asia Subcommittee"
+    }
+  ],
+  "location": {
+    "room": "2200",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119627?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Brendan Schulman",
+      "position": "Vice President of Policy & Government Relations",
+      "organization": "Boston Dynamics"
+    },
+    {
+      "name": "Mr. Sam Bresnick",
+      "position": "Research Fellow",
+      "organization": "Center for Security and Emerging Technology"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119627/documents/HHRG-119-FA19-20261209-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}

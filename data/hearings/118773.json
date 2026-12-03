@@ -1,0 +1,98 @@
+{
+  "eventId": "118773",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Examining Biosecurity at the Intersection of AI and Biology",
+  "meetingStatus": "Scheduled",
+  "date": "2025-12-17T15:15:00Z",
+  "committees": [
+    {
+      "systemCode": "hsif02",
+      "name": "House Energy and Commerce Subcommittee on Oversight and Investigations"
+    }
+  ],
+  "location": {
+    "room": "2123",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/118773?format=json",
+  "witnesses": [
+    {
+      "name": "Matthew McKnight",
+      "position": "General Manager, Ginkgo Biosecurity",
+      "organization": "Ginkgo Bioworks"
+    },
+    {
+      "name": "Fiona Havers",
+      "position": "",
+      "organization": "Former Lead of the Centers for Disease Control and Prevention Respiratory Virus Hospitalization Surveillance Network Team"
+    },
+    {
+      "name": "James Diggans",
+      "position": "Vice President, Policy and Biosecurity",
+      "organization": "Twist Bioscience Corporation"
+    },
+    {
+      "name": "Jassi Pannu",
+      "position": "Assistant Professor, Department of Environmental Health and Engineering and Senior Scholar",
+      "organization": "Johns Hopkins Bloomberg School of Public Health and Johns Hopkins Center for Health Security"
+    }
+  ],
+  "videos": [
+    {
+      "name": "O&I Hearing: Examining Biosecurity at the Intersection of AI and Biology",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/118773",
+      "format": ""
+    },
+    {
+      "name": "O&I Hearing: Examining Biosecurity at the Intersection of AI and Biology",
+      "url": "https://www.youtube.com/watch?v=n2s_sYFHhPQ",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-20251217-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-20251217-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "01. Motion to Table",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/CRPT-119-IF02-Vote001-20251217.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Member Roster",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-20251217-MbrRoster.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "The Honorable Yvette Clarke",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-MState-C001067-20251217.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "The Honorable Frank Pallone, Jr.",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-MState-A000370-20251217.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "The Honorable Brett Guthrie",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-MState-G000558-20251217.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "The Honorable John Joyce",
+      "url": "https://www.congress.gov/119/meeting/house/118773/documents/HHRG-119-IF02-MState-J000302-20251217.pdf",
+      "format": "PDF"
+    }
+  ]
+}

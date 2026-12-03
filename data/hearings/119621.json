@@ -19,7 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119621?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Ms. Laura Bondank-Harmon",
+      "position": "Manager of Legal Programs",
+      "organization": "CATO Institute"
+    },
+    {
+      "name": "Ms. Chrisanna Elser",
+      "position": "",
+      "organization": ""
+    },
+    {
+      "name": "Mr. Rafael Mangual",
+      "position": "Nick Ohnell Fellow",
+      "organization": "Manhattan Institute"
+    },
+    {
+      "name": "Mr. Max Isaacs",
+      "position": "Director of Technology Law & Policy",
+      "organization": "Policing Projects"
+    }
+  ],
   "videos": [],
   "meetingDocuments": []
 }
