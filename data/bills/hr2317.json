@@ -11,9 +11,9 @@
     "party": "R",
     "state": "NV"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latestActionDate": "2026-09-15",
-  "updateDate": "2026-10-31T02:42:08Z",
+  "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 746.",
+  "latestActionDate": "2026-12-02",
+  "updateDate": "2026-12-04T06:23:29Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2317",
@@ -26,6 +26,14 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Reported By",
+          "date": "2026-12-02T22:49:40Z"
+        },
+        {
+          "name": "Markup By",
+          "date": "2026-12-01T16:00:00Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-09-15T22:12:46Z"
@@ -71,6 +79,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-02",
+      "text": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 746."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report."
+    },
+    {
+      "date": "2026-12-02",
+      "text": "Committee on Energy and Natural Resources. Reported by Senator Lee with an amendment in the nature of a substitute. Without written report."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Committee on Energy and Natural Resources. Ordered to be reported with an amendment in the nature of a substitute favorably."
+    },
     {
       "date": "2026-09-15",
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
@@ -146,14 +170,6 @@
       "date": "2025-03-25",
       "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-03-25",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2025-03-25",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2317/text"

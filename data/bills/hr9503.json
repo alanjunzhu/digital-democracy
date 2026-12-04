@@ -3,7 +3,7 @@
   "type": "H.R.",
   "number": 9503,
   "billId": "hr9503",
-  "title": "Officer Leslie Coffelt U.S. Secret Service Police Act of 2026",
+  "title": "Officer Leslie Coffelt U.S. Secret Service Police Act",
   "introducedDate": "2026-06-29",
   "sponsor": {
     "bioguideId": "R000609",
@@ -11,15 +11,27 @@
     "party": "R",
     "state": "FL"
   },
-  "latestAction": "Ordered to be Reported (Amended) by Voice Vote.",
-  "latestActionDate": "2026-09-16",
-  "updateDate": "2026-11-25T16:35:42Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
+  "latestActionDate": "2026-12-02",
+  "updateDate": "2026-12-04T04:53:28Z",
   "originChamber": "House",
   "policyArea": "Crime and Law Enforcement",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9503",
   "summary": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261130/H9503_SUS_xml.pdf\">draft bill text </a>that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Officer Leslie Coffelt U.S. Secret Service Police Act</strong></p><p>This bill renames the U.S. Secret Service Uniformed Division as the U.S. Secret Service Police and revises federal statutory references accordingly.</p>",
   "cosponsors": 3,
   "committees": [
+    {
+      "name": "Judiciary Committee",
+      "systemCode": "ssju00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-02T17:31:02Z"
+        }
+      ]
+    },
     {
       "name": "Judiciary Committee",
       "systemCode": "hsju00",
@@ -39,6 +51,39 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-02",
+      "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6449)"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 9503.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Considered under suspension of the rules. (consideration: CR H6449-6451)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-01",
+      "text": "Mr. Jordan moved to suspend the rules and pass the bill, as amended.",
+      "chamber": "House"
+    },
     {
       "date": "2026-09-16",
       "text": "Ordered to be Reported (Amended) by Voice Vote.",

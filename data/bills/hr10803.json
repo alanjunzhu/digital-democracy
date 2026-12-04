@@ -11,15 +11,27 @@
     "party": "D",
     "state": "IL"
   },
-  "latestAction": "Referred to the Committee on Homeland Security, and in addition to the Committees on Oversight and Government Reform, the Judiciary, Transportation and Infrastructure, Rules, Foreign Affairs, Financial Services, Armed Services, Intelligence (Permanent Select), Education and Workforce, Appropriations, Ways and Means, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "latestActionDate": "2026-10-13",
-  "updateDate": "2026-11-05T19:06:58Z",
+  "latestAction": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+  "latestActionDate": "2026-10-14",
+  "updateDate": "2026-12-02T09:06:15Z",
   "originChamber": "House",
   "policyArea": "Immigration",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10803",
   "summary": "",
-  "cosponsors": 5,
+  "cosponsors": 6,
   "committees": [
+    {
+      "name": "Homeland Security Committee",
+      "systemCode": "hshm00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-10-13T17:30:15Z"
+        }
+      ]
+    },
     {
       "name": "Energy and Commerce Committee",
       "systemCode": "hsif00",
@@ -163,22 +175,15 @@
           "date": "2026-10-13T17:30:20Z"
         }
       ]
-    },
-    {
-      "name": "Homeland Security Committee",
-      "systemCode": "hshm00",
-      "chamber": "House",
-      "type": "Standing",
-      "activities": [
-        {
-          "name": "Referred To",
-          "date": "2026-10-13T17:30:15Z"
-        }
-      ]
     }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-10-14",
+      "text": "Referred to the Subcommittee on Oversight, Investigations, and Accountability.",
+      "chamber": "House"
+    },
     {
       "date": "2026-10-13",
       "text": "Referred to the Committee on Homeland Security, and in addition to the Committees on Oversight and Government Reform, the Judiciary, Transportation and Infrastructure, Rules, Foreign Affairs, Financial Services, Armed Services, Intelligence (Permanent Select), Education and Workforce, Appropriations, Ways and Means, and Energy and Commerce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
