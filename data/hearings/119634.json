@@ -1,0 +1,31 @@
+{
+  "eventId": "119634",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "\"From Red Tape to Results: Reforming College Accreditation\"",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-10T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsed00",
+      "name": "House Education and Workforce"
+    }
+  ],
+  "location": {
+    "room": "2175",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119634?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119634/documents/HHRG-119-ED00-20261210-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}

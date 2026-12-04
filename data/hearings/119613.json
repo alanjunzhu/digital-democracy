@@ -1,0 +1,31 @@
+{
+  "eventId": "119613",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "“Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident”",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-10T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hshm08",
+      "name": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection"
+    }
+  ],
+  "location": {
+    "room": "310",
+    "building": "Cannon House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119613?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119613/documents/HHRG-119-HM08-20261210-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}

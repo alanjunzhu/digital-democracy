@@ -1,0 +1,31 @@
+{
+  "eventId": "119636",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "“Emerging Drone Threats and the Security of America’s Critical Infrastructure: Lessons from Ukraine, Iran, and the World Cup”",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-10T19:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hshm07",
+      "name": "House Homeland Security Subcommittee on Transportation and Maritime Security"
+    }
+  ],
+  "location": {
+    "room": "310",
+    "building": "Cannon House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119636?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119636/documents/HHRG-119-HM07-20261210-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}
