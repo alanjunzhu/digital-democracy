@@ -89,10 +89,22 @@
   "sponsoredBills": [
     {
       "congress": 119,
+      "type": "H.Res.",
+      "number": 1676,
+      "billId": "hres1676",
+      "title": "Supporting the designation of November 2026 as \"National Homeless Children and Youth Awareness Month\".",
+      "introducedDate": "2026-11-30",
+      "latestAction": "Referred to the House Committee on Financial Services.",
+      "latestActionDate": "2026-11-30",
+      "originChamber": "House",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1676"
+    },
+    {
+      "congress": 119,
       "type": "H.R.",
       "number": 11090,
       "billId": "hr11090",
-      "title": "To provide for interagency coordination and data standards, technology to combat illegal, unreported, and unregulated fishing, ocean innovation prize competitions, the modernization of certain programs of the National Oceanic and Atmospheric Administration, the development of the ocean workforce, a feasibility assessment for the establishment of an Advanced Research Projects Agency-Oceans, and certain oversight related to such activities, and for other purposes.",
+      "title": "BLUE GLOBE Act",
       "introducedDate": "2026-11-19",
       "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committees on Science, Space, and Technology, Transportation and Infrastructure, and Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "latestActionDate": "2026-11-19",
@@ -674,18 +686,6 @@
       "latestActionDate": "2025-06-26",
       "originChamber": "House",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/4151"
-    },
-    {
-      "congress": 119,
-      "type": "H.R.",
-      "number": 4120,
-      "billId": "hr4120",
-      "title": "Supporting the Mental Health of Educators and Staff Act of 2025",
-      "introducedDate": "2025-06-25",
-      "latestAction": "Referred to the Committee on Energy and Commerce, and in addition to the Committee on Education and Workforce, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "latestActionDate": "2025-06-25",
-      "originChamber": "House",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/4120"
     }
   ]
 }

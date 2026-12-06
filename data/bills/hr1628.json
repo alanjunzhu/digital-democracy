@@ -11,15 +11,27 @@
     "party": "R",
     "state": "AL"
   },
-  "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latestActionDate": "2026-12-02",
-  "updateDate": "2026-12-04T04:53:29Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
+  "latestActionDate": "2026-12-03",
+  "updateDate": "2026-12-04T11:56:40Z",
   "originChamber": "House",
   "policyArea": "Finance and Financial Sector",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628",
   "summary": "<p><strong>761st Tank Battalion Congressional Gold Medal Act </strong></p> <p>This bill provides for the award of a Congressional Gold Medal to the 761st Tank Battalion in recognition of their role in the success of Allied forces in Europe during World War II and for the example they set as the first Black soldiers to go to war as part of an American armored unit. </p> <p>Following the award of the gold medal, the gold medal shall be given to the National Museum of African American History and Culture where it shall be available for display and research. </p>",
   "cosponsors": 290,
   "committees": [
+    {
+      "name": "Banking, Housing, and Urban Affairs Committee",
+      "systemCode": "ssbk00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-03T19:15:32Z"
+        }
+      ]
+    },
     {
       "name": "Committee on House Administration",
       "systemCode": "hsha00",
@@ -48,6 +60,10 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-03",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."
+    },
+    {
       "date": "2026-12-02",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "chamber": "House"
@@ -59,7 +75,7 @@
     },
     {
       "date": "2026-12-02",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote."
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6500-6501)"
     },
     {
       "date": "2026-12-02",

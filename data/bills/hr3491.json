@@ -11,9 +11,9 @@
     "party": "D",
     "state": "CO"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions.",
-  "latestActionDate": "2026-07-21",
-  "updateDate": "2026-08-20T22:41:38Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004)",
+  "latestActionDate": "2026-12-03",
+  "updateDate": "2026-12-04T16:20:37Z",
   "originChamber": "House",
   "policyArea": "Health",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3491",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-04T00:52:14Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-07-21T20:33:55Z"
@@ -55,6 +59,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-03",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6004)"
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-03",
+      "text": "Senate Committee on Health, Education, Labor, and Pensions discharged by Unanimous Consent."
+    },
     {
       "date": "2026-07-21",
       "text": "Received in the Senate and Read twice and referred to the Committee on Health, Education, Labor, and Pensions."

@@ -11,27 +11,15 @@
     "party": "D",
     "state": "AL"
   },
-  "latestAction": "Referred to the Committee on Natural Resources, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "latestActionDate": "2026-07-22",
-  "updateDate": "2026-11-19T09:07:47Z",
+  "latestAction": "Referred to the Subcommittee on Federal Lands.",
+  "latestActionDate": "2026-12-03",
+  "updateDate": "2026-12-04T09:06:27Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9849",
   "summary": "",
   "cosponsors": 60,
   "committees": [
-    {
-      "name": "Budget Committee",
-      "systemCode": "hsbu00",
-      "chamber": "House",
-      "type": "Standing",
-      "activities": [
-        {
-          "name": "Referred To",
-          "date": "2026-07-22T15:04:00Z"
-        }
-      ]
-    },
     {
       "name": "Natural Resources Committee",
       "systemCode": "hsii00",
@@ -43,10 +31,27 @@
           "date": "2026-07-22T15:03:50Z"
         }
       ]
+    },
+    {
+      "name": "Budget Committee",
+      "systemCode": "hsbu00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-07-22T15:04:00Z"
+        }
+      ]
     }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-03",
+      "text": "Referred to the Subcommittee on Federal Lands.",
+      "chamber": "House"
+    },
     {
       "date": "2026-07-22",
       "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on the Budget, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
