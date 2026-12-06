@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-05T18:32:25.402Z",
+  "lastUpdated": "2026-12-06T18:34:03.466Z",
   "congress": 119,
   "total": 433,
   "hearings": [
@@ -431,28 +431,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119606?format=json"
     },
     {
-      "eventId": "119635",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-10T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju03",
-          "name": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119635?format=json"
-    },
-    {
       "eventId": "119613",
       "congress": 119,
       "chamber": "House",
@@ -473,6 +451,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119613?format=json"
+    },
+    {
+      "eventId": "119635",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-10T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsju03",
+          "name": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
+        }
+      ],
+      "location": {
+        "room": "2141",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119635?format=json"
     },
     {
       "eventId": "119634",
