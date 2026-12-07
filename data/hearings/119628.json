@@ -19,7 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119628?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Ms. Courtney Patton",
+      "position": "Texas Artist, Songwriter, and Recording Academy Member",
+      "organization": "Courtney Patton Music"
+    },
+    {
+      "name": "Mr. Adam Fazackerley",
+      "position": "Co-Founder and Chief Operating Officer",
+      "organization": "Lay-n-Go"
+    },
+    {
+      "name": "Mr. Brad Watts",
+      "position": "Senior Vice President",
+      "organization": "Global Innovation Policy Center, U.S. Chamber of Commerce"
+    },
+    {
+      "name": "Mr. Eugene Huang",
+      "position": "Co-Founder and Senior Strategy Advisor",
+      "organization": "ProRata.ai"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {

@@ -1,0 +1,33 @@
+{
+  "eventId": "119638",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Meeting",
+  "title": "S. 4668 – Protect College Sports Act of 2026",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-09T17:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsru00",
+      "name": "House Rules"
+    }
+  ],
+  "location": {
+    "room": "H-313",
+    "building": "Capitol",
+    "address": ""
+  },
+  "relatedBillIds": [
+    "s4668"
+  ],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119638?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "S. 4668 – Protect College Sports Act of 2026",
+      "url": "https://www.congress.gov/119/meeting/house/119638/documents/BILLS-119s4668es.pdf",
+      "format": "PDF"
+    }
+  ]
+}
