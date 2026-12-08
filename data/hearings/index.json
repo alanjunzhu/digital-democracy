@@ -1,58 +1,14 @@
 {
-  "lastUpdated": "2026-12-07T23:27:50.300Z",
+  "lastUpdated": "2026-12-08T21:39:41.341Z",
   "congress": 119,
-  "total": 433,
+  "total": 434,
   "hearings": [
-    {
-      "eventId": "338913",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, and James P. Sullivan, to be United States District Judge for the Western District of Texas, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-08T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssju00",
-          "name": "Senate Judiciary"
-        }
-      ],
-      "location": {
-        "room": "216",
-        "building": "Hart Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338913?format=json"
-    },
-    {
-      "eventId": "338914",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Business Meeting",
-      "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-08T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "sscm00",
-          "name": "Senate Commerce, Science, and Transportation"
-        }
-      ],
-      "location": {
-        "room": "253",
-        "building": "Russell Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338914?format=json"
-    },
     {
       "eventId": "338919",
       "congress": 119,
       "chamber": "Senate",
       "type": "Open Hearing",
-      "title": "Hearings to examine S.157, to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, S.941, to prohibit natural asset companies from entering into any agreement with respect to land in the State of Utah or natural assets on or in land in the State of Utah, S.1052, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, S.3719, to authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, S.4005, to amend the Uranium Mill Tailings Radiation Control Act of 1978 to extend the authorization of a disposal site in Mesa County, Colorado, until the site is filled to designed capacity, S.4282, to designate the POW/MIA Memorial and Museum in Jacksonville, Florida, as the National POW/MIA Memorial and Museum, S.5422, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Arkansas Delta National Heritage Area in the State of Arkansas, S.5587, to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States, S.5607, to amend the Secure Rural Schools and Community Self-Determination Act of 2000 to restore the full 75-percent payment to counties from the Oregon and California land-grant fund, S.5608, to extend the Secure Rural Schools and Community Self-Determination Act of 2000, S.5647, to amend the Wild and Scenic Rivers Act to designate certain river segments in the State of Oregon as components of the National Wild and Scenic Rivers System, S.5649, to make additional Federal public land available for selection under the Alaska Native Vietnam era veterans land allotment program, S.5677, to establish the Lone Star Coastal National Recreation Area to conserve, protect, and promote the economic benefits of the natural, cultural, and recreational resources of the Upper and Middle Texas Gulf Coast as a unit of the National Park System, S.5688, to amend the Mineral Leasing Act for Acquired Lands and the Mineral Leasing Act to increase the State share of oil and gas leasing revenue from acquired lands, S.5690, to provide for the replacement of the plaque at Lincoln Memorial commemorating the \"I Have a Dream\" speech of Martin Luther King, Jr, S.5759, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area, H.R.528, to require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, an original bill to promote fish habitat through the enhancement of certain offshore oil and gas platforms and pipelines as artificial reefs, an original bill to authorize restoration and water-management projects in the Great Salt Lake Basin, to direct the evaluation of Federal reclamation projects in the State of Utah for efficiency and rediversion opportunities, to authorize installation of operable gates along the Great Salt Lake causeway, to authorize appropriations therefor, to deauthorize uncommenced or nonredirected Federal reclamation authorizations in the State of Utah,  H.R.1665, to require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, and H.R.3015, to reestablish the National Coal Council in the Department of Energy to provide advice and recommendations to the Secretary of Energy on matters related to coal and the coal industry.",
+      "title": "Hearings to examine S.157, to authorize certain States to take certain actions on certain Federal land to secure an international border of the United States, S.941, to prohibit natural asset companies from entering into any agreement with respect to land in the State of Utah or natural assets on or in land in the State of Utah, S.1052, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System, S.3719, to authorize the Secretary of the Interior to provide funding for the National Law Enforcement Museum, S.4005, to amend the Uranium Mill Tailings Radiation Control Act of 1978 to extend the authorization of a disposal site in Mesa County, Colorado, until the site is filled to designed capacity, S.4282, to designate the POW/MIA Memorial and Museum in Jacksonville, Florida, as the National POW/MIA Memorial and Museum, S.5422, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to designate as a component of the National Heritage Area System the Arkansas Delta National Heritage Area in the State of Arkansas, S.5587, to establish a National Critical Minerals Council within the Executive Office of the President to develop and coordinate the implementation of a national critical mineral and material strategy for the United States, S.5607, to amend the Secure Rural Schools and Community Self-Determination Act of 2000 to restore the full 75-percent payment to counties from the Oregon and California land-grant fund, S.5608, to extend the Secure Rural Schools and Community Self-Determination Act of 2000, S.5647, to amend the Wild and Scenic Rivers Act to designate certain river segments in the State of Oregon as components of the National Wild and Scenic Rivers System, S.5649, to make additional Federal public land available for selection under the Alaska Native Vietnam era veterans land allotment program, S.5677, to establish the Lone Star Coastal National Recreation Area to conserve, protect, and promote the economic benefits of the natural, cultural, and recreational resources of the Upper and Middle Texas Gulf Coast as a unit of the National Park System, S.5688, to amend the Mineral Leasing Act for Acquired Lands and the Mineral Leasing Act to increase the State share of oil and gas leasing revenue from acquired lands, S.5690, to provide for the replacement of the plaque at Lincoln Memorial commemorating the \"I Have a Dream\" speech of Martin Luther King, Jr, S.5759, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to update the local coordinating entity for the Southern Maryland National Heritage Area, H.R.528, to require the Secretary of the Interior to carry out a program for Post-Disaster Reforestation and Restoration Program, an original bill to promote fish habitat through the enhancement of certain offshore oil and gas platforms and pipelines as artificial reefs, H.R.1665, to require the Department of the Interior and the Department of Agriculture to establish online portals to accept, process, and dispose of certain Form 299s, H.R.3015, to reestablish the National Coal Council in the Department of Energy to provide advice and recommendations to the Secretary of Energy on matters related to coal and the coal industry, and H.R.3176, to amend the John D. Dingell, Jr. Conservation, Management, and Recreation Act to reauthorize the National Volcano Early Warning and Monitoring System.",
       "meetingStatus": "Scheduled",
       "date": "2026-12-09T14:30:00Z",
       "committees": [
@@ -85,7 +41,8 @@
         "s5688",
         "s5690",
         "s5759",
-        "s941"
+        "s941",
+        "hr3176"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338919?format=json"
     },
@@ -202,28 +159,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119638?format=json"
     },
     {
-      "eventId": "119626",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Escalation and Looming Threats:\r\nImmediate Security Challenges in the Baltic States",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-09T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsfa14",
-          "name": "House Foreign Affairs Subcommittee on Europe"
-        }
-      ],
-      "location": {
-        "room": "2172",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119626?format=json"
-    },
-    {
       "eventId": "119627",
       "congress": 119,
       "chamber": "House",
@@ -279,6 +214,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119591?format=json"
     },
     {
+      "eventId": "119626",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Escalation and Looming Threats:\r\nImmediate Security Challenges in the Baltic States",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-09T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa14",
+          "name": "House Foreign Affairs Subcommittee on Europe"
+        }
+      ],
+      "location": {
+        "room": "2172",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119626?format=json"
+    },
+    {
       "eventId": "338918",
       "congress": 119,
       "chamber": "Senate",
@@ -332,8 +289,8 @@
       "date": "2026-12-09T21:00:00Z",
       "committees": [
         {
-          "systemCode": "spag00",
-          "name": "Senate Aging (Special)"
+          "systemCode": "ssva00",
+          "name": "Senate Veterans' Affairs"
         }
       ],
       "location": {
@@ -389,28 +346,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338920?format=json"
     },
     {
-      "eventId": "119606",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
-      "meetingStatus": "Rescheduled",
-      "date": "2026-12-10T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsfa05",
-          "name": "House Foreign Affairs East Asia and Pacific Subcommittee"
-        }
-      ],
-      "location": {
-        "room": "2172",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119606?format=json"
-    },
-    {
       "eventId": "119637",
       "congress": 119,
       "chamber": "House",
@@ -431,28 +366,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119637?format=json"
-    },
-    {
-      "eventId": "119635",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-10T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsju03",
-          "name": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
-        }
-      ],
-      "location": {
-        "room": "2141",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119635?format=json"
     },
     {
       "eventId": "119613",
@@ -477,6 +390,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119613?format=json"
     },
     {
+      "eventId": "119606",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "The Hidden Chokepoint: China’s Dominance in Pharmaceuticals",
+      "meetingStatus": "Rescheduled",
+      "date": "2026-12-10T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsfa05",
+          "name": "House Foreign Affairs East Asia and Pacific Subcommittee"
+        }
+      ],
+      "location": {
+        "room": "2172",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119606?format=json"
+    },
+    {
       "eventId": "119634",
       "congress": 119,
       "chamber": "House",
@@ -497,6 +432,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119634?format=json"
+    },
+    {
+      "eventId": "119635",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Agents of Change: The Current State of Artificial Intelligence Policy”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-10T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsju03",
+          "name": "House Judiciary Subcommittee on Courts, Intellectual Property, Artificial Intelligence, and the Internet"
+        }
+      ],
+      "location": {
+        "room": "2141",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119635?format=json"
     },
     {
       "eventId": "338921",
@@ -543,6 +500,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338940?format=json"
     },
     {
+      "eventId": "119631",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Beyond Go-Live: VA Electronic Health Record Modernization Status Update”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-10T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsvr00",
+          "name": "House Veterans' Affairs"
+        }
+      ],
+      "location": {
+        "room": "360",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119631?format=json"
+    },
+    {
       "eventId": "119632",
       "congress": 119,
       "chamber": "House",
@@ -587,28 +566,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119636?format=json"
     },
     {
-      "eventId": "119631",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Beyond Go-Live: VA Electronic Health Record Modernization Status Update”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-10T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsvr00",
-          "name": "House Veterans' Affairs"
-        }
-      ],
-      "location": {
-        "room": "360",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119631?format=json"
-    },
-    {
       "eventId": "338941",
       "congress": 119,
       "chamber": "Senate",
@@ -651,6 +608,138 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338942?format=json"
+    },
+    {
+      "eventId": "119641",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-15T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsgo16",
+          "name": "House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency"
+        }
+      ],
+      "location": {
+        "room": "2154",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119641?format=json"
+    },
+    {
+      "eventId": "119639",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"The Power of Employee Ownership\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-15T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsed02",
+          "name": "House Education and Workforce Subcommittee on Health, Employment, Labor, and Pensions"
+        }
+      ],
+      "location": {
+        "room": "2175",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119639?format=json"
+    },
+    {
+      "eventId": "338960",
+      "congress": 119,
+      "chamber": "NoChamber",
+      "type": "Open Hearing",
+      "title": "To receive a briefing on the cold front, focusing on deterring Russia in the Artic and defending NATO's northern flank.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-15T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "jcse00",
+          "name": "Commission on Security and Cooperation in Europe (U.S. Helsinki Commission)"
+        }
+      ],
+      "location": {
+        "room": "360",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338960?format=json"
+    },
+    {
+      "eventId": "119640",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "HEARING",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hlzs00",
+          "name": ""
+        }
+      ],
+      "location": {
+        "room": "HVC 210",
+        "building": "Capitol",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119640?format=json"
+    },
+    {
+      "eventId": "338914",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider the nominations of Peter A. Feldman, of the District of Columbia, to be a Commissioner of the Consumer Product Safety Commission, Christopher Mufarrige, of Texas, to be a Federal Trade Commissioner, and Loren Smith, Jr., of Virginia, to be an Assistant Secretary of Transportation.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-08T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "sscm00",
+          "name": "Senate Commerce, Science, and Transportation"
+        }
+      ],
+      "location": {
+        "room": "253",
+        "building": "Russell Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338914?format=json"
+    },
+    {
+      "eventId": "338913",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Business Meeting",
+      "title": "Business meeting to consider the nominations of Gregory Todd Butler, of Mississippi, to be United States Circuit Judge for the Fifth Circuit, James Cody Hiland, of Arkansas, to be United States Circuit Judge for the Eighth Circuit, Samuel D. Adkisson, to be United States District Judge for the Eastern District of Tennessee, Philip Lawrence Aubart, to be United States District Judge for the Middle District of North Carolina, Philip Axt, to be United States District Judge for the District of North Dakota, Joseph Patrick Falvey, to be United States District Judge for the Northern District of Indiana, Eric James Hamilton, to be United States District Judge for the District of Nebraska, Bradford J. Kelley, to be United States District Judge for the Eastern District of Louisiana, William Grayson Lambert, to be United States District Judge for the District of South Carolina, Brian S. Meyers, to be United States District Judge for the Eastern District of North Carolina, and James P. Sullivan, to be United States District Judge for the Western District of Texas, and Arthur Kleinschmidt, of Virginia, to be an Assistant Attorney General, Department of Justice.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-08T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "ssju00",
+          "name": "Senate Judiciary"
+        }
+      ],
+      "location": {
+        "room": "216",
+        "building": "Hart Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338913?format=json"
     },
     {
       "eventId": "338917",
@@ -9012,28 +9101,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118560?format=json"
     },
     {
-      "eventId": "118564",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Foundations First: Reclaiming Reading and Math through Proven Instruction\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-09-03T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed14",
-          "name": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118564?format=json"
-    },
-    {
       "eventId": "337302",
       "congress": 119,
       "chamber": "NoChamber",
@@ -9168,28 +9235,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/337260?format=json"
     },
     {
-      "eventId": "118497",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Safe Workplaces, Stronger Partnerships: The Future of OSHA Compliance Assistance\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-07-16T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed10",
-          "name": "House Education and Workforce Subcommittee on Workforce Protections"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118497?format=json"
-    },
-    {
       "eventId": "118501",
       "congress": 119,
       "chamber": "House",
@@ -9218,28 +9263,6 @@
         "hr3419"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118501?format=json"
-    },
-    {
-      "eventId": "118469",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Antisemitism in Higher Education: Examining the Role of Faculty, Funding, and Ideology”",
-      "meetingStatus": "Rescheduled",
-      "date": "2025-07-15T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed00",
-          "name": "House Education and Workforce"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118469?format=json"
     },
     {
       "eventId": "337125",

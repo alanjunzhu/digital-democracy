@@ -1,0 +1,31 @@
+{
+  "eventId": "119641",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "“Protecting Taxpayer Dollars: Eliminating Waste, Fraud and Abuse in SBA Programs”",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-15T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsgo16",
+      "name": "House Oversight and Government Reform Subcommittee on Delivering on Government Efficiency"
+    }
+  ],
+  "location": {
+    "room": "2154",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119641?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119641/documents/HHRG-119-GO16-20261215-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}

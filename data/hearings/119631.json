@@ -19,12 +19,23 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119631?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mr. Lawrence Ellison",
+      "position": "Executive Chair of the Board of Directors and Chief Technology Officer",
+      "organization": "Oracle Corporation"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {
       "name": "Hearing Notice",
       "url": "https://www.congress.gov/119/meeting/house/119631/documents/HHRG-119-VR00-20261210-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119631/documents/HHRG-119-VR00-WList-20261210.pdf",
       "format": "PDF"
     }
   ]

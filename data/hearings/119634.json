@@ -19,7 +19,13 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119634?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mr. Nicholas Kent",
+      "position": "Under Secretary of Education",
+      "organization": "U.S. Department of Education"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {
