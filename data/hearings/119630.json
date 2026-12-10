@@ -19,7 +19,30 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119630?format=json",
-  "witnesses": [],
-  "videos": [],
-  "meetingDocuments": []
+  "witnesses": [
+    {
+      "name": "The Honorable Scott Hutchins",
+      "position": "Under Secretary, Research, Education, and Economics",
+      "organization": "United States Department of Agriculture"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Hearing to Receive Testimony from USDA Under Secretary Scott Hutchins",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119630",
+      "format": ""
+    },
+    {
+      "name": "Hearing to Receive Testimony from USDA Under Secretary Scott Hutchins",
+      "url": "https://www.youtube.com/watch?v=0-qVx7ldt3k",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Witness-List_12.09.2026",
+      "url": "https://www.congress.gov/119/meeting/house/119630/documents/HHRG-119-AG00-WList-20261209.pdf",
+      "format": "PDF"
+    }
+  ]
 }

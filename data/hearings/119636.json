@@ -19,12 +19,49 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119636?format=json",
-  "witnesses": [],
-  "videos": [],
+  "witnesses": [
+    {
+      "name": "Ms. Lisa Ellman",
+      "position": "Chief Executive Officer",
+      "organization": "Commercial Drone Alliance"
+    },
+    {
+      "name": "Mr. Brett Feddersen",
+      "position": "President and Chief Executive Officer",
+      "organization": "Association for Uncrewed Vehicle Systems International"
+    },
+    {
+      "name": "Mr. Jeff Gunnulfsen",
+      "position": "Assistant Vice President of Security and Risk Management",
+      "organization": "American Fuel and Petrochemical Manufacturers"
+    },
+    {
+      "name": "Ms. Maggie O’Connell",
+      "position": "Vice President of Security, Reliability, and Resilience",
+      "organization": "Interstate Natural Gas Association of America"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Drone Threats & the Security of Our Critical Infrastructure: Lessons from Ukraine, Iran, & World Cup",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119636",
+      "format": ""
+    },
+    {
+      "name": "Drone Threats & the Security of Our Critical Infrastructure: Lessons from Ukraine, Iran, & World Cup",
+      "url": "https://www.youtube.com/watch?v=rC0Agq-Ty6E",
+      "format": ""
+    }
+  ],
   "meetingDocuments": [
     {
       "name": "Hearing Notice",
       "url": "https://www.congress.gov/119/meeting/house/119636/documents/HHRG-119-HM07-20261210-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119636/documents/HHRG-119-HM07-WList-20261210.pdf",
       "format": "PDF"
     }
   ]

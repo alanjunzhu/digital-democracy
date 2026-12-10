@@ -1,0 +1,36 @@
+{
+  "eventId": "338963",
+  "congress": 119,
+  "chamber": "Senate",
+  "type": "Open Hearing",
+  "title": "An oversight hearing to examine the Prudential regulators.",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-15T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "ssbk00",
+      "name": "Senate Banking, Housing, and Urban Affairs"
+    }
+  ],
+  "location": {
+    "room": "538",
+    "building": "Dirksen Senate Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338963?format=json",
+  "witnesses": [],
+  "videos": [
+    {
+      "name": "An oversight hearing to examine the Prudential regulators.",
+      "url": "https://www.congress.gov/event/119th-Congress/senate-event/338963",
+      "format": ""
+    },
+    {
+      "name": "An oversight hearing to examine the Prudential regulators.",
+      "url": "https://www.senate.gov/isvp/?comm=banking&filename=banking121526",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": []
+}

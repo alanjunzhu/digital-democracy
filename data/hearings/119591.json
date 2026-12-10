@@ -30,8 +30,105 @@
     "hr4328"
   ],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119591?format=json",
-  "witnesses": [],
-  "videos": [],
+  "witnesses": [
+    {
+      "name": "Mr. Doug Melville",
+      "position": "",
+      "organization": "Family of General Benjamin O. Davis Jr, Commander of the Tuskegee Airmen"
+    },
+    {
+      "name": "The Honorable Harriet Hageman",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Shomari Figures",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Dusty Johnson",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Dina Titus",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Celeste Maloy",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Jeff Hurd",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "The Honorable Steny Hoyer",
+      "position": "Member of Congress",
+      "organization": ""
+    },
+    {
+      "name": "Mr. Jeremiah Rieman",
+      "position": "Executive Director",
+      "organization": "Wyoming County Commissioners Association"
+    },
+    {
+      "name": "The Honorable Megan Degenfelder",
+      "position": "Member",
+      "organization": "Wyoming State Board of Land Commissioners"
+    },
+    {
+      "name": "Ms. Erica Byrd",
+      "position": "Mother of Childhood Cancer Survivor",
+      "organization": ""
+    },
+    {
+      "name": "Mr. Joe Miller",
+      "position": "Pennington County Highway Superintendent",
+      "organization": "Pennington County"
+    },
+    {
+      "name": "Mr. Ben Burr",
+      "position": "Executive DIrector",
+      "organization": "BlueRibbon Coalition"
+    },
+    {
+      "name": "Ms. Quinn Brett",
+      "position": "Founder and Director",
+      "organization": "Dovetail Trail Consulting LLC"
+    },
+    {
+      "name": "Mr. Daryl Davis",
+      "position": "Co-Founder and Global Ambassador",
+      "organization": "Prohuman Foundation"
+    },
+    {
+      "name": "Ms. I Ling Thompson",
+      "position": "CEO and President",
+      "organization": "The Foundation for America's Public Lands"
+    },
+    {
+      "name": "Ms. Lucille Walker",
+      "position": "President and CEO",
+      "organization": "Southern Maryland National Heritage Area Inc."
+    }
+  ],
+  "videos": [
+    {
+      "name": "Legislative Hearing",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119591",
+      "format": ""
+    },
+    {
+      "name": "Legislative Hearing",
+      "url": "https://www.youtube.com/watch?v=Xg2Mzw82C54",
+      "format": ""
+    }
+  ],
   "meetingDocuments": [
     {
       "name": "H.R. 1472 (Rep. Hageman), \"Wyoming Public Lands Initiative Act of 2025\"",
@@ -96,6 +193,31 @@
     {
       "name": "Hearing Notice",
       "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD012-U1.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Hearing Memo",
+      "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD010.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "DOI FTR - Statement 12.09.26",
+      "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD020.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "USFS FTR - Statement 12.09.26",
+      "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD021.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Rep. Figures FTR -  East Coast Chapter TAI Letter of Support",
+      "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD022.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Rep. Figures FTR - Tuskegee Airmen Inc Letter of Support",
+      "url": "https://www.congress.gov/119/meeting/house/119591/documents/HHRG-119-II10-20261209-SD023.pdf",
       "format": "PDF"
     }
   ]

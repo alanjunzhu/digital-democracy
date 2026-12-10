@@ -19,12 +19,49 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119613?format=json",
-  "witnesses": [],
-  "videos": [],
+  "witnesses": [
+    {
+      "name": "Mr. Robert Lee",
+      "position": "Chief Executive Officer and Co-Founder",
+      "organization": "Dragos, Inc."
+    },
+    {
+      "name": "Ms. Stacy O'Mara",
+      "position": "Chief Policy Officer",
+      "organization": "Armadin, Inc."
+    },
+    {
+      "name": "Ms. Tatyana Bolton",
+      "position": "Executive Director",
+      "organization": "Operational Technology Cybersecurity Coalition"
+    },
+    {
+      "name": "Ms. Aya Ibrahim",
+      "position": "Senior Economic and National Security Fellow",
+      "organization": "AI Now Institute"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119613",
+      "format": ""
+    },
+    {
+      "name": "Not If, But When: Frontier AI, Encryption Risks, and America’s Readiness for a Major Incident",
+      "url": "https://www.youtube.com/watch?v=96a-IfRmyO8",
+      "format": ""
+    }
+  ],
   "meetingDocuments": [
     {
       "name": "Hearing Notice",
       "url": "https://www.congress.gov/119/meeting/house/119613/documents/HHRG-119-HM08-20261210-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119613/documents/HHRG-119-HM08-WList-20261210.pdf",
       "format": "PDF"
     }
   ]
