@@ -1,0 +1,35 @@
+{
+  "eventId": "118856",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Meeting",
+  "title": "S. 4668 – Protect College Sports Act of 2026; H.R. 11244 – Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 – Foreign Intelligence Accountability Act",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-14T21:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsru00",
+      "name": "House Rules"
+    }
+  ],
+  "location": {
+    "room": "H-313",
+    "building": "Capitol",
+    "address": ""
+  },
+  "relatedBillIds": [
+    "s4668",
+    "hr11245",
+    "hr11244"
+  ],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/118856?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "S. 4668 – Protect College Sports Act of 2026",
+      "url": "https://www.congress.gov/119/meeting/house/118856/documents/BILLS-119s4668es.pdf",
+      "format": "PDF"
+    }
+  ]
+}

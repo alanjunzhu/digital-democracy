@@ -19,12 +19,33 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119641?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Ms. Rachel Greszler",
+      "position": "Senior Fellow, Plymouth Institute for Free Enterprise",
+      "organization": "Advancing American Freedom"
+    },
+    {
+      "name": "Mr. Dan Kowalski",
+      "position": "Director, Grover M. Hermann Center for the Federal Budget",
+      "organization": "The Heritage Foundation"
+    },
+    {
+      "name": "Mr. William Yeatman",
+      "position": "Director, Regulatory Studies Center",
+      "organization": "George Washington University"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {
       "name": "Notice",
       "url": "https://www.congress.gov/119/meeting/house/119641/documents/HHRG-119-GO16-20261215-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Memo",
+      "url": "https://www.congress.gov/119/meeting/house/119641/documents/HHRG-119-GO16-20261215-SD002.pdf",
       "format": "PDF"
     }
   ]

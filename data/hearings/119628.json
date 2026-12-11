@@ -21,11 +21,6 @@
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119628?format=json",
   "witnesses": [
     {
-      "name": "Ms. Courtney Patton",
-      "position": "Texas Artist, Songwriter, and Recording Academy Member",
-      "organization": "Courtney Patton Music"
-    },
-    {
       "name": "Mr. Adam Fazackerley",
       "position": "Co-Founder and Chief Operating Officer",
       "organization": "Lay-n-Go"
@@ -39,6 +34,11 @@
       "name": "Mr. Eugene Huang",
       "position": "Co-Founder and Senior Strategy Advisor",
       "organization": "ProRata.ai"
+    },
+    {
+      "name": "Ms. Courtney Patton",
+      "position": "Texas Artist, Songwriter, and Recording Academy Member",
+      "organization": "Courtney Patton Music"
     }
   ],
   "videos": [],
@@ -51,6 +51,26 @@
     {
       "name": "Public Memo",
       "url": "https://www.congress.gov/119/meeting/house/119628/documents/HHRG-119-SM00-20261209-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "UC-Minority-House Committee on\r\nSmall Business Democratic Staff Report-Letter for the Record",
+      "url": "https://www.congress.gov/119/meeting/house/119628/documents/HHRG-119-SM00-20261209-SD003.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "UC-Minority-GAO Report-Letter for the Record",
+      "url": "https://www.congress.gov/119/meeting/house/119628/documents/HHRG-119-SM00-20261209-SD004.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "UC-Majority-TPA-Letter for the Record",
+      "url": "https://www.congress.gov/119/meeting/house/119628/documents/HHRG-119-SM00-20261209-SD005.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "UC-Majority-SIIA-Letter for the Record",
+      "url": "https://www.congress.gov/119/meeting/house/119628/documents/HHRG-119-SM00-20261209-SD006.pdf",
       "format": "PDF"
     },
     {

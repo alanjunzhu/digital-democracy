@@ -21,6 +21,11 @@
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119613?format=json",
   "witnesses": [
     {
+      "name": "Ms. Aya Ibrahim",
+      "position": "Senior Economic and National Security Fellow",
+      "organization": "AI Now Institute"
+    },
+    {
       "name": "Mr. Robert Lee",
       "position": "Chief Executive Officer and Co-Founder",
       "organization": "Dragos, Inc."
@@ -34,11 +39,6 @@
       "name": "Ms. Tatyana Bolton",
       "position": "Executive Director",
       "organization": "Operational Technology Cybersecurity Coalition"
-    },
-    {
-      "name": "Ms. Aya Ibrahim",
-      "position": "Senior Economic and National Security Fellow",
-      "organization": "AI Now Institute"
     }
   ],
   "videos": [

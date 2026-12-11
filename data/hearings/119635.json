@@ -19,7 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119635?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mr. Neil Chilson",
+      "position": "Head of AI Policy",
+      "organization": "Abundance Institute"
+    },
+    {
+      "name": "Mr. Drew Bagley",
+      "position": "Chief Privacy and Policy Officer",
+      "organization": "CrowdStrike Holdings, Inc."
+    },
+    {
+      "name": "Ms. Chinmayi Sharma",
+      "position": "Associate Professor of Law",
+      "organization": "Fordham School of Law"
+    },
+    {
+      "name": "Mr. Benjamin Brooks",
+      "position": "Head of Public Policy",
+      "organization": "Black Forest Labs, Inc."
+    }
+  ],
   "videos": [
     {
       "name": "Agents of Change: The Current State of Artificial Intelligence Policy",
@@ -32,5 +53,11 @@
       "format": ""
     }
   ],
-  "meetingDocuments": []
+  "meetingDocuments": [
+    {
+      "name": "A statement for the record from the National Multifamily Housing Council, the National Apartment Association, and the Real Estate Technology & Transformation Center, submitted for the Record by Mr. Issa of CA",
+      "url": "https://www.congress.gov/119/meeting/house/119635/documents/HHRG-119-JU03-20261210-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
 }
