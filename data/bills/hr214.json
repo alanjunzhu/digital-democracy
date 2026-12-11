@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "214",
+  "number": 214,
   "billId": "hr214",
   "title": "District of Columbia Legislative Home Rule Act",
   "introducedDate": "2025-01-06",
@@ -13,14 +13,37 @@
   },
   "latestAction": "Referred to the Committee on Oversight and Government Reform, and in addition to the Committee on Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latestActionDate": "2025-01-06",
+  "updateDate": "2026-12-10T19:40:00Z",
   "originChamber": "House",
   "policyArea": "Government Operations and Politics",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/214",
   "summary": "<p><strong>District of Columbia Legislative Home Rule Act</strong></p><p>This bill eliminates the authority of Congress to nullify recently enacted laws of the District of Columbia (DC).</p><p>Current law generally provides Congress with a 30-day period in which to review and nullify measures enacted by the DC Council (60 days for measures involving criminal law).&nbsp;An enacted measure is nullified if Congress passes and&nbsp;the President signs a joint resolution of disapproval. If there is no congressional action during the review period, the measure becomes law.</p><p>The bill eliminates this&nbsp;congressional review period and process.</p>",
   "cosponsors": 0,
   "committees": [
-    "Rules Committee",
-    "Oversight and Government Reform Committee"
+    {
+      "name": "Rules Committee",
+      "systemCode": "hsru00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-06T17:00:10Z"
+        }
+      ]
+    },
+    {
+      "name": "Oversight and Government Reform Committee",
+      "systemCode": "hsgo00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-06T17:00:05Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

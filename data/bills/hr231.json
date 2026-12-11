@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "231",
+  "number": 231,
   "billId": "hr231",
   "title": "Colorado River Basin System Conservation Extension Act of 2025",
   "introducedDate": "2025-01-07",
@@ -13,13 +13,33 @@
   },
   "latestAction": "Ordered to be Reported (Amended) by Unanimous Consent.",
   "latestActionDate": "2025-02-12",
+  "updateDate": "2026-12-10T18:41:21Z",
   "originChamber": "House",
   "policyArea": "Water Resources Development",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/231",
   "summary": "<p><strong>Colorado River Basin System Conservation Extension Act of 2025</strong></p><p>This bill extends through FY2026 the Bureau of Reclamation's pilot projects&nbsp;to increase water levels in the Upper Colorado River Basin and Lake Mead due to drought conditions.</p>",
   "cosponsors": 2,
   "committees": [
-    "Natural Resources Committee"
+    {
+      "name": "Natural Resources Committee",
+      "systemCode": "hsii00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Markup By",
+          "date": "2025-02-12T22:24:06Z"
+        },
+        {
+          "name": "Discharged from",
+          "date": "2025-02-12T21:37:01Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-07T16:01:40Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

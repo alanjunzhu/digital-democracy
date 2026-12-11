@@ -11,15 +11,27 @@
     "party": "R",
     "state": "MN"
   },
-  "latestAction": "Referred to the House Committee on Ways and Means.",
-  "latestActionDate": "2025-12-12",
-  "updateDate": "2026-12-04T19:44:50Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Finance.",
+  "latestActionDate": "2026-12-09",
+  "updateDate": "2026-12-10T11:56:37Z",
   "originChamber": "House",
   "policyArea": "Taxation",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6685",
   "summary": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/H6685_SUS_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p>This bill exempts certain multiemployer retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement from the automatic enrollment requirements.</p><p>Under current law, certain retirement plans, such as 401(k) and 403(b) plans (types of defined contribution retirement plans) are required to allow employers to automatically enroll employees and contribute a portion of employees’ wages to such plans (unless the employee makes an election not to contribute or to contribute a different amount to the plan). Exceptions apply for defined contribution plans maintained by government entities and churches.</p><p>The bill expands the types of retirement plans that are exempt from the automatic enrollment requirements to include multiemployer defined contribution retirement plans that are sponsored by more than one employer and maintained as part of a collective bargaining agreement.</p>",
   "cosponsors": 18,
   "committees": [
+    {
+      "name": "Finance Committee",
+      "systemCode": "ssfi00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-09T20:51:20Z"
+        }
+      ]
+    },
     {
       "name": "Ways and Means Committee",
       "systemCode": "hswm00",
@@ -35,6 +47,39 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-09",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6590)"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 6685.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Considered under suspension of the rules. (consideration: CR H6590-6591)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-08",
+      "text": "Mr. Smith (MO) moved to suspend the rules and pass the bill, as amended.",
+      "chamber": "House"
+    },
     {
       "date": "2025-12-12",
       "text": "Referred to the House Committee on Ways and Means.",

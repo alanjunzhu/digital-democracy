@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "209",
+  "number": 209,
   "billId": "hr209",
   "title": "Inaction Has Consequences Act",
   "introducedDate": "2025-01-03",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on House Administration.",
   "latestActionDate": "2025-01-03",
+  "updateDate": "2026-12-10T19:29:34Z",
   "originChamber": "House",
   "policyArea": "Economics and Public Finance",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/209",
   "summary": "<p><strong>Inaction Has Consequences Act </strong></p><p>This bill withholds the salaries of Members of a chamber of Congress that has not passed each of the annual appropriations bills before the beginning of the fiscal year, beginning with FY2026. Salaries are released on the earlier of (1) the date on which the chamber of Congress passes the bills, or (2) the last day of the Congress.</p>",
   "cosponsors": 2,
   "committees": [
-    "Committee on House Administration"
+    {
+      "name": "Committee on House Administration",
+      "systemCode": "hsha00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-03T16:17:40Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

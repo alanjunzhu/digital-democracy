@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "208",
+  "number": 208,
   "billId": "hr208",
   "title": "No Budget, No Pay Act",
   "introducedDate": "2025-01-03",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on House Administration.",
   "latestActionDate": "2025-01-03",
+  "updateDate": "2026-12-10T19:27:34Z",
   "originChamber": "House",
   "policyArea": "Economics and Public Finance",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/208",
   "summary": "<p><strong>No Budget, No Pay Act </strong></p><p>This bill withholds the salaries of Members of a chamber of Congress that has not agreed to a budget resolution for the next fiscal year&nbsp;by April 15, as required by the Congressional Budget Act of 1974.</p><p>Salaries are withheld from April 16 until the earlier of (1) the day on which the chamber of Congress agrees to a budget resolution for the next fiscal year, or (2) the last day of the Congress.</p>",
   "cosponsors": 3,
   "committees": [
-    "Committee on House Administration"
+    {
+      "name": "Committee on House Administration",
+      "systemCode": "hsha00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-03T16:17:25Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

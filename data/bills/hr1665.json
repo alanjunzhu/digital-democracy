@@ -11,9 +11,9 @@
     "party": "R",
     "state": "FL"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latestActionDate": "2026-03-17",
-  "updateDate": "2026-11-23T17:26:59Z",
+  "latestAction": "Committee on Energy and Natural Resources. Hearings held.",
+  "latestActionDate": "2026-12-09",
+  "updateDate": "2026-12-10T11:56:43Z",
   "originChamber": "House",
   "policyArea": "Science, Technology, Communications",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1665",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Hearings By (full committee)",
+          "date": "2026-12-09T16:33:11Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-03-17T20:22:04Z"
@@ -91,6 +95,10 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-09",
+      "text": "Committee on Energy and Natural Resources. Hearings held."
+    },
     {
       "date": "2026-03-17",
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
@@ -179,11 +187,6 @@
     {
       "date": "2025-04-09",
       "text": "Ordered to be Reported by Unanimous Consent.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-04-09",
-      "text": "Committee Consideration and Mark-up Session Held",
       "chamber": "House"
     }
   ],

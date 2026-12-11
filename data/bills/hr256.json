@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "256",
+  "number": 256,
   "billId": "hr256",
   "title": "SAVE Act",
   "introducedDate": "2025-01-09",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on Energy and Commerce.",
   "latestActionDate": "2025-01-09",
+  "updateDate": "2026-12-10T20:27:36Z",
   "originChamber": "House",
   "policyArea": "Energy",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/256",
   "summary": "<p><strong>Save America’s Valuable Energy Act or the SAVE Act</strong></p><p>This bill directs the Department of Energy to prohibit the sale of petroleum products (e.g., crude oil) from the Strategic Petroleum Reserve to entities headquartered in Russia,&nbsp;Belarus, Burma, China, Cuba, Iran, North Korea, Syria, or&nbsp;Venezuela.</p>",
   "cosponsors": 7,
   "committees": [
-    "Energy and Commerce Committee"
+    {
+      "name": "Energy and Commerce Committee",
+      "systemCode": "hsif00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:35:15Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

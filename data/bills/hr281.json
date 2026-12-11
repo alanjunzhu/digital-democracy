@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "281",
+  "number": 281,
   "billId": "hr281",
   "title": "Grizzly Bear State Management Act",
   "introducedDate": "2025-01-09",
@@ -13,13 +13,33 @@
   },
   "latestAction": "Placed on the Union Calendar, Calendar No. 281.",
   "latestActionDate": "2025-10-03",
+  "updateDate": "2026-12-10T20:34:45Z",
   "originChamber": "House",
   "policyArea": "Environmental Protection",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/281",
   "summary": "<p><strong>Grizzly Bear State Management Act of 2025</strong></p><p>This bill requires the&nbsp;U.S. Fish and Wildlife Service&nbsp;to&nbsp;reissue the final rule&nbsp;titled&nbsp;<em>Endangered and Threatened Wildlife and Plants; Removing the Greater Yellowstone Ecosystem Population of Grizzly Bears From the Federal List of Endangered and Threatened Wildlife&nbsp;</em>and published on&nbsp;June 30, 2017.</p><p>In addition, the bill exempts the rule from judicial review.</p>",
   "cosponsors": 4,
   "committees": [
-    "Natural Resources Committee"
+    {
+      "name": "Natural Resources Committee",
+      "systemCode": "hsii00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Reported By",
+          "date": "2025-10-03T20:19:09Z"
+        },
+        {
+          "name": "Markup By",
+          "date": "2025-07-15T21:15:40Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:31:05Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

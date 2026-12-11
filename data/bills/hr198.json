@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "198",
+  "number": 198,
   "billId": "hr198",
   "title": "SERVE Our Communities Act",
   "introducedDate": "2025-01-03",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on the Judiciary.",
   "latestActionDate": "2025-01-03",
+  "updateDate": "2026-12-10T16:46:48Z",
   "originChamber": "House",
   "policyArea": "Crime and Law Enforcement",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/198",
   "summary": "<p><strong>Stop Enabling Repeat Violence and Endangering Our Communities Act or the SERVE Our Communities Act</strong></p> <p>This bill authorizes the Bureau of Justice Assistance to make grants to states and local governments for mentoring, transitional services, and training to help offenders successfully reintegrate back into the community after incarceration. To be eligible for a grant, a state or local government must take steps to prevent repeat offenses by violent offenders and allow a state court or magistrate to consider the danger an individual poses to the community when determining bail or pretrial release conditions. <br/> </p>",
   "cosponsors": 6,
   "committees": [
-    "Judiciary Committee"
+    {
+      "name": "Judiciary Committee",
+      "systemCode": "hsju00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-03T16:21:45Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

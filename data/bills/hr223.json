@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "223",
+  "number": 223,
   "billId": "hr223",
   "title": "Preventing Unjust Red Flag Laws Act of 2025",
   "introducedDate": "2025-01-07",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on the Judiciary.",
   "latestActionDate": "2025-01-07",
+  "updateDate": "2026-12-10T19:45:17Z",
   "originChamber": "House",
   "policyArea": "Crime and Law Enforcement",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/223",
   "summary": "<p><strong>Preventing Unjust Red Flag Laws Act of 2025</strong></p><p>This bill prohibits the use of federal funds to implement or enforce red flag laws. The term <em>red flag law</em> means a risk-based, temporary, and preemptive protective order that authorizes the removal of a firearm without due process.</p>",
   "cosponsors": 2,
   "committees": [
-    "Judiciary Committee"
+    {
+      "name": "Judiciary Committee",
+      "systemCode": "hsju00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-07T16:01:45Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [
