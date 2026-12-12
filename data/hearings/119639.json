@@ -19,7 +19,28 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119639?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "Mrs. Rachel Hockenberger",
+      "position": "Chief Executive Officer",
+      "organization": "Parman Holdings Corporation"
+    },
+    {
+      "name": "Mr. Keith Dixon",
+      "position": "Supply Chain Director",
+      "organization": "AMBAC International"
+    },
+    {
+      "name": "Mr. Brandon Rees",
+      "position": "Deputy Director",
+      "organization": "Corporations and Capital Markets, American Federation of Labor and Congress of Industrial Organizations (AFL-CIO)"
+    },
+    {
+      "name": "Mrs. Laura Delgado",
+      "position": "Operations Supervisor",
+      "organization": "Proponent"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {

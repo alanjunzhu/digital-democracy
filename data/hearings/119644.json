@@ -1,0 +1,31 @@
+{
+  "eventId": "119644",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-23T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hssy00",
+      "name": "House Science, Space, and Technology"
+    }
+  ],
+  "location": {
+    "room": "2318",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json",
+  "witnesses": [],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119644/documents/HHRG-119-SY00-20261223-SD001.pdf",
+      "format": "PDF"
+    }
+  ]
+}
