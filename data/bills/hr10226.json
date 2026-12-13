@@ -11,15 +11,27 @@
     "party": "D",
     "state": "PA"
   },
-  "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-  "latestActionDate": "2026-09-02",
-  "updateDate": "2026-11-19T16:26:45Z",
+  "latestAction": "Referred to the Subcommittee on Border Security and Enforcement.",
+  "latestActionDate": "2026-09-03",
+  "updateDate": "2026-12-12T09:11:58Z",
   "originChamber": "House",
   "policyArea": "Immigration",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/10226",
   "summary": "",
-  "cosponsors": 7,
+  "cosponsors": 8,
   "committees": [
+    {
+      "name": "Homeland Security Committee",
+      "systemCode": "hshm00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-09-02T04:00:10Z"
+        }
+      ]
+    },
     {
       "name": "Judiciary Committee",
       "systemCode": "hsju00",
@@ -35,22 +47,15 @@
           "date": "2026-09-02T04:00:05Z"
         }
       ]
-    },
-    {
-      "name": "Homeland Security Committee",
-      "systemCode": "hshm00",
-      "chamber": "House",
-      "type": "Standing",
-      "activities": [
-        {
-          "name": "Referred To",
-          "date": "2026-09-02T04:00:10Z"
-        }
-      ]
     }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-09-03",
+      "text": "Referred to the Subcommittee on Border Security and Enforcement.",
+      "chamber": "House"
+    },
     {
       "date": "2026-09-02",
       "text": "Referred to the Committee on the Judiciary, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",

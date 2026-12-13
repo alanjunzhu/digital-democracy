@@ -11,15 +11,27 @@
     "party": "R",
     "state": "CA"
   },
-  "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latestActionDate": "2026-12-09",
-  "updateDate": "2026-12-11T03:23:26Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs.",
+  "latestActionDate": "2026-12-10",
+  "updateDate": "2026-12-11T17:30:36Z",
   "originChamber": "House",
   "policyArea": "Native Americans",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8546",
   "summary": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/h8546_rh_xml.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Pechanga Band of Indians Water Rights Settlement Technical Amendments Act</strong></p><p>This bill revises a specified water rights settlement agreement entered into by the Pechanga Band of Luiseño Mission Indians (a Tribe with a reservation located near Temecula, California), the United States, and others.</p><p>The Pechanga Settlement Agreement, enacted in 2016, resolved the Tribe's&nbsp;claims to water rights in the Santa Margarita River Watershed in Riverside County, California. The settlement agreement became enforceable on October 1, 2020.</p><p>First, the bill revises the definition of&nbsp;<em>reservation</em> under the settlement agreement to include (1) any contiguous land held in trust by the United States for the Tribe on the enforceability date, and (2) any contiguous land located within the Santa Margarita River Watershed and placed into trust by the United States for the Tribe after the enforceability date.</p><p>Second, the bill expands the allowable uses of the Pechanga Water Quality Account to include activities to address water quality issues within the Wolf Valley Basin. Currently, these funds must be used only for&nbsp;groundwater desalination activities within the basin.</p>",
   "cosponsors": 1,
   "committees": [
+    {
+      "name": "Indian Affairs Committee",
+      "systemCode": "slia00",
+      "chamber": "Senate",
+      "type": "Other",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-11T00:25:34Z"
+        }
+      ]
+    },
     {
       "name": "Natural Resources Committee",
       "systemCode": "hsii00",
@@ -44,13 +56,17 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-10",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Indian Affairs."
+    },
+    {
       "date": "2026-12-09",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "chamber": "House"
     },
     {
       "date": "2026-12-09",
-      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote.",
+      "text": "On motion to suspend the rules and pass the bill Agreed to by voice vote. (text: CR H6715)",
       "chamber": "House"
     },
     {
@@ -64,7 +80,7 @@
     },
     {
       "date": "2026-12-09",
-      "text": "Considered under suspension of the rules.",
+      "text": "Considered under suspension of the rules. (consideration: CR H6715)",
       "chamber": "House"
     },
     {

@@ -26,6 +26,96 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "hr152",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 152,
+      "relationshipType": "Discharged From",
+      "actionDate": "2026-12-12",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/152"
+    },
+    {
+      "billId": "hr5645",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 5645,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645"
+    },
+    {
+      "billId": "hr8409",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 8409,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/8409"
+    },
+    {
+      "billId": "s5930",
+      "congress": 119,
+      "type": "S.",
+      "number": 5930,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-11",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5930"
+    },
+    {
+      "billId": "s5901",
+      "congress": 119,
+      "type": "S.",
+      "number": 5901,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5901"
+    },
+    {
+      "billId": "s5910",
+      "congress": 119,
+      "type": "S.",
+      "number": 5910,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-10",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5910"
+    },
+    {
+      "billId": "hr10443",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10443,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10443"
+    },
+    {
+      "billId": "s5877",
+      "congress": 119,
+      "type": "S.",
+      "number": 5877,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5877"
+    },
+    {
+      "billId": "s5883",
+      "congress": 119,
+      "type": "S.",
+      "number": 5883,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-09",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5883"
+    },
+    {
+      "billId": "s1735",
+      "congress": 119,
+      "type": "S.",
+      "number": 1735,
+      "relationshipType": "Reported By",
+      "actionDate": "2026-12-07",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1735"
+    },
+    {
       "billId": "s900",
       "congress": 119,
       "type": "S.",
@@ -66,7 +156,7 @@
       "congress": 119,
       "type": "S.",
       "number": 5239,
-      "relationshipType": "Markup By",
+      "relationshipType": "Reported By",
       "actionDate": "2026-12-01",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5239"
     },
@@ -969,15 +1059,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-08-07",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5373"
-    },
-    {
-      "billId": "s1735",
-      "congress": 119,
-      "type": "S.",
-      "number": 1735,
-      "relationshipType": "Markup By",
-      "actionDate": "2026-08-06",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1735"
     },
     {
       "billId": "s2542",
@@ -2100,7 +2181,7 @@
       "congress": 119,
       "type": "S.J.Res.",
       "number": 102,
-      "relationshipType": "Reported By",
+      "relationshipType": "Markup By",
       "actionDate": "2026-02-04",
       "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/102"
     },
@@ -2193,87 +2274,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-01-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3681"
-    },
-    {
-      "billId": "s3687",
-      "congress": 119,
-      "type": "S.",
-      "number": 3687,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-15",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3687"
-    },
-    {
-      "billId": "s3631",
-      "congress": 119,
-      "type": "S.",
-      "number": 3631,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-14",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3631"
-    },
-    {
-      "billId": "s3622",
-      "congress": 119,
-      "type": "S.",
-      "number": 3622,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-13",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3622"
-    },
-    {
-      "billId": "s3626",
-      "congress": 119,
-      "type": "S.",
-      "number": 3626,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-13",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3626"
-    },
-    {
-      "billId": "s3609",
-      "congress": 119,
-      "type": "S.",
-      "number": 3609,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-08",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3609"
-    },
-    {
-      "billId": "s3571",
-      "congress": 119,
-      "type": "S.",
-      "number": 3571,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3571"
-    },
-    {
-      "billId": "sres559",
-      "congress": 119,
-      "type": "S.Res.",
-      "number": 559,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/559"
-    },
-    {
-      "billId": "s3553",
-      "congress": 119,
-      "type": "S.",
-      "number": 3553,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-17",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3553"
-    },
-    {
-      "billId": "hr5457",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 5457,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-16",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5457"
     }
   ]
 }

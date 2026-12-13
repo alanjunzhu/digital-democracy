@@ -30,6 +30,24 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "hr11246",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 11246,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11246"
+    },
+    {
+      "billId": "hr11258",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 11258,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-08",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11258"
+    },
+    {
       "billId": "hr11240",
       "congress": 119,
       "type": "H.R.",
@@ -1893,15 +1911,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7586"
     },
     {
-      "billId": "hr2148",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 2148,
-      "relationshipType": "Markup By",
-      "actionDate": "2026-02-12",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2148"
-    },
-    {
       "billId": "hr7558",
       "congress": 119,
       "type": "H.R.",
@@ -1945,6 +1954,15 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-02-10",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/7472"
+    },
+    {
+      "billId": "hr2148",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 2148,
+      "relationshipType": "Discharged from",
+      "actionDate": "2026-02-05",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/2148"
     },
     {
       "billId": "hr7411",
@@ -2260,24 +2278,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2025-12-17",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/6813"
-    },
-    {
-      "billId": "hr6814",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 6814,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-17",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6814"
-    },
-    {
-      "billId": "hr6710",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 6710,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6710"
     }
   ]
 }

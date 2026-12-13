@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "152",
+  "number": 152,
   "billId": "hr152",
   "title": "Federal Disaster Assistance Coordination Act",
   "introducedDate": "2025-01-03",
@@ -11,19 +11,62 @@
     "party": "R",
     "state": "MS"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latestActionDate": "2025-01-14",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-11",
+  "updateDate": "2026-12-12T11:56:42Z",
   "originChamber": "House",
   "policyArea": "Emergency Management",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/152",
   "summary": "<p><strong>Federal Disaster Assistance Coordination Act</strong></p><p>This bill requires the Federal Emergency Management Agency (FEMA) to streamline disaster information collection, convene a working group on preliminary damage assessments, and provide a report to Congress.</p><p>FEMA must (1) conduct a study and develop a plan under which the collection of information from disaster assistance applicants and grantees will be made less burdensome, duplicative, and time consuming for applicants and grantees; and (2) develop a plan for the regular collection and reporting of information on federal disaster assistance awarded.</p><p>Additionally, not later than two years after enactment of the bill, FEMA must convene a working group on a regular basis to (1) identify potential areas of duplication or fragmentation in preliminary damage assessments after disaster declarations; (2)&nbsp;determine the applicability of having one federal agency make the assessments for all agencies; and (3) identify potential emerging technologies, such as unmanned aircraft systems (i.e., drones), to expedite the administration of preliminary damage assessments.</p><p>FEMA must submit a comprehensive report on the plans for streamlining and consolidating information collection and the findings and recommendations of the working group to Congress with a briefing. The report must be made available to the public and posted on FEMA's website.</p>",
   "cosponsors": 2,
   "committees": [
-    "Homeland Security and Governmental Affairs Committee",
-    "Transportation and Infrastructure Committee"
+    {
+      "name": "Homeland Security and Governmental Affairs Committee",
+      "systemCode": "ssga00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-12T03:22:07Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-14T17:27:55Z"
+        }
+      ]
+    },
+    {
+      "name": "Transportation and Infrastructure Committee",
+      "systemCode": "hspw00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-03T16:19:25Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-11",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2025-01-14",
       "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."

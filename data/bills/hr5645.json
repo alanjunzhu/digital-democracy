@@ -11,15 +11,27 @@
     "party": "D",
     "state": "NY"
   },
-  "latestAction": "Motion to reconsider laid on the table Agreed to without objection.",
-  "latestActionDate": "2026-12-09",
-  "updateDate": "2026-12-11T03:23:25Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
+  "latestActionDate": "2026-12-10",
+  "updateDate": "2026-12-11T17:00:11Z",
   "originChamber": "House",
   "policyArea": "Emergency Management",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
   "summary": "<p><em>The following analysis is based on <a href=\"https://docs.house.gov/billsthisweek/20261207/H5645_SUS_xml%5b1%5d.pdf\">draft bill text</a> that was made available by the House of Representatives and may differ from the bill text as introduced.</em></p><p><strong>Pray Safe Act of 2025</strong></p><p>This bill temporarily establishes within the Department of Homeland Security (DHS) a centralized federal clearinghouse to provide information and resources (e.g., best practices and grant information) on safety and security for nonprofit organizations, including faith-based organizations, and houses of worship regarding natural or manmade disasters,&nbsp;terrorist attacks, and other threats or incidents. DHS&nbsp;must annually update the clearinghouse and periodically report these updates to Congress.</p><p>Additionally, the bill requires the Government Accountability Office to report to Congress on the status of federal grants and other resources devoted to the safety and security of nonprofit organizations, including faith-based organizations, and houses of worship.</p><p>The bill's requirements sunset four years after the bill's enactment.</p>",
   "cosponsors": 51,
   "committees": [
+    {
+      "name": "Homeland Security and Governmental Affairs Committee",
+      "systemCode": "ssga00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-11T00:22:51Z"
+        }
+      ]
+    },
     {
       "name": "Homeland Security Committee",
       "systemCode": "hshm00",
@@ -60,13 +72,17 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-10",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
+    },
+    {
       "date": "2026-12-09",
       "text": "Motion to reconsider laid on the table Agreed to without objection.",
       "chamber": "House"
     },
     {
       "date": "2026-12-09",
-      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote.",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6696-6698)",
       "chamber": "House"
     },
     {
@@ -80,7 +96,7 @@
     },
     {
       "date": "2026-12-09",
-      "text": "Considered under suspension of the rules.",
+      "text": "Considered under suspension of the rules. (consideration: CR H6696-6699)",
       "chamber": "House"
     },
     {
@@ -145,10 +161,6 @@
       "date": "2025-09-30",
       "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-09-30",
-      "text": "Introduced in House"
     },
     {
       "date": "2025-09-30",

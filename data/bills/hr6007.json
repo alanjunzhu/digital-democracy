@@ -11,9 +11,9 @@
     "party": "D",
     "state": "NJ"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
-  "latestActionDate": "2026-07-16",
-  "updateDate": "2026-09-22T18:38:26Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-11",
+  "updateDate": "2026-12-12T11:56:37Z",
   "originChamber": "House",
   "policyArea": "Armed Forces and National Security",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/6007",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-11T00:45:33Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-07-16T16:00:33Z"
@@ -47,6 +51,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6150)"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Senate Committee on Veterans' Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2026-07-16",
       "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."

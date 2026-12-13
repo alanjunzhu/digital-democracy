@@ -11,15 +11,27 @@
     "party": "R",
     "state": "KY"
   },
-  "latestAction": "Referred to the House Committee on Foreign Affairs.",
-  "latestActionDate": "2026-11-10",
-  "updateDate": "2026-12-10T14:26:58Z",
+  "latestAction": "Received in the Senate and referred to the Committee on Foreign Relations.",
+  "latestActionDate": "2026-12-11",
+  "updateDate": "2026-12-12T11:56:33Z",
   "originChamber": "House",
   "policyArea": "International Affairs",
   "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/126",
   "summary": "<p>This concurrent resolution directs the President to remove U.S. Armed Forces from hostilities against Iran unless explicitly authorized by a declaration of war or a congressional authorization for use of military force against Iran.</p><p>Elements of the U.S. Armed Forces needed to defend the United States, an ally, or a partner from imminent attack are not covered by this requirement provided the President complies with a specified provision of the War Powers Resolution. (The provision generally requires the President to remove U.S. Armed Forces from hostilities no more than 60 days after the President notifies or is required to notify Congress of such involvement, unless Congress authorizes such use. For more information on the War Powers Resolution, see&nbsp;<a href=\"https://www.congress.gov/crs-product/IF13134\">CRS In Focus 13134</a>.)</p>",
   "cosponsors": 1,
   "committees": [
+    {
+      "name": "Foreign Relations Committee",
+      "systemCode": "ssfr00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-11T17:43:55Z"
+        }
+      ]
+    },
     {
       "name": "Foreign Affairs Committee",
       "systemCode": "hsfa00",
@@ -35,6 +47,54 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-11",
+      "text": "Received in the Senate and referred to the Committee on Foreign Relations."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354). (text: CR H6842)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Passed/agreed to in House: On agreeing to the resolution Agreed to by the Yeas and Nays: 213 - 208 (Roll no. 354). (text: CR H6842)"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "The previous question was ordered pursuant to a previous order of the House.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "DEBATE - The House resumed debate on H. Con. Res. 126.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "DEBATE - The House proceeded with one hour of debate on H. Con. Res. 126.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Considered pursuant to a previous order of the House. (consideration: CR H6842-6849)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Consideration initiated pursuant to a previous order of the House.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "ORDER OF PROCEDURE - Mr. Mast asked unanimous consent that, it be in order at any time to consider H. Con. Res. 126 in the House if called up by the chair of the Committee on Foreign Affairs or his designee; that the concurrent resolution be considered as read; and that the previous question be considered as ordered on the concurrent resolution to adoption without intervening motion except for one hour of debate equally divided and controlled by Representative Mast of Florida, Representative Meeks of New York, and Representative Massie of Kentucky or their respective designees. Agreed to without objection.",
+      "chamber": "House"
+    },
     {
       "date": "2026-11-10",
       "text": "Referred to the House Committee on Foreign Affairs.",

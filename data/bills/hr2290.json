@@ -11,9 +11,9 @@
     "party": "D",
     "state": "MI"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latestActionDate": "2025-12-10",
-  "updateDate": "2026-09-08T18:09:59Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-10",
+  "updateDate": "2026-12-12T12:08:35Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2290",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-10T17:47:56Z"
+        },
         {
           "name": "Referred To",
           "date": "2025-12-10T20:35:36Z"
@@ -59,6 +63,30 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-10",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Passed Senate with amendments by Unanimous Consent. (text: CR S6117-6118)"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Passed/agreed to in Senate: Passed Senate with amendments by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Measure laid before Senate by unanimous consent. (consideration: CR S6117-6118)"
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-10",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
     {
       "date": "2025-12-10",
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
@@ -125,24 +153,6 @@
       "date": "2025-07-16",
       "text": "Subcommittee Hearings Held",
       "chamber": "House"
-    },
-    {
-      "date": "2025-07-09",
-      "text": "Referred to the Subcommittee on Federal Lands.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-03-24",
-      "text": "Referred to the House Committee on Natural Resources.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-03-24",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2025-03-24",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2290/text"

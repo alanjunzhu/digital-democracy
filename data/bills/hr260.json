@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "260",
+  "number": 260,
   "billId": "hr260",
   "title": "No Tax Dollars for Terrorists Act",
   "introducedDate": "2025-01-09",
@@ -13,14 +13,49 @@
   },
   "latestAction": "Placed on Senate Legislative Calendar under General Orders. Calendar No. 330.",
   "latestActionDate": "2026-02-10",
+  "updateDate": "2026-12-12T00:34:31Z",
   "originChamber": "House",
   "policyArea": "International Affairs",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/260",
   "summary": "<p><strong>No Tax Dollars for Terrorists Act</strong></p><p>This bill requires the Department of State to develop and implement a strategy to discourage foreign countries and nongovernmental organizations from providing financial or material support to the&nbsp;Taliban, including by using U.S.-provided foreign assistance to discourage countries and organizations from providing such support to the Taliban.</p><p>The State Department must report to Congress&nbsp;on (1) foreign countries and nongovernmental organizations that have provided financial or material support to the Taliban and U.S. efforts to oppose such support; (2) the strategy to discourage such support and a plan for the strategy's implementation; (3) U.S.-funded direct cash assistance programs in Afghanistan; and (4) the Afghan Fund, including Taliban influence over Da Afghanistan Bank (the Afghan central bank).</p>",
   "cosponsors": 27,
   "committees": [
-    "Foreign Relations Committee",
-    "Foreign Affairs Committee"
+    {
+      "name": "Foreign Relations Committee",
+      "systemCode": "ssfr00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Reported By",
+          "date": "2026-02-10T16:37:58Z"
+        },
+        {
+          "name": "Markup By",
+          "date": "2026-01-29T14:30:00Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-06-24T21:01:51Z"
+        }
+      ]
+    },
+    {
+      "name": "Foreign Affairs Committee",
+      "systemCode": "hsfa00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Markup By",
+          "date": "2025-04-09T14:54:00Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:32:10Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [
