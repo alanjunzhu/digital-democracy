@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "269",
+  "number": 269,
   "billId": "hr269",
   "title": "Secretary General Jens Stoltenberg Congressional Gold Medal Act",
   "introducedDate": "2025-01-09",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Referred to the House Committee on Financial Services.",
   "latestActionDate": "2025-01-09",
+  "updateDate": "2026-12-14T23:23:38Z",
   "originChamber": "House",
   "policyArea": "International Affairs",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/269",
   "summary": "<p><strong>Secretary General Jens Stoltenberg Congressional Gold Medal Act</strong></p><p>This bill provides for the award of a Congressional Gold Medal to Jens Stoltenberg in recognition of his contributions to the security, unity, and defense of the North Atlantic Treaty Organization.&nbsp;</p>",
   "cosponsors": 14,
   "committees": [
-    "Financial Services Committee"
+    {
+      "name": "Financial Services Committee",
+      "systemCode": "hsba00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:34:10Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

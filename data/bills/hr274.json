@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "274",
+  "number": 274,
   "billId": "hr274",
   "title": "Sunset Chevron Act",
   "introducedDate": "2025-01-09",
@@ -13,15 +13,49 @@
   },
   "latestAction": "Referred to the Committee on the Judiciary, and in addition to the Committees on Oversight and Government Reform, and Rules, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
   "latestActionDate": "2025-01-09",
+  "updateDate": "2026-12-14T23:32:28Z",
   "originChamber": "House",
   "policyArea": "Government Operations and Politics",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/274",
   "summary": "<p><strong>Sunset Chevron Act</strong><br/><br/>This bill requires the Government Accountability Office (GAO) to compile a list of&nbsp;federal agency rules that were upheld under the administrative law doctrine of <em>Chevron</em> deference. It also establishes sunset dates for the rules and requires the GAO list to include the dates.</p><p>(In <em>Loper Bright Enterprises v. Raimondo, </em> the Supreme Court overturned <em>Chevron&nbsp;v. Natural Resources Defense Council&nbsp;</em>and held that courts must exercise their independent judgment in deciding whether an agency has acted within its statutory authority. Under <em>Loper,</em> the courts may not defer to an agency interpretation of the law simply because a statute is ambiguous, as the&nbsp;<em>Chevron</em> doctrine required.)<br/><br/>The GAO list must include each federal court decision that (1) upheld a rule based on <em>Chevron</em> deference, (2) was not subsequently overturned, and (3) pertains to a rule that is in effect on the date of enactment of this bill. The list must also include a sunset date&nbsp;for each identified rule.<br/><br/>The sunset&nbsp;date for each agency's most recent rule on the list must be&nbsp;30 days after the list is published. The sunset date for each prior rule of the agency&nbsp;must be 30 days after the sunset date of the rule preceding it on the list. <br/><br/>Further, rules identified on the list are subject to a joint resolution of disapproval under the Congressional Review Act without regard to the 60-legislative-day limit on the period for filing such a resolution after a rule has been received by Congress.</p>",
   "cosponsors": 16,
   "committees": [
-    "Rules Committee",
-    "Oversight and Government Reform Committee",
-    "Judiciary Committee"
+    {
+      "name": "Rules Committee",
+      "systemCode": "hsru00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:33:45Z"
+        }
+      ]
+    },
+    {
+      "name": "Oversight and Government Reform Committee",
+      "systemCode": "hsgo00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:33:40Z"
+        }
+      ]
+    },
+    {
+      "name": "Judiciary Committee",
+      "systemCode": "hsju00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:33:35Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

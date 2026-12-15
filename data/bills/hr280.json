@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "280",
+  "number": 280,
   "billId": "hr280",
   "title": "COAL Act of 2025",
   "introducedDate": "2025-01-09",
@@ -13,13 +13,25 @@
   },
   "latestAction": "Subcommittee Hearings Held",
   "latestActionDate": "2025-09-03",
+  "updateDate": "2026-12-14T23:34:09Z",
   "originChamber": "House",
   "policyArea": "Energy",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/280",
   "summary": "<p><strong>Combating Obstruction Against Leasing Act of 2025 or the COAL Act of 2025</strong></p><p>This bill requires the Bureau of Land Management (BLM)&nbsp;to  process certain applications to lease&nbsp;coal mineral estates owned by the federal government&nbsp;in order to develop coal.</p><p>If the environmental review process under the&nbsp;National Environmental Policy Act of 1969 has commenced for an application, then the BLM must publish a draft environmental assessment and any applicable implementing regulations, finalize the fair market value of the coal tract for which a lease by application is pending, take all intermediate actions necessary to grant the application, and grant the application.</p><p>With respect to previously awarded coal leases, the BLM must grant any additional approvals required for mining activities to commence.</p><p>Finally, the bill nullifies the Department of the Interior's&nbsp;Secretarial Order 3338, which placed a hold on most new federal coal leases&nbsp;until the BLM completes a comprehensive review of&nbsp;the federal coal program.</p>",
   "cosponsors": 4,
   "committees": [
-    "Natural Resources Committee"
+    {
+      "name": "Natural Resources Committee",
+      "systemCode": "hsii00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:30:50Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

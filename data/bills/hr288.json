@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "288",
+  "number": 288,
   "billId": "hr288",
   "title": "Long Island Sound Restoration and Stewardship Reauthorization Act of 2025",
   "introducedDate": "2025-01-09",
@@ -13,14 +13,37 @@
   },
   "latestAction": "Referred to the Subcommittee on Water Resources and Environment.",
   "latestActionDate": "2025-01-10",
+  "updateDate": "2026-12-15T04:05:15Z",
   "originChamber": "House",
   "policyArea": "Environmental Protection",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/288",
   "summary": "<p><strong>Long Island Sound Restoration and Stewardship Reauthorization Act of 2025</strong></p><p>This bill reauthorizes the Environmental Protection Agency's Long Island Sound programs through FY2029. The programs, which include&nbsp;a stewardship grant program, focus on conserving and restoring the estuary off the coast of New York and Connecticut.</p>",
   "cosponsors": 8,
   "committees": [
-    "Transportation and Infrastructure Committee",
-    "Natural Resources Committee"
+    {
+      "name": "Transportation and Infrastructure Committee",
+      "systemCode": "hspw00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:34:00Z"
+        }
+      ]
+    },
+    {
+      "name": "Natural Resources Committee",
+      "systemCode": "hsii00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:34:05Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [
