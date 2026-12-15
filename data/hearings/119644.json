@@ -9,7 +9,7 @@
   "committees": [
     {
       "systemCode": "hssy00",
-      "name": "House Science, Space, and Technology"
+      "name": ""
     }
   ],
   "location": {
@@ -19,12 +19,18 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "The Honorable Taylor Jordan",
+      "position": "Assistant Secretary of commerce for Environmental Observation and Prediction",
+      "organization": "National Oceanic and Atmospheric Administration"
+    }
+  ],
   "videos": [],
   "meetingDocuments": [
     {
       "name": "Notice",
-      "url": "https://www.congress.gov/119/meeting/house/119644/documents/HHRG-119-SY00-20261223-SD001.pdf",
+      "url": "https://www.congress.gov/119/meeting/house/119644/documents/HHRG-119-SY00-20261216-SD001.pdf",
       "format": "PDF"
     }
   ]

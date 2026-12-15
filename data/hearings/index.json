@@ -1,34 +1,8 @@
 {
-  "lastUpdated": "2026-12-14T01:27:56.353Z",
+  "lastUpdated": "2026-12-15T07:11:20.154Z",
   "congress": 119,
   "total": 435,
   "hearings": [
-    {
-      "eventId": "118856",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Meeting",
-      "title": "S. 4668 – Protect College Sports Act of 2026; H.R. 11244 – Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 – Foreign Intelligence Accountability Act",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-14T21:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsru00",
-          "name": "House Rules"
-        }
-      ],
-      "location": {
-        "room": "H-313",
-        "building": "Capitol",
-        "address": ""
-      },
-      "relatedBillIds": [
-        "s4668",
-        "hr11245",
-        "hr11244"
-      ],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118856?format=json"
-    },
     {
       "eventId": "119641",
       "congress": 119,
@@ -122,7 +96,7 @@
       "congress": 119,
       "chamber": "NoChamber",
       "type": "Open Hearing",
-      "title": "To receive a briefing on the cold front, focusing on deterring Russia in the Artic and defending NATO's northern flank.",
+      "title": "To receive a briefing on the cold front, focusing on deterring Russia in the Arctic and defending NATO's northern flank.",
       "meetingStatus": "Scheduled",
       "date": "2026-12-15T19:00:00Z",
       "committees": [
@@ -138,28 +112,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338960?format=json"
-    },
-    {
-      "eventId": "338962",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine medical freedom, focusing on how we lost it, and how to reclaim it.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-15T19:30:00Z",
-      "committees": [
-        {
-          "systemCode": "ssga01",
-          "name": "Senate Homeland Security and Governmental Affairs Permanent Subcommittee on Investigations"
-        }
-      ],
-      "location": {
-        "room": "342",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338962?format=json"
     },
     {
       "eventId": "338961",
@@ -182,6 +134,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338961?format=json"
+    },
+    {
+      "eventId": "338962",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine medical freedom, focusing on how we lost it, and how to reclaim it.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-15T19:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssga01",
+          "name": "Senate Homeland Security and Governmental Affairs Permanent Subcommittee on Investigations"
+        }
+      ],
+      "location": {
+        "room": "342",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338962?format=json"
     },
     {
       "eventId": "338971",
@@ -344,7 +318,7 @@
       "type": "Closed Hearing",
       "title": "To receive a closed briefing on certain intelligence matters.",
       "meetingStatus": "Scheduled",
-      "date": "2026-12-16T20:00:00Z",
+      "date": "2026-12-16T20:30:00Z",
       "committees": [
         {
           "systemCode": "slin00",
@@ -404,28 +378,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338969?format=json"
     },
     {
-      "eventId": "338970",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Closed Hearing",
-      "title": "To receive a closed briefing on an update on Greenland and the Arctic.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-17T16:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssfr00",
-          "name": "Senate Foreign Relations"
-        }
-      ],
-      "location": {
-        "room": "217",
-        "building": "Capitol Visitor Center (Senate side",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338970?format=json"
-    },
-    {
       "eventId": "338973",
       "congress": 119,
       "chamber": "Senate",
@@ -448,6 +400,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338973?format=json"
     },
     {
+      "eventId": "338970",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Closed Hearing",
+      "title": "To receive a closed briefing on an update on Greenland and the Arctic.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-17T16:00:00Z",
+      "committees": [
+        {
+          "systemCode": "ssfr00",
+          "name": "Senate Foreign Relations"
+        }
+      ],
+      "location": {
+        "room": "217",
+        "building": "Capitol Visitor Center (Senate side",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338970?format=json"
+    },
+    {
       "eventId": "119644",
       "congress": 119,
       "chamber": "House",
@@ -458,7 +432,7 @@
       "committees": [
         {
           "systemCode": "hssy00",
-          "name": "House Science, Space, and Technology"
+          "name": ""
         }
       ],
       "location": {
@@ -468,6 +442,32 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json"
+    },
+    {
+      "eventId": "118856",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Meeting",
+      "title": "S. 4668 – Protect College Sports Act of 2026; H.R. 11244 – Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027; H.R. 11245 – Foreign Intelligence Accountability Act",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-14T21:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsru00",
+          "name": "House Rules"
+        }
+      ],
+      "location": {
+        "room": "H-313",
+        "building": "Capitol",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "s4668",
+        "hr11245",
+        "hr11244"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118856?format=json"
     },
     {
       "eventId": "338942",
@@ -6634,6 +6634,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119397?format=json"
     },
     {
+      "eventId": "119404",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“From Startup to Scale: The Role of the SBA Office of Investment and Innovation in Powering America’s Small Businesses.”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-25T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm00",
+          "name": "House Small Business"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119404?format=json"
+    },
+    {
       "eventId": "338608",
       "congress": 119,
       "chamber": "Senate",
@@ -9856,28 +9878,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118079?format=json"
-    },
-    {
-      "eventId": "118021",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"From Chalkboards to Chatbots: The Impact of AI on K-12 Education\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-04-01T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed14",
-          "name": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118021?format=json"
     },
     {
       "eventId": "118020",
