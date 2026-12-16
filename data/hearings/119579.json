@@ -1,0 +1,62 @@
+{
+  "eventId": "119579",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "\"Industry Perspectives: Congress's Efforts to Improve Aviation\"",
+  "meetingStatus": "Scheduled",
+  "date": "2026-12-15T15:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hspw00",
+      "name": ""
+    }
+  ],
+  "location": {
+    "room": "2167",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119579?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Stephen Creamer",
+      "position": "President and Chief Executive Officer",
+      "organization": "Air Traffic Control Association (ATCA)"
+    },
+    {
+      "name": "Mr. Chris Rocheleau",
+      "position": "Chief Executive Officer",
+      "organization": "Airports Council International - North America (ACI-NA)"
+    },
+    {
+      "name": "Mr. John Cudahy",
+      "position": "President",
+      "organization": "International Council of Air Shows (ICAS)"
+    },
+    {
+      "name": "Mr. James Viola",
+      "position": "President and Chief Executive Officer",
+      "organization": "General Aviation Manufacturers Association (GAMA)"
+    },
+    {
+      "name": "Mr. John Cudahy; WITNESS UNABLE TO ATTEND, CHAIRMAN ORDERED TESTIMONY SUBMITTED BY UNANIMOUS CONSENT",
+      "position": "President",
+      "organization": "International Council of Air Shows (ICAS)"
+    }
+  ],
+  "videos": [],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119579/documents/HHRG-119-PW00-20261215-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Agenda",
+      "url": "https://www.congress.gov/119/meeting/house/119579/documents/HHRG-119-PW00-20261215-SD002.pdf",
+      "format": "PDF"
+    }
+  ]
+}

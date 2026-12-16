@@ -19,7 +19,19 @@
   },
   "relatedBillIds": [],
   "url": "https://api.congress.gov/v3/committee-meeting/119/house/119643?format=json",
-  "witnesses": [],
+  "witnesses": [
+    {
+      "name": "The Honorable Dudley Hoskins",
+      "position": "Under Secretary, Marketing and Regulatory Programs",
+      "organization": "United States Department of Agriculture"
+    }
+  ],
   "videos": [],
-  "meetingDocuments": []
+  "meetingDocuments": [
+    {
+      "name": "Witness-List_12.16.2026",
+      "url": "https://www.congress.gov/119/meeting/house/119643/documents/HHRG-119-AG00-WList-20261216.pdf",
+      "format": "PDF"
+    }
+  ]
 }
