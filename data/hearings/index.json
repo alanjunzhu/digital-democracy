@@ -1,140 +1,8 @@
 {
-  "lastUpdated": "2026-12-16T04:36:22.919Z",
+  "lastUpdated": "2026-12-16T19:44:02.807Z",
   "congress": 119,
   "total": 435,
   "hearings": [
-    {
-      "eventId": "119640",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "American Strength and Our Enduring Competition with the CCP",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hlzs00",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "HVC 210",
-        "building": "Capitol",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119640?format=json"
-    },
-    {
-      "eventId": "119643",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsag00",
-          "name": "House Agriculture"
-        }
-      ],
-      "location": {
-        "room": "1300",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119643?format=json"
-    },
-    {
-      "eventId": "338966",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine the U.S. federal budget, focusing on the reality.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssbu00",
-          "name": "Senate Budget"
-        }
-      ],
-      "location": {
-        "room": "608",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338966?format=json"
-    },
-    {
-      "eventId": "338968",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Closed Hearing",
-      "title": "To receive a closed briefing on an update on Venezuela.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "ssfr00",
-          "name": "Senate Foreign Relations"
-        }
-      ],
-      "location": {
-        "room": "217",
-        "building": "Capitol Visitor Center (Senate side",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338968?format=json"
-    },
-    {
-      "eventId": "119642",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T15:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed13",
-          "name": "House Education and Workforce Subcommittee on Higher Education and Workforce Development"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119642?format=json"
-    },
-    {
-      "eventId": "338967",
-      "congress": 119,
-      "chamber": "Senate",
-      "type": "Open Hearing",
-      "title": "Hearings to examine courting ruin, focusing on court packing and the Constitution.",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-16T19:30:00Z",
-      "committees": [
-        {
-          "systemCode": "ssju21",
-          "name": "Senate Judiciary Subcommittee on Constitution"
-        }
-      ],
-      "location": {
-        "room": "562",
-        "building": "Dirksen Senate Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338967?format=json"
-    },
     {
       "eventId": "338972",
       "congress": 119,
@@ -266,6 +134,138 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json"
+    },
+    {
+      "eventId": "338967",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine courting ruin, focusing on court packing and the Constitution.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T19:30:00Z",
+      "committees": [
+        {
+          "systemCode": "ssju21",
+          "name": "Senate Judiciary Subcommittee on Constitution"
+        }
+      ],
+      "location": {
+        "room": "562",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338967?format=json"
+    },
+    {
+      "eventId": "119642",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Short-Term Training, Long-Term Opportunity: The Promise of Workforce Pell”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsed13",
+          "name": "House Education and Workforce Subcommittee on Higher Education and Workforce Development"
+        }
+      ],
+      "location": {
+        "room": "2175",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119642?format=json"
+    },
+    {
+      "eventId": "119643",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"For the Purpose of Receiving Testimony from the Honorable Dudley Hoskins, Under Secretary of Agriculture for Marketing and Regulatory Programs, U.S. Department of Agriculture\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsag00",
+          "name": "House Agriculture"
+        }
+      ],
+      "location": {
+        "room": "1300",
+        "building": "Longworth House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119643?format=json"
+    },
+    {
+      "eventId": "119640",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "American Strength and Our Enduring Competition with the CCP",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hlzs00",
+          "name": ""
+        }
+      ],
+      "location": {
+        "room": "HVC 210",
+        "building": "Capitol",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119640?format=json"
+    },
+    {
+      "eventId": "338966",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Open Hearing",
+      "title": "Hearings to examine the U.S. federal budget, focusing on the reality.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "ssbu00",
+          "name": "Senate Budget"
+        }
+      ],
+      "location": {
+        "room": "608",
+        "building": "Dirksen Senate Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338966?format=json"
+    },
+    {
+      "eventId": "338968",
+      "congress": 119,
+      "chamber": "Senate",
+      "type": "Closed Hearing",
+      "title": "To receive a closed briefing on an update on Venezuela.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "ssfr00",
+          "name": "Senate Foreign Relations"
+        }
+      ],
+      "location": {
+        "room": "217",
+        "building": "Capitol Visitor Center (Senate side",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338968?format=json"
     },
     {
       "eventId": "338971",
@@ -5486,6 +5486,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338651?format=json"
     },
     {
+      "eventId": "119483",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Oversight of SBA’s Office of Entrepreneurial Development.”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-07-22T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm00",
+          "name": "House Small Business"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119483?format=json"
+    },
+    {
       "eventId": "119485",
       "congress": 119,
       "chamber": "House",
@@ -9944,28 +9966,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/336705?format=json"
-    },
-    {
-      "eventId": "117961",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Education Without Limits: Exploring the Benefits of School Choice\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-03-11T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed14",
-          "name": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117961?format=json"
     },
     {
       "eventId": "117997",
