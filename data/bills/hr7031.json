@@ -11,9 +11,9 @@
     "party": "R",
     "state": "ID"
   },
-  "latestAction": "Received in the Senate.",
-  "latestActionDate": "2026-12-10",
-  "updateDate": "2026-12-11T17:27:06Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T11:56:36Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7031",
@@ -44,8 +44,20 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-16",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote."
+    },
+    {
       "date": "2026-12-10",
-      "text": "Received in the Senate."
+      "text": "Received in the Senate, read twice."
     },
     {
       "date": "2026-12-09",
@@ -119,10 +131,6 @@
       "date": "2026-01-13",
       "text": "Referred to the House Committee on Natural Resources.",
       "chamber": "House"
-    },
-    {
-      "date": "2026-01-13",
-      "text": "Introduced in House"
     },
     {
       "date": "2026-01-13",

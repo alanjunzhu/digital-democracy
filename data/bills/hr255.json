@@ -1,9 +1,9 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "255",
+  "number": 255,
   "billId": "hr255",
-  "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+  "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"Lieutenant General Bernie Mittemeyer VA Clinic\".",
   "introducedDate": "2025-01-09",
   "sponsor": {
     "bioguideId": "A000375",
@@ -11,18 +11,85 @@
     "party": "R",
     "state": "TX"
   },
-  "latestAction": "Referred to the Subcommittee on Health.",
-  "latestActionDate": "2025-02-11",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-16T11:56:40Z",
   "originChamber": "House",
   "policyArea": "Armed Forces and National Security",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/255",
   "summary": "<p>This bill designates the community-based outpatient clinic of the Department of Veterans Affairs in Lubbock, Texas, as the General Bernie Mittemeyer VA Clinic.</p>",
   "cosponsors": 30,
   "committees": [
-    "Veterans' Affairs Committee"
+    {
+      "name": "Veterans' Affairs Committee",
+      "systemCode": "ssva00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-15T23:59:02Z"
+        }
+      ]
+    },
+    {
+      "name": "Veterans' Affairs Committee",
+      "systemCode": "hsvr00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-01-09T14:35:10Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-15",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Veterans' Affairs."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "UNANIMOUS CONSENT REQUEST - Mr. Bost asked unanimous consent that the Clerk be directed to make the change in the engrossment of the bill that was placed at the desk. Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "The title of the measure was amended. Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7056)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7056)"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 255.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Considered under suspension of the rules. (consideration: CR H7056-7057)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Mr. Bost moved to suspend the rules and pass the bill, as amended.",
+      "chamber": "House"
+    },
     {
       "date": "2025-02-11",
       "text": "Referred to the Subcommittee on Health.",

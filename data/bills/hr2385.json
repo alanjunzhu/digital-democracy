@@ -3,7 +3,7 @@
   "type": "H.R.",
   "number": 2385,
   "billId": "hr2385",
-  "title": "CREATE AI Act of 2025",
+  "title": "CREATE AI Act of 2026",
   "introducedDate": "2025-03-26",
   "sponsor": {
     "bioguideId": "O000019",
@@ -11,9 +11,9 @@
     "party": "R",
     "state": "CA"
   },
-  "latestAction": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.",
-  "latestActionDate": "2026-06-25",
-  "updateDate": "2026-12-14T18:36:28Z",
+  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-16T11:56:38Z",
   "originChamber": "House",
   "policyArea": "Science, Technology, Communications",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2385",
@@ -21,11 +21,27 @@
   "cosponsors": 36,
   "committees": [
     {
+      "name": "Commerce, Science, and Transportation Committee",
+      "systemCode": "sscm00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2026-12-15T23:59:20Z"
+        }
+      ]
+    },
+    {
       "name": "Science, Space, and Technology Committee",
       "systemCode": "hssy00",
       "chamber": "House",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Reported By",
+          "date": "2026-12-14T19:25:55Z"
+        },
         {
           "name": "Markup By",
           "date": "2026-06-25T14:00:00Z"
@@ -39,6 +55,53 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-15",
+      "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Motion to reconsider laid on the table Agreed to without objection.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7120-7121)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H7120-7121)"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "DEBATE - The House proceeded with forty minutes of debate on H.R. 2385.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Considered under suspension of the rules. (consideration: CR H7120-7122)",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Mr. Babin moved to suspend the rules and pass the bill, as amended.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Placed on the Union Calendar, Calendar No. 815.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Reported (Amended) by the Committee on Science, Space, and Technology. H. Rept. 119-930."
+    },
     {
       "date": "2026-06-25",
       "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by the Yeas and Nays: 29 - 0.",

@@ -11,9 +11,9 @@
     "party": "D",
     "state": "CO"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latestActionDate": "2025-07-15",
-  "updateDate": "2026-11-23T19:22:15Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T11:56:44Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1729",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-17T02:02:47Z"
+        },
         {
           "name": "Referred To",
           "date": "2025-07-15T20:09:29Z"
@@ -55,6 +59,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
     {
       "date": "2025-07-15",
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."

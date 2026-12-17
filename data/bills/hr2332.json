@@ -11,9 +11,9 @@
     "party": "R",
     "state": "KS"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latestActionDate": "2026-12-01",
-  "updateDate": "2026-12-04T04:53:27Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-17",
+  "updateDate": "2026-12-17T11:56:43Z",
   "originChamber": "House",
   "policyArea": "Government Operations and Politics",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2332",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-17T05:32:56Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-12-01T20:42:54Z"
@@ -71,6 +75,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-17",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
     {
       "date": "2026-12-01",
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
@@ -146,14 +166,6 @@
       "date": "2025-03-25",
       "text": "Referred to the Committee on Education and Workforce, and in addition to the Committee on the Judiciary, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-03-25",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2025-03-25",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/2332/text"

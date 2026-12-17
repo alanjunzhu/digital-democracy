@@ -11,9 +11,9 @@
     "party": "R",
     "state": "CO"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-  "latestActionDate": "2026-04-21",
-  "updateDate": "2026-11-23T17:31:20Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-16T11:56:39Z",
   "originChamber": "House",
   "policyArea": "Science, Technology, Communications",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1681",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-15T01:04:46Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-04-21T19:12:45Z"
@@ -87,6 +91,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-15",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505)"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent."
+    },
     {
       "date": "2026-04-21",
       "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
@@ -156,30 +180,6 @@
     {
       "date": "2026-01-12",
       "text": "Reported by the Committee on Natural Resources. H. Rept. 119-439, Part I.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-01-12",
-      "text": "Reported by the Committee on Natural Resources. H. Rept. 119-439, Part I."
-    },
-    {
-      "date": "2025-11-18",
-      "text": "Forwarded by Subcommittee to Full Committee by Voice Vote.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-11-18",
-      "text": "Subcommittee Consideration and Mark-up Session Held",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-04-09",
-      "text": "Ordered to be Reported by Unanimous Consent.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-04-09",
-      "text": "Committee Consideration and Mark-up Session Held",
       "chamber": "House"
     }
   ],

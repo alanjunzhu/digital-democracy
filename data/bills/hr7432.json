@@ -11,9 +11,9 @@
     "party": "R",
     "state": "IL"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Finance.",
-  "latestActionDate": "2026-05-20",
-  "updateDate": "2026-09-19T23:40:44Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-16T11:56:32Z",
   "originChamber": "House",
   "policyArea": "Families",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7432",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-15T01:06:08Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-05-20T17:21:03Z"
@@ -71,6 +75,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-15",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6505-6506)"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Senate Committee on Finance discharged by Unanimous Consent."
+    },
     {
       "date": "2026-05-20",
       "text": "Received in the Senate and Read twice and referred to the Committee on Finance."
@@ -141,24 +165,6 @@
       "date": "2026-04-29",
       "text": "Committee Consideration and Mark-up Session Held",
       "chamber": "House"
-    },
-    {
-      "date": "2026-02-09",
-      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-02-09",
-      "text": "Referred to the Committee on Ways and Means, and in addition to the Committee on Financial Services, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-02-09",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2026-02-09",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/7432/text"

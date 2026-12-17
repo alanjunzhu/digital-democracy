@@ -11,9 +11,9 @@
     "party": "D",
     "state": "TX"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations.",
-  "latestActionDate": "2025-09-03",
-  "updateDate": "2026-09-07T10:56:17Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-17",
+  "updateDate": "2026-12-17T11:56:39Z",
   "originChamber": "House",
   "policyArea": "International Affairs",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4490",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-17T05:36:07Z"
+        },
         {
           "name": "Referred To",
           "date": "2025-09-03T21:54:33Z"
@@ -55,6 +59,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-17",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-17",
+      "text": "Senate Committee on Foreign Relations discharged by Unanimous Consent."
+    },
     {
       "date": "2025-09-03",
       "text": "Received in the Senate and Read twice and referred to the Committee on Foreign Relations."

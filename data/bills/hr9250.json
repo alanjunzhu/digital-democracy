@@ -11,21 +11,41 @@
     "party": "R",
     "state": "AR"
   },
-  "latestAction": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",
-  "latestActionDate": "2026-06-24",
-  "updateDate": "2026-11-18T09:06:58Z",
+  "latestAction": "Placed on the Union Calendar, Calendar No. 817.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T12:30:36Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/9250",
   "summary": "",
-  "cosponsors": 267,
+  "cosponsors": 273,
   "committees": [
+    {
+      "name": "Agriculture Committee",
+      "systemCode": "hsag00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-16T23:05:53Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2026-06-10T14:00:10Z"
+        }
+      ]
+    },
     {
       "name": "Natural Resources Committee",
       "systemCode": "hsii00",
       "chamber": "House",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Reported By",
+          "date": "2026-12-16T23:05:10Z"
+        },
         {
           "name": "Markup By",
           "date": "2026-06-24T13:00:00Z"
@@ -39,22 +59,33 @@
           "date": "2026-06-10T14:00:05Z"
         }
       ]
-    },
-    {
-      "name": "Agriculture Committee",
-      "systemCode": "hsag00",
-      "chamber": "House",
-      "type": "Standing",
-      "activities": [
-        {
-          "name": "Referred To",
-          "date": "2026-06-10T14:00:10Z"
-        }
-      ]
     }
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Placed on the Union Calendar, Calendar No. 817.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Committee on Agriculture discharged.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Committee on Agriculture discharged."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-935, Part I.",
+      "chamber": "House"
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Reported (Amended) by the Committee on Natural Resources. H. Rept. 119-935, Part I."
+    },
     {
       "date": "2026-06-24",
       "text": "Ordered to be Reported in the Nature of a Substitute (Amended) by Voice Vote.",

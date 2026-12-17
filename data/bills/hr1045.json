@@ -11,9 +11,9 @@
     "party": "R",
     "state": "UT"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources.",
-  "latestActionDate": "2025-12-16",
-  "updateDate": "2026-11-06T21:13:22Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T11:56:45Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1045",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-17T02:00:17Z"
+        },
         {
           "name": "Referred To",
           "date": "2025-12-16T19:18:10Z"
@@ -75,6 +79,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Energy and Natural Resources discharged by Unanimous Consent."
+    },
     {
       "date": "2025-12-16",
       "text": "Received in the Senate and Read twice and referred to the Committee on Energy and Natural Resources."
@@ -144,31 +168,6 @@
     {
       "date": "2025-07-23",
       "text": "Subcommittee on Federal Lands Discharged",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-06-10",
-      "text": "Subcommittee Hearings Held",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-06-03",
-      "text": "Referred to the Subcommittee on Federal Lands.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-03-14",
-      "text": "Referred to the Subcommittee on Forestry and Horticulture.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-02-06",
-      "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-02-06",
-      "text": "Referred to the Committee on Natural Resources, and in addition to the Committee on Agriculture, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
       "chamber": "House"
     }
   ],

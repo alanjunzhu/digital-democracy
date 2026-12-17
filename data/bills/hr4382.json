@@ -11,9 +11,9 @@
     "party": "D",
     "state": "CA"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-  "latestActionDate": "2026-12-03",
-  "updateDate": "2026-12-10T06:08:24Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-17T15:53:17Z",
   "originChamber": "House",
   "policyArea": "Finance and Financial Sector",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4382",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-15T19:23:35Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-12-03T19:16:54Z"
@@ -47,6 +51,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-15",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6516)"
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-15",
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2026-12-03",
       "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."

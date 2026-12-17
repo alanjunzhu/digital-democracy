@@ -11,9 +11,9 @@
     "party": "D",
     "state": "NM"
   },
-  "latestAction": "Received in the Senate.",
-  "latestActionDate": "2026-12-10",
-  "updateDate": "2026-12-14T23:43:50Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-15",
+  "updateDate": "2026-12-16T11:56:38Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/2785",
@@ -44,8 +44,20 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-15",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed Senate without amendment by Unanimous Consent. (consideration: CR S6484-6485)"
+    },
+    {
+      "date": "2026-12-14",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
       "date": "2026-12-10",
-      "text": "Received in the Senate."
+      "text": "Received in the Senate, read twice."
     },
     {
       "date": "2026-12-09",
@@ -119,10 +131,6 @@
       "date": "2025-04-09",
       "text": "Referred to the House Committee on Natural Resources.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-04-09",
-      "text": "Introduced in House"
     },
     {
       "date": "2025-04-09",

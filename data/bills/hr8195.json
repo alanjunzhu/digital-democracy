@@ -11,9 +11,9 @@
     "party": "R",
     "state": "MI"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works.",
-  "latestActionDate": "2026-11-18",
-  "updateDate": "2026-11-19T11:56:58Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T11:56:35Z",
   "originChamber": "House",
   "policyArea": "Animals",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8195",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-16T20:55:09Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-11-18T21:47:38Z"
@@ -55,6 +59,26 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in Senate: Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Environment and Public Works discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Environment and Public Works discharged by Unanimous Consent."
+    },
     {
       "date": "2026-11-18",
       "text": "Received in the Senate and Read twice and referred to the Committee on Environment and Public Works."
@@ -126,19 +150,6 @@
       "date": "2026-04-09",
       "text": "Referred to the Subcommittee on Water, Wildlife and Fisheries.",
       "chamber": "House"
-    },
-    {
-      "date": "2026-04-02",
-      "text": "Referred to the House Committee on Natural Resources.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-04-02",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2026-04-02",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8195/text"

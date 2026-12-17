@@ -11,9 +11,9 @@
     "party": "R",
     "state": "AL"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-  "latestActionDate": "2026-07-14",
-  "updateDate": "2026-08-20T22:26:40Z",
+  "latestAction": "Message on Senate action sent to the House.",
+  "latestActionDate": "2026-12-16",
+  "updateDate": "2026-12-17T12:08:34Z",
   "originChamber": "House",
   "policyArea": "Transportation and Public Works",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8770",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-17T01:01:18Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-07-14T20:10:50Z"
@@ -55,6 +59,30 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-16",
+      "text": "Message on Senate action sent to the House."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed Senate with an amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Passed/agreed to in Senate: Passed Senate with an amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Measure laid before Senate by unanimous consent."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-16",
+      "text": "Senate Committee on Commerce, Science, and Transportation discharged by Unanimous Consent."
+    },
     {
       "date": "2026-07-14",
       "text": "Received in the Senate and Read twice and referred to the Committee on Commerce, Science, and Transportation."
@@ -121,19 +149,6 @@
       "date": "2026-05-13",
       "text": "Referred to the Subcommittee on Transportation and Maritime Security.",
       "chamber": "House"
-    },
-    {
-      "date": "2026-05-12",
-      "text": "Referred to the House Committee on Homeland Security.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-05-12",
-      "text": "Introduced in House"
-    },
-    {
-      "date": "2026-05-12",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/8770/text"
