@@ -116,6 +116,30 @@
   "sponsoredBills": [
     {
       "congress": 119,
+      "type": "S.",
+      "number": 6066,
+      "billId": "s6066",
+      "title": "A bill to require interagency assessments of the Rassvet satellite communications network of, and to impose sanctions and other measures with respect to, the Russian Federation, and for other purposes.",
+      "introducedDate": "2026-12-18",
+      "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2026-12-18",
+      "originChamber": "Senate",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6066"
+    },
+    {
+      "congress": 119,
+      "type": "S.",
+      "number": 6033,
+      "billId": "s6033",
+      "title": "A bill to require elementary schools, secondary schools, and institutions of higher education receiving Federal funds to disclose partnerships and agreements with covered foreign entities, and for other purposes.",
+      "introducedDate": "2026-12-17",
+      "latestAction": "Read twice and referred to the Committee on Foreign Relations.",
+      "latestActionDate": "2026-12-17",
+      "originChamber": "Senate",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6033"
+    },
+    {
+      "congress": 119,
       "type": "S.Res.",
       "number": 996,
       "billId": "sres996",
@@ -131,7 +155,7 @@
       "type": "S.",
       "number": 5927,
       "billId": "s5927",
-      "title": "A bill to amend title 17, United States Code, to clarify fair use exceptions relating to artificial intelligence training, and for other purposes.",
+      "title": "AI Fair Use Clarification Act",
       "introducedDate": "2026-12-10",
       "latestAction": "Read twice and referred to the Committee on the Judiciary.",
       "latestActionDate": "2026-12-10",
@@ -145,7 +169,7 @@
       "billId": "sres954",
       "title": "A resolution recognizing the service and sacrifice of women veterans.",
       "introducedDate": "2026-11-10",
-      "latestAction": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent.",
+      "latestAction": "Resolution agreed to in Senate without amendment and an amended preamble by Unanimous Consent. (text: CR S6405)",
       "latestActionDate": "2026-12-11",
       "originChamber": "Senate",
       "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/954"
@@ -473,18 +497,6 @@
       "latestActionDate": "2026-03-18",
       "originChamber": "Senate",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4137"
-    },
-    {
-      "congress": 119,
-      "type": "S.Res.",
-      "number": 643,
-      "billId": "sres643",
-      "title": "A resolution designating March 12, 2026, as \"Detransition Awareness Day\".",
-      "introducedDate": "2026-03-16",
-      "latestAction": "Referred to the Committee on the Judiciary. (text: CR S1057)",
-      "latestActionDate": "2026-03-16",
-      "originChamber": "Senate",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/643"
     }
   ]
 }

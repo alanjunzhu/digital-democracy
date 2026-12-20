@@ -11,9 +11,9 @@
     "party": "R",
     "state": "AL"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
-  "latestActionDate": "2026-12-03",
-  "updateDate": "2026-12-10T06:08:24Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T11:56:50Z",
   "originChamber": "House",
   "policyArea": "Finance and Financial Sector",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/1628",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-19T04:07:16Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-12-03T19:15:32Z"
@@ -59,6 +63,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Banking, Housing, and Urban Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2026-12-03",
       "text": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs."

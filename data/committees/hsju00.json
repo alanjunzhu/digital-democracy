@@ -38,6 +38,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "s4668",
+      "congress": 119,
+      "type": "S.",
+      "number": 4668,
+      "relationshipType": "Unknown",
+      "actionDate": "2026-12-15",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4668"
+    },
+    {
       "billId": "hr3100",
       "congress": 119,
       "type": "H.R.",
@@ -45,6 +54,123 @@
       "relationshipType": "Reported By",
       "actionDate": "2026-11-05",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100"
+    },
+    {
+      "billId": "hjres219",
+      "congress": 119,
+      "type": "H.J.Res.",
+      "number": 219,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/219"
+    },
+    {
+      "billId": "hr10822",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10822,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10822"
+    },
+    {
+      "billId": "hr10826",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10826,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10826"
+    },
+    {
+      "billId": "hr10827",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10827,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10827"
+    },
+    {
+      "billId": "hr10828",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10828,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10828"
+    },
+    {
+      "billId": "hr10838",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10838,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10838"
+    },
+    {
+      "billId": "hres1627",
+      "congress": 119,
+      "type": "H.Res.",
+      "number": 1627,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-15",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1627"
+    },
+    {
+      "billId": "hr10799",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10799,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10799"
+    },
+    {
+      "billId": "hr10800",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10800,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10800"
+    },
+    {
+      "billId": "hr10802",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10802,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10802"
+    },
+    {
+      "billId": "hr10803",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10803,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10803"
+    },
+    {
+      "billId": "hr10806",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10806,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10806"
+    },
+    {
+      "billId": "hr10807",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10807,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-13",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10807"
     },
     {
       "billId": "hr10777",
@@ -63,6 +189,15 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-10-09",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/10781"
+    },
+    {
+      "billId": "hr10783",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 10783,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-10-09",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/10783"
     },
     {
       "billId": "hr10761",
@@ -2151,141 +2286,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-07-15",
       "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1435"
-    },
-    {
-      "billId": "hr9662",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9662,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9662"
-    },
-    {
-      "billId": "hr9670",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9670,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9670"
-    },
-    {
-      "billId": "hr9671",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9671,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9671"
-    },
-    {
-      "billId": "hr9679",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9679,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9679"
-    },
-    {
-      "billId": "hr9681",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9681,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9681"
-    },
-    {
-      "billId": "hr9682",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9682,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9682"
-    },
-    {
-      "billId": "hr9688",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9688,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-14",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9688"
-    },
-    {
-      "billId": "hr9650",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9650,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-13",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9650"
-    },
-    {
-      "billId": "hr9653",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9653,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-13",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9653"
-    },
-    {
-      "billId": "hr9659",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9659,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-13",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9659"
-    },
-    {
-      "billId": "hres1428",
-      "congress": 119,
-      "type": "H.Res.",
-      "number": 1428,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-13",
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1428"
-    },
-    {
-      "billId": "hr9633",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9633,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-09",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9633"
-    },
-    {
-      "billId": "hres1421",
-      "congress": 119,
-      "type": "H.Res.",
-      "number": 1421,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-09",
-      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1421"
-    },
-    {
-      "billId": "hjres1",
-      "congress": 119,
-      "type": "H.J.Res.",
-      "number": 1,
-      "relationshipType": "Reported By",
-      "actionDate": "2026-07-06",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/1"
-    },
-    {
-      "billId": "hr9591",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9591,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-06",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9591"
     }
   ]
 }

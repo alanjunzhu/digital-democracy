@@ -56,10 +56,34 @@
   "sponsoredBills": [
     {
       "congress": 119,
+      "type": "H.Res.",
+      "number": 1707,
+      "billId": "hres1707",
+      "title": "Expressing the need for the Federal Government to establish a national biodiversity strategy for protecting biodiversity for current and future generations.",
+      "introducedDate": "2026-12-17",
+      "latestAction": "Referred to the House Committee on Natural Resources.",
+      "latestActionDate": "2026-12-17",
+      "originChamber": "House",
+      "url": "https://www.congress.gov/bill/119th-congress/house-resolution/1707"
+    },
+    {
+      "congress": 119,
+      "type": "H.R.",
+      "number": 11507,
+      "billId": "hr11507",
+      "title": "To provide for orbital debris research and development, and for other purposes.",
+      "introducedDate": "2026-12-16",
+      "latestAction": "Referred to the House Committee on Science, Space, and Technology.",
+      "latestActionDate": "2026-12-16",
+      "originChamber": "House",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11507"
+    },
+    {
+      "congress": 119,
       "type": "H.R.",
       "number": 11358,
       "billId": "hr11358",
-      "title": "To establish the Dearfield National Historic Site.",
+      "title": "Dearfield National Historic Site Act",
       "introducedDate": "2026-12-10",
       "latestAction": "Referred to the House Committee on Natural Resources.",
       "latestActionDate": "2026-12-10",
@@ -629,30 +653,6 @@
       "latestActionDate": "2025-09-19",
       "originChamber": "House",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/5481"
-    },
-    {
-      "congress": 119,
-      "type": "H.J.Res.",
-      "number": 122,
-      "billId": "hjres122",
-      "title": "Proposing an amendment to the Constitution of the United States relating to the authority of Congress and the States to regulate contributions and expenditures intended to affect elections and to enact public financing systems for political campaigns.",
-      "introducedDate": "2025-09-17",
-      "latestAction": "Referred to the House Committee on the Judiciary.",
-      "latestActionDate": "2025-09-17",
-      "originChamber": "House",
-      "url": "https://www.congress.gov/bill/119th-congress/house-joint-resolution/122"
-    },
-    {
-      "congress": 119,
-      "type": "H.R.",
-      "number": 5205,
-      "billId": "hr5205",
-      "title": "Aircraft Noise Reduction Act",
-      "introducedDate": "2025-09-08",
-      "latestAction": "Referred to the Subcommittee on Aviation.",
-      "latestActionDate": "2025-09-09",
-      "originChamber": "House",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/5205"
     }
   ]
 }

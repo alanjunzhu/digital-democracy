@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "225",
+  "number": 225,
   "billId": "hr225",
   "title": "HUD Transparency Act of 2025",
   "introducedDate": "2025-01-07",
@@ -13,14 +13,45 @@
   },
   "latestAction": "Received in the Senate and Read twice and referred to the Committee on Banking, Housing, and Urban Affairs.",
   "latestActionDate": "2025-12-02",
+  "updateDate": "2026-12-20T06:50:28Z",
   "originChamber": "House",
   "policyArea": "Housing and Community Development",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/225",
   "summary": "<p><strong>HUD Transparency Act of 2025</strong></p><p>This bill requires the Office of Inspector General of the Department of Housing and Urban Development (HUD) to annually testify before Congress.</p><p>Specifically, the office must testify regarding</p><ul><li>efforts to detect and prevent fraud, waste, and abuse;</li><li>ability to conduct and supervise audits, investigations, and reviews;</li><li>actions to identify opportunities for HUD programs to progress and succeed;</li><li>recommendations to improve overall efficiency and public accountability;</li><li>the extent to which HUD has resources sufficient to carry out its statutory mission; and&nbsp;</li><li>ongoing activities regarding any such additional work.</li></ul>",
   "cosponsors": 12,
   "committees": [
-    "Banking, Housing, and Urban Affairs Committee",
-    "Financial Services Committee"
+    {
+      "name": "Banking, Housing, and Urban Affairs Committee",
+      "systemCode": "ssbk00",
+      "chamber": "Senate",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Referred To",
+          "date": "2025-12-02T23:14:45Z"
+        }
+      ]
+    },
+    {
+      "name": "Financial Services Committee",
+      "systemCode": "hsba00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Reported By",
+          "date": "2025-07-15T22:50:42Z"
+        },
+        {
+          "name": "Markup By",
+          "date": "2025-06-10T17:08:00Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-07T16:00:20Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

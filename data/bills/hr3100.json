@@ -11,9 +11,9 @@
     "party": "R",
     "state": "SC"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latestActionDate": "2026-12-01",
-  "updateDate": "2026-12-04T04:53:27Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T11:56:47Z",
   "originChamber": "House",
   "policyArea": "Crime and Law Enforcement",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3100",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-19T04:08:08Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-12-01T20:42:19Z"
@@ -55,6 +59,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
     {
       "date": "2026-12-01",
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
@@ -126,10 +146,6 @@
       "date": "2025-04-30",
       "text": "Referred to the House Committee on the Judiciary.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-04-30",
-      "text": "Introduced in House"
     },
     {
       "date": "2025-04-30",

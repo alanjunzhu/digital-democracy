@@ -11,9 +11,9 @@
     "party": "R",
     "state": "AZ"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latestActionDate": "2026-09-14",
-  "updateDate": "2026-09-17T04:38:38Z",
+  "latestAction": "Passed Senate without amendment by Voice Vote.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T11:56:37Z",
   "originChamber": "House",
   "policyArea": "Crime and Law Enforcement",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/8481",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-19T01:13:16Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-09-14T20:14:57Z"
@@ -56,6 +60,22 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Voice Vote."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
+    {
       "date": "2026-09-14",
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
     },
@@ -71,7 +91,7 @@
     },
     {
       "date": "2026-08-31",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote."
+      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H5270-5271)"
     },
     {
       "date": "2026-08-31",

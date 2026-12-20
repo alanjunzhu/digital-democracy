@@ -1,7 +1,7 @@
 {
   "congress": 119,
   "type": "H.R.",
-  "number": "41",
+  "number": 41,
   "billId": "hr41",
   "title": "Unrecognized Southeast Alaska Native Communities Recognition and Compensation Act",
   "introducedDate": "2025-01-03",
@@ -13,13 +13,33 @@
   },
   "latestAction": "Received in the Senate.",
   "latestActionDate": "2026-06-03",
+  "updateDate": "2026-12-20T06:50:23Z",
   "originChamber": "House",
   "policyArea": "Native Americans",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/41",
   "summary": "<p><strong>Unrecognized Southeast Alaska Native Communities Recognition and Compensation Act</strong></p><p>This bill allows five Alaska Native communities in Southeast Alaska to form urban corporations and receive land entitlements.</p><p>Specifically, the bill allows the Alaska Native residents of each of the Alaska Native villages of Haines, Ketchikan, Petersburg, Tenakee, and Wrangell, Alaska, to organize as Alaska Native urban corporations and to receive certain settlement land.</p><p>The bill directs the Department of the Interior to convey specified land to each urban corporation. Further, Interior must convey the subsurface estate for that land to the regional corporation for Southeast Alaska.</p><p>The land conveyed to each urban corporation must include any U.S. interest in all roads, trails, log transfer facilities, leases, and appurtenances on or related to the land conveyed to the urban corporation.</p><p>The bill also allows each urban corporation to establish a settlement trust to (1) promote the health, education, and welfare of the trust beneficiaries; and (2) preserve the Alaska Native heritage and culture of their communities.</p>",
   "cosponsors": 1,
   "committees": [
-    "Natural Resources Committee"
+    {
+      "name": "Natural Resources Committee",
+      "systemCode": "hsii00",
+      "chamber": "House",
+      "type": "Standing",
+      "activities": [
+        {
+          "name": "Reported By",
+          "date": "2026-04-02T13:25:56Z"
+        },
+        {
+          "name": "Markup By",
+          "date": "2026-03-05T17:45:00Z"
+        },
+        {
+          "name": "Referred To",
+          "date": "2025-01-03T16:28:05Z"
+        }
+      ]
+    }
   ],
   "subjects": [],
   "actions": [

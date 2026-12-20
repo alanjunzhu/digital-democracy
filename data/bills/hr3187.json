@@ -11,9 +11,9 @@
     "party": "R",
     "state": "AR"
   },
-  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestAction": "Message on Senate action sent to the House.",
   "latestActionDate": "2026-12-17",
-  "updateDate": "2026-12-17T11:56:42Z",
+  "updateDate": "2026-12-20T06:50:27Z",
   "originChamber": "House",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/3187",
@@ -47,6 +47,10 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-17",
+      "text": "Message on Senate action sent to the House."
+    },
     {
       "date": "2026-12-17",
       "text": "Passed Senate without amendment by Unanimous Consent."
@@ -135,11 +139,6 @@
     {
       "date": "2025-06-03",
       "text": "Referred to the Subcommittee on Federal Lands.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-05-05",
-      "text": "Referred to the House Committee on Natural Resources.",
       "chamber": "House"
     }
   ],

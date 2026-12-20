@@ -11,9 +11,9 @@
     "party": "R",
     "state": "OK"
   },
-  "latestAction": "Message on Senate action sent to the House.",
-  "latestActionDate": "2026-12-10",
-  "updateDate": "2026-12-11T19:43:39Z",
+  "latestAction": "Presented to President.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T09:06:59Z",
   "originChamber": "Senate",
   "policyArea": "Public Lands and Natural Resources",
   "url": "https://www.congress.gov/bill/119th-congress/senate-bill/1051",
@@ -60,6 +60,14 @@
   "subjects": [],
   "actions": [
     {
+      "date": "2026-12-18",
+      "text": "Presented to President."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Presented to President."
+    },
+    {
       "date": "2026-12-10",
       "text": "Message on Senate action sent to the House."
     },
@@ -87,7 +95,7 @@
     },
     {
       "date": "2026-12-08",
-      "text": "Passed/agreed to in House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)"
+      "text": "Passed House: On motion to suspend the rules and pass the bill, as amended Agreed to by voice vote. (text: CR H6585-6586)"
     },
     {
       "date": "2026-12-08",
@@ -141,16 +149,6 @@
     {
       "date": "2026-09-10",
       "text": "Referred to the House Committee on Natural Resources.",
-      "chamber": "House"
-    },
-    {
-      "date": "2026-09-10",
-      "text": "Referred to the Subcommittee on Federal Lands.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-05-26",
-      "text": "Held at the desk.",
       "chamber": "House"
     }
   ],

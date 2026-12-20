@@ -11,9 +11,9 @@
     "party": "R",
     "state": "VA"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latestActionDate": "2026-09-17",
-  "updateDate": "2026-09-23T17:32:10Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T11:56:39Z",
   "originChamber": "House",
   "policyArea": "Government Operations and Politics",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/7365",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-19T04:31:48Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-09-17T17:21:47Z"
@@ -51,6 +55,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2026-09-17",
       "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."

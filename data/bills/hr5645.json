@@ -11,9 +11,9 @@
     "party": "D",
     "state": "NY"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs.",
-  "latestActionDate": "2026-12-10",
-  "updateDate": "2026-12-11T17:00:11Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-18",
+  "updateDate": "2026-12-19T11:56:42Z",
   "originChamber": "House",
   "policyArea": "Emergency Management",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/5645",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-19T04:09:23Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-12-11T00:22:51Z"
@@ -71,6 +75,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-18",
+      "text": "Senate Committee on Homeland Security and Governmental Affairs discharged by Unanimous Consent."
+    },
     {
       "date": "2026-12-10",
       "text": "Received in the Senate and Read twice and referred to the Committee on Homeland Security and Governmental Affairs."
@@ -146,25 +166,6 @@
       "date": "2025-10-01",
       "text": "Referred to the Subcommittee on Emergency Management and Technology.",
       "chamber": "House"
-    },
-    {
-      "date": "2025-10-01",
-      "text": "Referred to the Subcommittee on Economic Development, Public Buildings, and Emergency Management.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-09-30",
-      "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-09-30",
-      "text": "Referred to the Committee on Transportation and Infrastructure, and in addition to the Committee on Homeland Security, for a period to be subsequently determined by the Speaker, in each case for consideration of such provisions as fall within the jurisdiction of the committee concerned.",
-      "chamber": "House"
-    },
-    {
-      "date": "2025-09-30",
-      "text": "Introduced in House"
     }
   ],
   "textUrl": "https://www.congress.gov/bill/119th-congress/house-bill/5645/text"
