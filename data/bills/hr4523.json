@@ -11,9 +11,9 @@
     "party": "R",
     "state": "MO"
   },
-  "latestAction": "Received in the Senate and Read twice and referred to the Committee on the Judiciary.",
-  "latestActionDate": "2026-09-14",
-  "updateDate": "2026-09-15T10:56:38Z",
+  "latestAction": "Passed Senate without amendment by Unanimous Consent.",
+  "latestActionDate": "2026-12-20",
+  "updateDate": "2026-12-20T11:56:39Z",
   "originChamber": "House",
   "policyArea": "Transportation and Public Works",
   "url": "https://www.congress.gov/bill/119th-congress/house-bill/4523",
@@ -26,6 +26,10 @@
       "chamber": "Senate",
       "type": "Standing",
       "activities": [
+        {
+          "name": "Discharged From",
+          "date": "2026-12-20T09:27:09Z"
+        },
         {
           "name": "Referred To",
           "date": "2026-09-14T20:16:34Z"
@@ -51,6 +55,22 @@
   ],
   "subjects": [],
   "actions": [
+    {
+      "date": "2026-12-20",
+      "text": "Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Passed Senate: Passed Senate without amendment by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
+    {
+      "date": "2026-12-20",
+      "text": "Senate Committee on the Judiciary discharged by Unanimous Consent."
+    },
     {
       "date": "2026-09-14",
       "text": "Received in the Senate and Read twice and referred to the Committee on the Judiciary."
