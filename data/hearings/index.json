@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-20T15:30:55.324Z",
+  "lastUpdated": "2026-12-21T19:38:13.218Z",
   "congress": 119,
   "total": 435,
   "hearings": [
@@ -6236,6 +6236,32 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119457?format=json"
     },
     {
+      "eventId": "119470",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Markup",
+      "title": "Three Pieces of Legislation",
+      "meetingStatus": "Scheduled",
+      "date": "2026-07-15T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif14",
+          "name": "House Energy and Commerce Subcommittee on Health"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "hr5880",
+        "hr7184",
+        "hr8005"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119470?format=json"
+    },
+    {
       "eventId": "119453",
       "congress": 119,
       "chamber": "House",
@@ -8531,28 +8557,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118826?format=json"
-    },
-    {
-      "eventId": "118804",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Who's Watching the Kids? How Employers, Innovators, and Parents are Solving America's Child Care Crunch\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-01-13T15:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed14",
-          "name": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118804?format=json"
     },
     {
       "eventId": "118809",
