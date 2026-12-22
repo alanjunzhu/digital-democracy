@@ -1,0 +1,63 @@
+{
+  "eventId": "118319",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "\"Budgeting for Growth: Testimony from SBA Administrator Kelly Loeffler\"",
+  "meetingStatus": "Scheduled",
+  "date": "2025-06-04T14:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hssm00",
+      "name": "House Small Business"
+    }
+  ],
+  "location": {
+    "room": "2360",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/118319?format=json",
+  "witnesses": [
+    {
+      "name": "The Honorable Kelly Loeffler",
+      "position": "Administrator",
+      "organization": "Small Business Administration"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Budgeting for Growth: Testimony from SBA Administrator Kelly Loeffler",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/118319",
+      "format": ""
+    },
+    {
+      "name": "Budgeting for Growth: Testimony from SBA Administrator Kelly Loeffler",
+      "url": "https://www.youtube.com/watch?v=_7AqtKIUgn4",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Public Notice",
+      "url": "https://www.congress.gov/119/meeting/house/118319/documents/HHRG-119-SM00-20250604-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Public Memo",
+      "url": "https://www.congress.gov/119/meeting/house/118319/documents/HHRG-119-SM00-20250604-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Hearing Attendance",
+      "url": "https://www.congress.gov/119/meeting/house/118319/documents/HHRG-119-SM00-20250604-MbrRoster.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "UC-Velazquez-FOX NEWS-Letter for the Record",
+      "url": "https://www.congress.gov/119/meeting/house/118319/documents/HHRG-119-SM00-20250604-SD005.pdf",
+      "format": "PDF"
+    }
+  ]
+}

@@ -1,30 +1,8 @@
 {
-  "lastUpdated": "2026-12-21T19:38:13.218Z",
+  "lastUpdated": "2026-12-22T17:20:11.504Z",
   "congress": 119,
   "total": 435,
   "hearings": [
-    {
-      "eventId": "119644",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-23T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hssy00",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "2318",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json"
-    },
     {
       "eventId": "338973",
       "congress": 119,
@@ -178,6 +156,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119642?format=json"
+    },
+    {
+      "eventId": "119644",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "The Next Generation of Weather Satellites: Optimizing America's Orbital Architecture",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-16T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssy00",
+          "name": ""
+        }
+      ],
+      "location": {
+        "room": "2318",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119644?format=json"
     },
     {
       "eventId": "119643",
@@ -7602,28 +7602,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119157?format=json"
     },
     {
-      "eventId": "119132",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Oversight Hearing on 4 Bills:\r\n•H.R. 4219 (Rep. Case), “National Wildlife Refuge System Invasive Species Strike Team Act of 2025”\r\n•H.R. 6251 (Rep. Begich), To amend the Marine Mammal Protection Act of 1972 to allow importation of polar bear trophies taken in sport hunts in Canada before the date the polar bear was determined to be a threatened species under the Endangered Species Act of 1973\r\n•\tH.R. 7288 (Rep. Johnson of SD), “Western South Dakota Water Supply Project Feasibility Study Act”\r\n•H.R. 8195 (Rep. Walberg), “Responsible Cormorant Management and Control Act of 2026”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-04-16T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsii13",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "1324",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119132?format=json"
-    },
-    {
       "eventId": "119148",
       "congress": 119,
       "chamber": "House",
@@ -8123,6 +8101,50 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119016?format=json"
     },
     {
+      "eventId": "118980",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"Building an AI-Ready America: Teaching in the AI Age\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-02-24T19:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsed14",
+          "name": "House Education and Workforce Subcommittee on Early Childhood, Elementary, and Secondary Education"
+        }
+      ],
+      "location": {
+        "room": "2175",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118980?format=json"
+    },
+    {
+      "eventId": "118981",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"Balancing Careers and Care: Examining Innovative Approaches to Paid Leave\"",
+      "meetingStatus": "Scheduled",
+      "date": "2026-02-24T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsed10",
+          "name": "House Education and Workforce Subcommittee on Workforce Protections"
+        }
+      ],
+      "location": {
+        "room": "2175",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118981?format=json"
+    },
+    {
       "eventId": "118992",
       "congress": 119,
       "chamber": "House",
@@ -8493,28 +8515,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118890?format=json"
     },
     {
-      "eventId": "118819",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Building an AI-Ready America\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-01-14T15:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed00",
-          "name": "House Education and Workforce"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118819?format=json"
-    },
-    {
       "eventId": "118818",
       "congress": 119,
       "chamber": "House",
@@ -8557,28 +8557,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118826?format=json"
-    },
-    {
-      "eventId": "118809",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Drugs, Thugs, and Fish: Examining Coast Guard Law Enforcement Efforts.\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-01-13T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hspw07",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "2167",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118809?format=json"
     },
     {
       "eventId": "118798",
@@ -9827,6 +9805,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/337039?format=json"
+    },
+    {
+      "eventId": "118319",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "\"Budgeting for Growth: Testimony from SBA Administrator Kelly Loeffler\"",
+      "meetingStatus": "Scheduled",
+      "date": "2025-06-04T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hssm00",
+          "name": "House Small Business"
+        }
+      ],
+      "location": {
+        "room": "2360",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118319?format=json"
     },
     {
       "eventId": "118320",
