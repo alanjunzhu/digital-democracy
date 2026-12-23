@@ -1,0 +1,88 @@
+{
+  "eventId": "119111",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Mitigation and Multiple Loss Properties: Factors Influencing the High Cost of Flooding",
+  "meetingStatus": "Scheduled",
+  "date": "2026-03-26T18:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsba04",
+      "name": "House Financial Services Subcommittee on Housing and Insurance"
+    }
+  ],
+  "location": {
+    "room": "2128",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119111?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Joel Scata",
+      "position": "Senior Attorney",
+      "organization": "Natural Resources Defense Council"
+    },
+    {
+      "name": "Dr. Alicia Puente Cackley",
+      "position": "Director, Financial Markets and Community Investment",
+      "organization": "U.S. Government Accountability Office"
+    },
+    {
+      "name": "Dr. Diane Horn",
+      "position": "Specialist in Flood Insurance and Emergency Management",
+      "organization": "Congressional Research Service"
+    },
+    {
+      "name": "Mr. Steve Ellis",
+      "position": "President",
+      "organization": "Taxpayers for Common Sense"
+    },
+    {
+      "name": "Ms. Samantha Medlock",
+      "position": "Founder and President",
+      "organization": "Climate Risk Advisors"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Mitigation and Multiple Loss Properties: Factors Influencing the High Cost of Flooding",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119111",
+      "format": ""
+    },
+    {
+      "name": "Mitigation and Multiple Loss Properties: Factors Influencing the High Cost of Flooding",
+      "url": "https://www.youtube.com/watch?v=4r4MfO9WkMU",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119111/documents/HHRG-119-BA04-20260326-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/119111/documents/HHRG-119-BA04-20260326-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. 6256, the Floodplain Enhancement and Recovery Act",
+      "url": "https://www.congress.gov/119/meeting/house/119111/documents/BILLS-119HR6256ih.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. ____, a bill to amend the National Flood Insurance Act of 1968 to prohibit flood\r\ninsurance coverage for severe repetitive loss properties",
+      "url": "https://www.congress.gov/119/meeting/house/119111/documents/BILLS-119pih-barsnewlydesignatedSevereRepetitiveLossSRLpropertiesfromNFIP.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. ____, the Community Flood Resilience Act",
+      "url": "https://www.congress.gov/119/meeting/house/119111/documents/BILLS-119pih-grantstouseaportionofthosefundstopurchasesupplementalcommunity-based.pdf",
+      "format": "PDF"
+    }
+  ]
+}

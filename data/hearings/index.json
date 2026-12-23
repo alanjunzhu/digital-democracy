@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-22T17:20:11.504Z",
+  "lastUpdated": "2026-12-23T16:57:01.733Z",
   "congress": 119,
   "total": 435,
   "hearings": [
@@ -6682,6 +6682,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338611?format=json"
     },
     {
+      "eventId": "119405",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "State Medicaid Program Integrity: Examining Fraud Risks and Oversight Deficiencies.",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-25T14:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif02",
+          "name": "House Energy and Commerce Subcommittee on Oversight and Investigations"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119405?format=json"
+    },
+    {
       "eventId": "119397",
       "congress": 119,
       "chamber": "House",
@@ -7006,24 +7028,6 @@
       "location": null,
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119382?format=json"
-    },
-    {
-      "eventId": "119376",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Delivering Quality and Modern Healthcare to Michigan's Veterans and Servicemembers",
-      "meetingStatus": "Scheduled",
-      "date": "2026-06-12T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsvr11",
-          "name": "House Veterans' Affairs Subcommittee on Technology Modernization"
-        }
-      ],
-      "location": null,
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119376?format=json"
     },
     {
       "eventId": "119378",
@@ -7400,28 +7404,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119296?format=json"
     },
     {
-      "eventId": "119260",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Expanding the Mission: The Future of the National Center for \r\nWarrior Independence in West LA",
-      "meetingStatus": "Scheduled",
-      "date": "2026-05-13T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsvr00",
-          "name": "House Veterans' Affairs"
-        }
-      ],
-      "location": {
-        "room": "360",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119260?format=json"
-    },
-    {
       "eventId": "119199",
       "congress": 119,
       "chamber": "House",
@@ -7580,6 +7562,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119126?format=json"
     },
     {
+      "eventId": "119163",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Promoting Access to Credit for Everyday Americans",
+      "meetingStatus": "Scheduled",
+      "date": "2026-04-16T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba20",
+          "name": "House Financial Services Subcommittee on Financial Institutions"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119163?format=json"
+    },
+    {
       "eventId": "119157",
       "congress": 119,
       "chamber": "House",
@@ -7668,6 +7672,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338121?format=json"
     },
     {
+      "eventId": "119111",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Mitigation and Multiple Loss Properties: Factors Influencing the High Cost of Flooding",
+      "meetingStatus": "Scheduled",
+      "date": "2026-03-26T18:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba04",
+          "name": "House Financial Services Subcommittee on Housing and Insurance"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119111?format=json"
+    },
+    {
       "eventId": "119107",
       "congress": 119,
       "chamber": "House",
@@ -7747,6 +7773,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/338091?format=json"
+    },
+    {
+      "eventId": "119103",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Tokenization and the Future of Securities: Modernizing Our Capital Markets",
+      "meetingStatus": "Scheduled",
+      "date": "2026-03-25T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba00",
+          "name": "House Financial Services"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119103?format=json"
     },
     {
       "eventId": "119085",
@@ -7967,28 +8015,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119081?format=json"
-    },
-    {
-      "eventId": "119064",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Oversight of the U.S. Postal Service: The Financial Future Under Postmaster General Steiner”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-03-17T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsgo24",
-          "name": "House Oversight and Government Reform Subcommittee on Government Operations"
-        }
-      ],
-      "location": {
-        "room": "HVC-210",
-        "building": "Capitol",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119064?format=json"
     },
     {
       "eventId": "338054",
@@ -8471,28 +8497,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118908?format=json"
     },
     {
-      "eventId": "118880",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Examining the Policies and Priorities of the Mine Safety and Health Administration”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-01-22T15:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsed10",
-          "name": "House Education and Workforce Subcommittee on Workforce Protections"
-        }
-      ],
-      "location": {
-        "room": "2175",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118880?format=json"
-    },
-    {
       "eventId": "118890",
       "congress": 119,
       "chamber": "House",
@@ -8513,6 +8517,39 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118890?format=json"
+    },
+    {
+      "eventId": "118872",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Oversight of the Department of Housing and Urban Development and the Federal Housing Administration",
+      "meetingStatus": "Scheduled",
+      "date": "2026-01-21T15:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba00",
+          "name": "House Financial Services"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [
+        "hr7030",
+        "hr5618",
+        "hr6825",
+        "hr6363",
+        "hr4568",
+        "hr7056",
+        "hr5591",
+        "hr1640",
+        "hr3694",
+        "hr5520"
+      ],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118872?format=json"
     },
     {
       "eventId": "118818",
@@ -9098,24 +9135,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/nochamber/337656?format=json"
     },
     {
-      "eventId": "118597",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Legislative hearing on the following bills:\r\n\r\n• H.R. 309 (Rep. Nehls), “National Law Enforcement Officers Remembrance, Support and Community Outreach Act”\r\n• H.R. 2196 (Rep. Hudson), To provide for an extension of the legislative authority of the National Emergency Medical Services Memorial Foundation to establish a commemorative work in the District of Columbia and its environs.\r\n• H.R. 4284 (Rep. Leger Fernandez), “Small Cemetery Conveyance Act”\r\n• H.R. 4386 (Rep. Walberg), To amend the Federal Lands Recreation Enhancement Act to clarify entrance privileges for vehicles with respect to the America the Beautiful interagency pass.\r\n• H.R. 4467 (Rep. Thompson of MS), “Vicksburg National Military Park Boundary Modification Act”\r\n• H.R. 5131 (Rep. Begich), “Public Lands Military Readiness Act of 2025”.",
-      "meetingStatus": "Scheduled",
-      "date": "2025-09-18T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsii10",
-          "name": "House Natural Resources Subcommittee on Federal Lands"
-        }
-      ],
-      "location": null,
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118597?format=json"
-    },
-    {
       "eventId": "118632",
       "congress": 119,
       "chamber": "House",
@@ -9139,28 +9158,6 @@
         "hr3826"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118632?format=json"
-    },
-    {
-      "eventId": "118619",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Task Force on Monetary Policy, Treasury Market Resilience, and Economic Prosperity: Less Mandates. More Independence",
-      "meetingStatus": "Scheduled",
-      "date": "2025-09-17T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsba00",
-          "name": "House Financial Services"
-        }
-      ],
-      "location": {
-        "room": "2128",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118619?format=json"
     },
     {
       "eventId": "337429",
@@ -9873,6 +9870,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118331?format=json"
+    },
+    {
+      "eventId": "118291",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Examining Ways to Enhance Our Domestic Critical Mineral Supply Chains.",
+      "meetingStatus": "Scheduled",
+      "date": "2025-05-21T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif02",
+          "name": "House Energy and Commerce Subcommittee on Oversight and Investigations"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118291?format=json"
     },
     {
       "eventId": "118220",

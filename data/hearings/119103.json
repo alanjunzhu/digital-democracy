@@ -1,0 +1,83 @@
+{
+  "eventId": "119103",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Tokenization and the Future of Securities: Modernizing Our Capital Markets",
+  "meetingStatus": "Scheduled",
+  "date": "2026-03-25T14:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsba00",
+      "name": "House Financial Services"
+    }
+  ],
+  "location": {
+    "room": "2128",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119103?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Christian Sabella",
+      "position": "Managing Director and Deputy General Counsel",
+      "organization": "DTCC"
+    },
+    {
+      "name": "Mr. John Zecca",
+      "position": "Executive Vice President and Global Chief Legal, Risk and Regulatory Officer",
+      "organization": "Nasdaq"
+    },
+    {
+      "name": "Mr. Salman Banaei",
+      "position": "General Counsel",
+      "organization": "Plume Network"
+    },
+    {
+      "name": "The Honorable Summer Mersinger",
+      "position": "Chief Executive Officer",
+      "organization": "Blockchain Association"
+    },
+    {
+      "name": "The Honorable Kenneth Bentsen, Jr.",
+      "position": "President and Chief Executive Officer",
+      "organization": "SIFMA"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Hearing Entitled: Tokenization and the Future of Securities: Modernizing Our Capital Markets",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119103",
+      "format": ""
+    },
+    {
+      "name": "Hearing Entitled: Tokenization and the Future of Securities: Modernizing Our Capital Markets",
+      "url": "https://www.youtube.com/watch?v=glX2bZr6r5E",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119103/documents/HHRG-119-BA00-20260325-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/119103/documents/HHRG-119-BA00-20260325-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. ____, the Modernizing Markets Through Tokenization Act of 2026",
+      "url": "https://www.congress.gov/119/meeting/house/119103/documents/BILLS-119pih-acilitatethedevelopmentoftokenizedsecuritiesandderivativesproducts.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R. ____, the Capital Markets Technology Modernization Act of 2026",
+      "url": "https://www.congress.gov/119/meeting/house/119103/documents/BILLS-119pih-clarifiesthatbrokersdealerstransferagentsinvestmentadvisers.pdf",
+      "format": "PDF"
+    }
+  ]
+}
