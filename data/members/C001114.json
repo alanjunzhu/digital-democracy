@@ -63,6 +63,18 @@
   "sponsoredBills": [
     {
       "congress": 119,
+      "type": "S.Res.",
+      "number": 1012,
+      "billId": "sres1012",
+      "title": "A resolution honoring the courage and humanitarian legacy of Archbishop Damaskinos of Athens during the Holocaust.",
+      "introducedDate": "2026-12-20",
+      "latestAction": "Submitted in the Senate, considered, and agreed to without amendment and with a preamble by Unanimous Consent.",
+      "latestActionDate": "2026-12-20",
+      "originChamber": "Senate",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/1012"
+    },
+    {
+      "congress": 119,
       "type": "S.",
       "number": 6062,
       "billId": "s6062",
@@ -504,18 +516,6 @@
       "latestActionDate": "2025-08-01",
       "originChamber": "Senate",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2660"
-    },
-    {
-      "congress": 119,
-      "type": "S.",
-      "number": 2661,
-      "billId": "s2661",
-      "title": "A bill to allow for the use of risk-based inspections for in-service breakout tanks.",
-      "introducedDate": "2025-08-01",
-      "latestAction": "Read twice and referred to the Committee on Commerce, Science, and Transportation.",
-      "latestActionDate": "2025-08-01",
-      "originChamber": "Senate",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/2661"
     }
   ]
 }

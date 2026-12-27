@@ -38,6 +38,24 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "s6087",
+      "congress": 119,
+      "type": "S.",
+      "number": 6087,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6087"
+    },
+    {
+      "billId": "sres763",
+      "congress": 119,
+      "type": "S.Res.",
+      "number": 763,
+      "relationshipType": "Discharged From",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/763"
+    },
+    {
       "billId": "hr2071",
       "congress": 119,
       "type": "H.R.",
@@ -1361,15 +1379,6 @@
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4719"
     },
     {
-      "billId": "sres763",
-      "congress": 119,
-      "type": "S.Res.",
-      "number": 763,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-06-09",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-resolution/763"
-    },
-    {
       "billId": "sres760",
       "congress": 119,
       "type": "S.Res.",
@@ -2277,15 +2286,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-01-13",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3621"
-    },
-    {
-      "billId": "s3624",
-      "congress": 119,
-      "type": "S.",
-      "number": 3624,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-01-13",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3624"
     }
   ]
 }

@@ -22,6 +22,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "s4",
+      "congress": 119,
+      "type": "S.",
+      "number": 4,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4"
+    },
+    {
       "billId": "s6065",
       "congress": 119,
       "type": "S.",
@@ -2261,15 +2270,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-07-15",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4988"
-    },
-    {
-      "billId": "s4989",
-      "congress": 119,
-      "type": "S.",
-      "number": 4989,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-07-15",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4989"
     }
   ]
 }

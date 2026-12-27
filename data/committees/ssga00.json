@@ -26,6 +26,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "s3",
+      "congress": 119,
+      "type": "S.",
+      "number": 3,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3"
+    },
+    {
       "billId": "hr5645",
       "congress": 119,
       "type": "H.R.",
@@ -2265,15 +2274,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-02-11",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3844"
-    },
-    {
-      "billId": "s3819",
-      "congress": 119,
-      "type": "S.",
-      "number": 3819,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-02-10",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/3819"
     }
   ]
 }

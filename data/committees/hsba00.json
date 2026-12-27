@@ -34,6 +34,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "hr11619",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 11619,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-24",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/11619"
+    },
+    {
       "billId": "hr11533",
       "congress": 119,
       "type": "H.R.",
@@ -2273,15 +2282,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-05-26",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/9032"
-    },
-    {
-      "billId": "hr9040",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9040,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-05-26",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9040"
     }
   ]
 }

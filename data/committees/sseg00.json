@@ -26,6 +26,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "hr9600",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 9600,
+      "relationshipType": "Discharged From",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9600"
+    },
+    {
       "billId": "hr2252",
       "congress": 119,
       "type": "H.R.",
@@ -492,15 +501,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-11-18",
       "url": "https://www.congress.gov/bill/119th-congress/house-bill/9269"
-    },
-    {
-      "billId": "hr9600",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 9600,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-11-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/9600"
     },
     {
       "billId": "s5733",

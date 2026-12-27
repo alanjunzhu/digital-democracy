@@ -34,6 +34,15 @@
   "billCount": 250,
   "bills": [
     {
+      "billId": "s6086",
+      "congress": 119,
+      "type": "S.",
+      "number": 6086,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/6086"
+    },
+    {
       "billId": "s6069",
       "congress": 119,
       "type": "S.",
@@ -2045,7 +2054,7 @@
       "congress": 119,
       "type": "S.J.Res.",
       "number": 198,
-      "relationshipType": "Referred To",
+      "relationshipType": "Discharged From",
       "actionDate": "2026-06-24",
       "url": "https://www.congress.gov/bill/119th-congress/senate-joint-resolution/198"
     },
@@ -2273,15 +2282,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-05-21",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4624"
-    },
-    {
-      "billId": "s4634",
-      "congress": 119,
-      "type": "S.",
-      "number": 4634,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-05-21",
-      "url": "https://www.congress.gov/bill/119th-congress/senate-bill/4634"
     }
   ]
 }

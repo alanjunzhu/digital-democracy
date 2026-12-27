@@ -18,6 +18,15 @@
   "billCount": 151,
   "bills": [
     {
+      "billId": "hconres130",
+      "congress": 119,
+      "type": "H.Con.Res.",
+      "number": 130,
+      "relationshipType": "Referred To",
+      "actionDate": "2026-12-21",
+      "url": "https://www.congress.gov/bill/119th-congress/house-concurrent-resolution/130"
+    },
+    {
       "billId": "hres1698",
       "congress": 119,
       "type": "H.Res.",
@@ -1321,15 +1330,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-01-07",
       "url": "https://www.congress.gov/bill/119th-congress/house-resolution/981"
-    },
-    {
-      "billId": "hr6856",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 6856,
-      "relationshipType": "Referred To",
-      "actionDate": "2025-12-18",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/6856"
     },
     {
       "billId": "hres780",

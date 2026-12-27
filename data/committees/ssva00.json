@@ -8,6 +8,15 @@
   "billCount": 188,
   "bills": [
     {
+      "billId": "hr255",
+      "congress": 119,
+      "type": "H.R.",
+      "number": 255,
+      "relationshipType": "Discharged From",
+      "actionDate": "2026-12-20",
+      "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
+    },
+    {
       "billId": "hr4288",
       "congress": 119,
       "type": "H.R.",
@@ -105,15 +114,6 @@
       "relationshipType": "Referred To",
       "actionDate": "2026-12-16",
       "url": "https://www.congress.gov/bill/119th-congress/senate-bill/5993"
-    },
-    {
-      "billId": "hr255",
-      "congress": 119,
-      "type": "H.R.",
-      "number": 255,
-      "relationshipType": "Referred To",
-      "actionDate": "2026-12-15",
-      "url": "https://www.congress.gov/bill/119th-congress/house-bill/255"
     },
     {
       "billId": "s2807",
