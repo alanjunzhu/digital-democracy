@@ -1,0 +1,73 @@
+{
+  "eventId": "119302",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "Modernizing the BSA for Financial Crime in the 21st Century",
+  "meetingStatus": "Rescheduled",
+  "date": "2026-05-21T14:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hsba10",
+      "name": "House Financial Services Subcommittee on National Security, Illicit Finance, and International Financial Institutions"
+    }
+  ],
+  "location": {
+    "room": "2128",
+    "building": "Rayburn House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119302?format=json",
+  "witnesses": [
+    {
+      "name": "Mr. Ari Redbord",
+      "position": "Global Head of Policy",
+      "organization": "TRM Labs"
+    },
+    {
+      "name": "Mr. Nicholas Anthony",
+      "position": "Research Fellow",
+      "organization": "Cato Institute"
+    },
+    {
+      "name": "Ms. Carole House",
+      "position": "Senior Fellow",
+      "organization": "Atlantic Council"
+    },
+    {
+      "name": "Mr. John Court",
+      "position": "Executive Vice President, General Counsel and Chief Operating Officer",
+      "organization": "Bank Policy Institute"
+    }
+  ],
+  "videos": [
+    {
+      "name": "Hearing Entitled: Modernizing the BSA for Financial Crime in the 21st Century",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119302",
+      "format": ""
+    },
+    {
+      "name": "Hearing Entitled: Modernizing the BSA for Financial Crime in the 21st Century",
+      "url": "https://www.youtube.com/watch?v=5niANg9phSA",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119302/documents/HHRG-119-BA10-20260521-SD001-U1.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "Memorandum",
+      "url": "https://www.congress.gov/119/meeting/house/119302/documents/HHRG-119-BA10-20260521-SD002.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "H.R.____, the Small Business Relief Act of 2026",
+      "url": "https://www.congress.gov/119/meeting/house/119302/documents/BILLS-119pih-TreasurytoestablishproceduresthatallowreportingcompaniestofilebeneficialownershipinformationBOI.pdf",
+      "format": "PDF"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-28T20:27:58.122Z",
+  "lastUpdated": "2026-12-29T17:40:24.007Z",
   "congress": 119,
   "total": 435,
   "hearings": [
@@ -1343,28 +1343,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119614?format=json"
     },
     {
-      "eventId": "119619",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-12-02T18:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsgo05",
-          "name": "House Oversight and Government Reform Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs"
-        }
-      ],
-      "location": {
-        "room": "2154",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119619?format=json"
-    },
-    {
       "eventId": "119620",
       "congress": 119,
       "chamber": "House",
@@ -1385,6 +1363,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119620?format=json"
+    },
+    {
+      "eventId": "119619",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“Defend, Detect, Disclose: Responding to AI-Enabled Cyber Incidents”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-12-02T18:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsgo05",
+          "name": "House Oversight and Government Reform Subcommittee on Economic Growth, Energy Policy, and Regulatory Affairs"
+        }
+      ],
+      "location": {
+        "room": "2154",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119619?format=json"
     },
     {
       "eventId": "119610",
@@ -4015,28 +4015,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338746?format=json"
     },
     {
-      "eventId": "119552",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "\"Always Ready: A Day in the Life of a United States Coast Guard Member\"",
-      "meetingStatus": "Scheduled",
-      "date": "2026-09-16T17:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hspw07",
-          "name": ""
-        }
-      ],
-      "location": {
-        "room": "2167",
-        "building": "Rayburn House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119552?format=json"
-    },
-    {
       "eventId": "119558",
       "congress": 119,
       "chamber": "House",
@@ -6572,28 +6550,6 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338621?format=json"
     },
     {
-      "eventId": "119443",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "PACT Act Implementation: Modernizing VA Disability Claims Through Effective Technology",
-      "meetingStatus": "Scheduled",
-      "date": "2026-07-13T19:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsvr11",
-          "name": "House Veterans' Affairs Subcommittee on Technology Modernization"
-        }
-      ],
-      "location": {
-        "room": "360",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119443?format=json"
-    },
-    {
       "eventId": "119422",
       "congress": 119,
       "chamber": "House",
@@ -6924,6 +6880,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/senate/338601?format=json"
     },
     {
+      "eventId": "119399",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Future of Payments: Promoting Innovation and Fair Markets",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-24T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba00",
+          "name": "House Financial Services"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119399?format=json"
+    },
+    {
       "eventId": "338584",
       "congress": 119,
       "chamber": "Senate",
@@ -7103,6 +7081,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119367?format=json"
     },
     {
+      "eventId": "119366",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Converging Criminal Enterprises: Chinese Money Laundering Networks and Cartel Financing in the U.S. Financial System",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-09T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba09",
+          "name": "House Financial Services Subcommittee on Oversight and Investigations"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119366?format=json"
+    },
+    {
       "eventId": "119330",
       "congress": 119,
       "chamber": "House",
@@ -7152,6 +7152,28 @@
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119339?format=json"
     },
     {
+      "eventId": "119243",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“A Review of the Fiscal Year 2027 Budget Request for the Department of Homeland Security”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-06-03T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hshm00",
+          "name": "House Homeland Security"
+        }
+      ],
+      "location": {
+        "room": "310",
+        "building": "Cannon House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119243?format=json"
+    },
+    {
       "eventId": "119340",
       "congress": 119,
       "chamber": "House",
@@ -7194,6 +7216,28 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119254?format=json"
+    },
+    {
+      "eventId": "119302",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "Modernizing the BSA for Financial Crime in the 21st Century",
+      "meetingStatus": "Rescheduled",
+      "date": "2026-05-21T14:00:00Z",
+      "committees": [
+        {
+          "systemCode": "hsba10",
+          "name": "House Financial Services Subcommittee on National Security, Illicit Finance, and International Financial Institutions"
+        }
+      ],
+      "location": {
+        "room": "2128",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119302?format=json"
     },
     {
       "eventId": "119304",
@@ -7260,28 +7304,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119309?format=json"
-    },
-    {
-      "eventId": "119305",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Legislative Hearing on: H.R: 6733, The “VISN Reform Act of 2025”; H.R.6580, The “VA National Formulary Act of 2025”; H.R.6599, The “Leasing and Infrastructure Act of 2025”; H.R.6583, The “Research Reform Act of 2025”; H.R. 6549, The “VA Contracting and Procurement Act”; H.R.6740, The “VA TRUST Act”; H.R. 6764, The “Veterans Affairs Advisory Committee Oversight Act of 2025”; H.R. 6904, The “Veterans Readiness and Employment Improvement and Accountability Act of 2025”; H.R. 6843, The “Establishing the Veterans Economic Opportunity and Transition Administration Act of 2025”; H.R. 6833, The “Acquisition Reform and Cost Assessment Act of 2025”; H.R.2303, The “Board of Veterans’ Appeals Attorney Retention and Backlog Reduction Act”; H.R.210, The “Dental Care for Veterans Act”; H.R.3183, The “SAFE STEPS for Veterans Act of 2025”; H.R.5203, “To direct the Secretary of Veterans Affairs to update directives of the Department of Veterans Affairs regarding the management of acute sexual assault, and for other purposes; H.R.4114, The “EVEST Act”; H.R.3869, The “Every Veteran Housed Act”; H.R.2722, The “VA Funding and Workforce Protection Act”; H.R.1391, The “Student Veteran Benefit Restoration Act of 2025”; H.R.8044, The “Get Justice-Involved Veterans BACK HOME Act”; Discussion Draft: The “Toxic Exposure Advisory Committee Establishment Act”; Discussion Draft, “To amend title 38, United States Code, to establish the Advisory Committee on Toxic Exposure of the Department of Veterans Affairs”; Discussion Draft: The “Honor Vets Act”; Discussion Draft, “To provide for the modernization of the electronic health record system and other health information technology activities and systems of the Department of Veterans Affairs, and for other purposes.”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-05-20T14:15:00Z",
-      "committees": [
-        {
-          "systemCode": "hsvr00",
-          "name": "House Veterans' Affairs"
-        }
-      ],
-      "location": {
-        "room": "360",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119305?format=json"
     },
     {
       "eventId": "119307",
@@ -7450,28 +7472,6 @@
         "hr6529"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/119189?format=json"
-    },
-    {
-      "eventId": "119218",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "“Data Centers, Telecommunications Networks, and Space-Based Systems: Modernizing DHS’s SRMA Role for the Communications and IT Sectors”",
-      "meetingStatus": "Scheduled",
-      "date": "2026-04-29T14:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hshm08",
-          "name": "Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection"
-        }
-      ],
-      "location": {
-        "room": "310",
-        "building": "Cannon House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/119218?format=json"
     },
     {
       "eventId": "119205",
@@ -8627,6 +8627,28 @@
         "hr6210"
       ],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/118798?format=json"
+    },
+    {
+      "eventId": "118801",
+      "congress": 119,
+      "chamber": "House",
+      "type": "Hearing",
+      "title": "“American Energy Dominance: Dawn of the New Nuclear Era.”",
+      "meetingStatus": "Scheduled",
+      "date": "2026-01-07T15:15:00Z",
+      "committees": [
+        {
+          "systemCode": "hsif03",
+          "name": "House Energy and Commerce Subcommittee on Energy"
+        }
+      ],
+      "location": {
+        "room": "2123",
+        "building": "Rayburn House Office Building",
+        "address": ""
+      },
+      "relatedBillIds": [],
+      "url": "https://api.congress.gov/v3/committee-meeting/119/house/118801?format=json"
     },
     {
       "eventId": "118793",
@@ -10095,28 +10117,6 @@
       },
       "relatedBillIds": [],
       "url": "https://api.congress.gov/v3/committee-meeting/119/house/117934?format=json"
-    },
-    {
-      "eventId": "117888",
-      "congress": 119,
-      "chamber": "House",
-      "type": "Hearing",
-      "title": "Full Committee Hearing, \"Part 2: Committee Funding for the 119th Congress\"",
-      "meetingStatus": "Scheduled",
-      "date": "2025-02-12T15:00:00Z",
-      "committees": [
-        {
-          "systemCode": "hsha00",
-          "name": "Committee on House Administration"
-        }
-      ],
-      "location": {
-        "room": "1310",
-        "building": "Longworth House Office Building",
-        "address": ""
-      },
-      "relatedBillIds": [],
-      "url": "https://api.congress.gov/v3/committee-meeting/119/house/117888?format=json"
     },
     {
       "eventId": "117857",

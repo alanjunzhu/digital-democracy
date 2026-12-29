@@ -1,0 +1,58 @@
+{
+  "eventId": "119243",
+  "congress": 119,
+  "chamber": "House",
+  "type": "Hearing",
+  "title": "“A Review of the Fiscal Year 2027 Budget Request for the Department of Homeland Security”",
+  "meetingStatus": "Scheduled",
+  "date": "2026-06-03T14:00:00Z",
+  "committees": [
+    {
+      "systemCode": "hshm00",
+      "name": "House Homeland Security"
+    }
+  ],
+  "location": {
+    "room": "310",
+    "building": "Cannon House Office Building",
+    "address": ""
+  },
+  "relatedBillIds": [],
+  "url": "https://api.congress.gov/v3/committee-meeting/119/house/119243?format=json",
+  "witnesses": [
+    {
+      "name": "The Honorable Troy Edgar",
+      "position": "Deputy Secretary",
+      "organization": "U.S. Department of Homeland Security"
+    },
+    {
+      "name": "The Honorable Markwayne Mullin",
+      "position": "Secretary",
+      "organization": "U.S. Department of Homeland Security"
+    }
+  ],
+  "videos": [
+    {
+      "name": "A Review of the Fiscal Year 2027 Budget Request for DHS",
+      "url": "https://www.congress.gov/event/119th-Congress/house-event/119243",
+      "format": ""
+    },
+    {
+      "name": "A Review of the Fiscal Year 2027 Budget Request for DHS",
+      "url": "https://www.youtube.com/watch?v=0Di_gndngPM",
+      "format": ""
+    }
+  ],
+  "meetingDocuments": [
+    {
+      "name": "Hearing Notice",
+      "url": "https://www.congress.gov/119/meeting/house/119243/documents/HHRG-119-HM00-20260603-SD001.pdf",
+      "format": "PDF"
+    },
+    {
+      "name": "",
+      "url": "https://www.congress.gov/119/meeting/house/119243/documents/HHRG-119-HM00-WList-20260603.pdf",
+      "format": "PDF"
+    }
+  ]
+}
